@@ -1,0 +1,841 @@
+--------- beginning of main
+12-29 16:15:11.167  6419  6419 I Ovirix  : Physics event: jumps=65 landings=183 y=30.057 vy=0.000 grounded=1
+12-29 16:15:11.250  6419  6419 I Ovirix  : Physics event: jumps=65 landings=184 y=30.006 vy=-0.167 grounded=0
+12-29 16:15:11.266  6419  6419 I Ovirix  : Physics event: jumps=65 landings=185 y=30.003 vy=0.000 grounded=1
+12-29 16:15:11.283  6419  6419 I Ovirix  : Physics event: jumps=65 landings=186 y=30.002 vy=0.000 grounded=1
+12-29 16:15:11.299  6419  6419 I Ovirix  : Physics event: jumps=65 landings=187 y=30.000 vy=0.000 grounded=1
+12-29 16:15:11.509  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:11.516  6419  6419 I Ovirix  : Physics event: jumps=66 landings=187 y=30.113 vy=6.667 grounded=0
+12-29 16:15:11.650  6419  6419 I Ovirix  : Perf: fps=56.42 frame_ms=16.674 tick_p95_ms=28.409 tick_max_ms=33.499 gen_ms=0.507 mesh_ms=0.413 upload_ms=0.037 resident=150 limit=150 gpu=150 drawn=29 generated=1135 unloaded=985 center=6,-27 uploads_total=3337 presented_total=4777
+12-29 16:15:11.650  6419  6419 I Ovirix  : Player: pos=102.743,30.813,-422.922 yaw=0.039 pitch=0.000 ground=0 jumps=66 landings=187 walls=801 steps=10178 move=-0.00,1.00 run=1
+12-29 16:15:12.026  6419  6419 I Ovirix  : Frame presented: generation=1; frame=4800; 3120x1440; reason=tick
+12-29 16:15:12.316  6419  6419 I Ovirix  : Physics event: jumps=66 landings=188 y=29.057 vy=0.000 grounded=1
+12-29 16:15:12.400  6419  6419 I Ovirix  : Physics event: jumps=66 landings=189 y=29.006 vy=-0.167 grounded=0
+12-29 16:15:12.416  6419  6419 I Ovirix  : Physics event: jumps=66 landings=190 y=29.003 vy=0.000 grounded=1
+12-29 16:15:12.433  6419  6419 I Ovirix  : Physics event: jumps=66 landings=191 y=29.002 vy=0.000 grounded=1
+12-29 16:15:12.450  6419  6419 I Ovirix  : Physics event: jumps=66 landings=192 y=29.000 vy=0.000 grounded=1
+12-29 16:15:12.611  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:12.616  6419  6419 I Ovirix  : Physics event: jumps=67 landings=192 y=29.113 vy=6.667 grounded=0
+12-29 16:15:12.667  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.672 tick_p95_ms=16.911 tick_max_ms=17.197 gen_ms=0.507 mesh_ms=0.413 upload_ms=0.037 resident=150 limit=150 gpu=150 drawn=23 generated=1135 unloaded=985 center=6,-27 uploads_total=3337 presented_total=4838
+12-29 16:15:12.667  6419  6419 I Ovirix  : Player: pos=102.989,29.417,-429.017 yaw=0.043 pitch=0.000 ground=0 jumps=67 landings=192 walls=801 steps=10300 move=-0.00,1.00 run=1
+12-29 16:15:13.024  6419  6419 I Ovirix  : Frame presented: generation=1; frame=4860; 3120x1440; reason=tick
+12-29 16:15:13.442  6419  6419 I Ovirix  : Physics event: jumps=67 landings=193 y=28.053 vy=-0.333 grounded=0
+12-29 16:15:13.501  6419  6419 I Ovirix  : Physics event: jumps=67 landings=194 y=28.006 vy=-0.167 grounded=0
+12-29 16:15:13.528  6419  6419 I Ovirix  : Physics event: jumps=67 landings=195 y=28.002 vy=-0.167 grounded=0
+12-29 16:15:13.533  6419  6419 I Ovirix  : Physics event: jumps=67 landings=196 y=28.002 vy=0.000 grounded=1
+12-29 16:15:13.550  6419  6419 I Ovirix  : Physics event: jumps=67 landings=197 y=28.000 vy=0.000 grounded=1
+12-29 16:15:13.682  6419  6419 I Ovirix  : Perf: fps=50.30 frame_ms=26.322 tick_p95_ms=32.566 tick_max_ms=74.374 gen_ms=1.524 mesh_ms=8.640 upload_ms=0.022 resident=141 limit=150 gpu=127 drawn=26 generated=1156 unloaded=1015 center=6,-28 uploads_total=3377 presented_total=4889
+12-29 16:15:13.682  6419  6419 I Ovirix  : Player: pos=103.290,28.000,-435.059 yaw=0.057 pitch=0.000 ground=1 jumps=67 landings=197 walls=801 steps=10421 move=-0.00,1.00 run=1
+12-29 16:15:13.794  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:13.800  6419  6419 I Ovirix  : Physics event: jumps=68 landings=197 y=28.113 vy=6.667 grounded=0
+12-29 16:15:14.209  6419  6419 I Ovirix  : Frame presented: generation=1; frame=4920; 3120x1440; reason=tick
+12-29 16:15:14.483  6419  6419 I Ovirix  : Physics event: jumps=68 landings=198 y=28.000 vy=0.000 grounded=1
+12-29 16:15:14.683  6419  6419 I Ovirix  : Perf: fps=58.84 frame_ms=16.661 tick_p95_ms=24.378 tick_max_ms=30.821 gen_ms=0.433 mesh_ms=0.457 upload_ms=0.036 resident=150 limit=150 gpu=150 drawn=30 generated=1165 unloaded=1015 center=6,-28 uploads_total=3432 presented_total=4948
+12-29 16:15:14.683  6419  6419 I Ovirix  : Player: pos=103.705,28.000,-441.095 yaw=0.084 pitch=0.000 ground=1 jumps=68 landings=198 walls=801 steps=10542 move=-0.00,1.00 run=1
+12-29 16:15:14.878  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:14.883  6419  6419 I Ovirix  : Physics event: jumps=69 landings=198 y=28.113 vy=6.667 grounded=0
+12-29 16:15:15.211  6419  6419 I Ovirix  : Frame presented: generation=1; frame=4980; 3120x1440; reason=tick
+12-29 16:15:15.566  6419  6419 I Ovirix  : Physics event: jumps=69 landings=199 y=28.000 vy=0.000 grounded=1
+12-29 16:15:15.700  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.675 tick_p95_ms=16.717 tick_max_ms=17.180 gen_ms=0.433 mesh_ms=0.457 upload_ms=0.036 resident=150 limit=150 gpu=150 drawn=22 generated=1165 unloaded=1015 center=6,-28 uploads_total=3432 presented_total=5009
+12-29 16:15:15.700  6419  6419 I Ovirix  : Player: pos=104.332,28.000,-447.162 yaw=0.123 pitch=0.000 ground=1 jumps=69 landings=199 walls=801 steps=10664 move=-0.00,1.00 run=1
+12-29 16:15:16.028  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:16.033  6419  6419 I Ovirix  : Physics event: jumps=70 landings=199 y=28.113 vy=6.667 grounded=0
+12-29 16:15:16.210  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5040; 3120x1440; reason=tick
+12-29 16:15:16.511  6419  6419 I Ovirix  : Physics event: jumps=70 landings=200 y=29.007 vy=0.000 grounded=1
+12-29 16:15:16.559  6419  6419 I Ovirix  : Physics event: jumps=70 landings=202 y=29.002 vy=0.000 grounded=1
+12-29 16:15:16.581  6419  6419 I Ovirix  : Physics event: jumps=70 landings=203 y=29.000 vy=0.000 grounded=1
+12-29 16:15:16.718  6419  6419 I Ovirix  : Perf: fps=53.12 frame_ms=16.660 tick_p95_ms=25.988 tick_max_ms=84.313 gen_ms=1.499 mesh_ms=0.407 upload_ms=0.089 resident=139 limit=150 gpu=127 drawn=27 generated=1184 unloaded=1045 center=6,-29 uploads_total=3468 presented_total=5063
+12-29 16:15:16.718  6419  6419 I Ovirix  : Player: pos=105.211,29.000,-450.573 yaw=0.163 pitch=0.000 ground=1 jumps=70 landings=203 walls=854 steps=10786 move=-0.00,1.00 run=1
+12-29 16:15:17.171  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:17.183  6419  6419 I Ovirix  : Physics event: jumps=71 landings=203 y=29.113 vy=6.667 grounded=0
+12-29 16:15:17.360  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5100; 3120x1440; reason=tick
+12-29 16:15:17.716  6419  6419 I Ovirix  : Perf: fps=58.00 frame_ms=16.639 tick_p95_ms=23.586 tick_max_ms=40.632 gen_ms=0.475 mesh_ms=0.208 upload_ms=0.012 resident=150 limit=150 gpu=150 drawn=26 generated=1195 unloaded=1045 center=6,-29 uploads_total=3528 presented_total=5121
+12-29 16:15:17.716  6419  6419 I Ovirix  : Player: pos=106.329,29.780,-456.467 yaw=0.212 pitch=0.000 ground=0 jumps=71 landings=203 walls=854 steps=10906 move=-0.00,1.00 run=1
+12-29 16:15:17.866  6419  6419 I Ovirix  : Physics event: jumps=71 landings=204 y=29.000 vy=0.000 grounded=1
+12-29 16:15:18.279  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:18.283  6419  6419 I Ovirix  : Physics event: jumps=72 landings=204 y=29.113 vy=6.667 grounded=0
+12-29 16:15:18.360  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5160; 3120x1440; reason=tick
+12-29 16:15:18.716  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.660 tick_p95_ms=16.926 tick_max_ms=17.100 gen_ms=0.475 mesh_ms=0.208 upload_ms=0.012 resident=150 limit=150 gpu=150 drawn=20 generated=1195 unloaded=1045 center=6,-29 uploads_total=3528 presented_total=5181
+12-29 16:15:18.716  6419  6419 I Ovirix  : Player: pos=107.759,30.088,-462.294 yaw=0.267 pitch=0.000 ground=0 jumps=72 landings=204 walls=854 steps=11026 move=-0.00,1.00 run=1
+12-29 16:15:18.966  6419  6419 I Ovirix  : Physics event: jumps=72 landings=205 y=29.000 vy=0.000 grounded=1
+12-29 16:15:19.367  6419  6419 I Ovirix  : Physics event: jumps=72 landings=206 y=28.023 vy=-0.167 grounded=0
+12-29 16:15:19.419  6419  6419 I Ovirix  : Physics event: jumps=72 landings=207 y=28.002 vy=-0.167 grounded=0
+12-29 16:15:19.448  6419  6419 I Ovirix  : Physics event: jumps=72 landings=209 y=28.000 vy=0.000 grounded=1
+12-29 16:15:19.471  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:19.472  6419  6419 I Ovirix  : Physics event: jumps=73 landings=209 y=28.057 vy=6.833 grounded=0
+12-29 16:15:19.520  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5220; 3120x1440; reason=tick
+12-29 16:15:19.733  6419  6419 I Ovirix  : Perf: fps=50.16 frame_ms=16.802 tick_p95_ms=34.717 tick_max_ms=70.230 gen_ms=0.487 mesh_ms=0.119 upload_ms=0.005 resident=150 limit=150 gpu=135 drawn=27 generated=1225 unloaded=1075 center=6,-30 uploads_total=3592 presented_total=5232
+12-29 16:15:19.733  6419  6419 I Ovirix  : Player: pos=109.503,29.146,-468.139 yaw=0.309 pitch=0.000 ground=0 jumps=73 landings=209 walls=854 steps=11148 move=-0.00,1.00 run=1
+12-29 16:15:20.166  6419  6419 I Ovirix  : Physics event: jumps=73 landings=210 y=28.000 vy=0.000 grounded=1
+12-29 16:15:20.527  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5280; 3120x1440; reason=tick
+12-29 16:15:20.528  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:20.533  6419  6419 I Ovirix  : Physics event: jumps=74 landings=210 y=28.113 vy=6.667 grounded=0
+12-29 16:15:20.750  6419  6419 I Ovirix  : Perf: fps=59.99 frame_ms=16.991 tick_p95_ms=16.898 tick_max_ms=27.536 gen_ms=0.487 mesh_ms=0.417 upload_ms=0.035 resident=150 limit=150 gpu=150 drawn=24 generated=1225 unloaded=1075 center=6,-30 uploads_total=3625 presented_total=5293
+12-29 16:15:20.750  6419  6419 I Ovirix  : Player: pos=111.504,29.070,-473.901 yaw=0.358 pitch=0.000 ground=0 jumps=74 landings=210 walls=854 steps=11270 move=-0.00,1.00 run=1
+12-29 16:15:21.236  6419  6419 I Ovirix  : Physics event: jumps=74 landings=211 y=28.000 vy=0.000 grounded=1
+12-29 16:15:21.686  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5340; 3120x1440; reason=tick
+12-29 16:15:21.703  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:21.716  6419  6419 I Ovirix  : Physics event: jumps=75 landings=211 y=28.113 vy=6.667 grounded=0
+12-29 16:15:21.766  6419  6419 I Ovirix  : Perf: fps=50.17 frame_ms=16.641 tick_p95_ms=33.233 tick_max_ms=63.571 gen_ms=0.453 mesh_ms=0.186 upload_ms=0.007 resident=150 limit=150 gpu=138 drawn=23 generated=1255 unloaded=1105 center=7,-30 uploads_total=3697 presented_total=5344
+12-29 16:15:21.766  6419  6419 I Ovirix  : Player: pos=113.745,28.417,-479.574 yaw=0.392 pitch=0.000 ground=0 jumps=75 landings=211 walls=854 steps=11392 move=-0.00,1.00 run=1
+12-29 16:15:22.403  6419  6419 I Ovirix  : Physics event: jumps=75 landings=212 y=28.000 vy=0.000 grounded=1
+12-29 16:15:22.783  6419  6419 I Ovirix  : Perf: fps=54.10 frame_ms=16.738 tick_p95_ms=31.076 tick_max_ms=51.872 gen_ms=0.466 mesh_ms=0.509 upload_ms=0.054 resident=150 limit=150 gpu=150 drawn=30 generated=1285 unloaded=1135 center=7,-31 uploads_total=3806 presented_total=5399
+12-29 16:15:22.783  6419  6419 I Ovirix  : Player: pos=116.148,28.000,-484.677 yaw=0.418 pitch=0.000 ground=1 jumps=75 landings=212 walls=865 steps=11514 move=-0.00,1.00 run=1
+12-29 16:15:22.792  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5400; 3120x1440; reason=tick
+12-29 16:15:22.809  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:22.816  6419  6419 I Ovirix  : Physics event: jumps=76 landings=212 y=28.113 vy=6.667 grounded=0
+12-29 16:15:23.300  6419  6419 I Ovirix  : Physics event: jumps=76 landings=213 y=29.006 vy=-0.167 grounded=0
+12-29 16:15:23.316  6419  6419 I Ovirix  : Physics event: jumps=76 landings=214 y=29.003 vy=0.000 grounded=1
+12-29 16:15:23.333  6419  6419 I Ovirix  : Physics event: jumps=76 landings=215 y=29.002 vy=0.000 grounded=1
+12-29 16:15:23.349  6419  6419 I Ovirix  : Physics event: jumps=76 landings=216 y=29.000 vy=0.000 grounded=1
+12-29 16:15:23.793  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5460; 3120x1440; reason=tick
+12-29 16:15:23.800  6419  6419 I Ovirix  : Perf: fps=60.01 frame_ms=16.690 tick_p95_ms=16.732 tick_max_ms=17.533 gen_ms=0.466 mesh_ms=0.509 upload_ms=0.054 resident=150 limit=150 gpu=150 drawn=23 generated=1285 unloaded=1135 center=7,-31 uploads_total=3806 presented_total=5460
+12-29 16:15:23.800  6419  6419 I Ovirix  : Player: pos=118.690,29.000,-488.990 yaw=0.439 pitch=0.000 ground=1 jumps=76 landings=216 walls=892 steps=11636 move=-0.00,1.00 run=1
+12-29 16:15:23.962  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:23.966  6419  6419 I Ovirix  : Physics event: jumps=77 landings=216 y=29.113 vy=6.667 grounded=0
+12-29 16:15:24.766  6419  6419 I Ovirix  : Physics event: jumps=77 landings=217 y=28.057 vy=0.000 grounded=1
+12-29 16:15:24.791  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5520; 3120x1440; reason=tick
+12-29 16:15:24.816  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.663 tick_p95_ms=16.991 tick_max_ms=17.299 gen_ms=0.466 mesh_ms=0.509 upload_ms=0.054 resident=150 limit=150 gpu=150 drawn=20 generated=1285 unloaded=1135 center=7,-31 uploads_total=3806 presented_total=5521
+12-29 16:15:24.816  6419  6419 I Ovirix  : Player: pos=121.313,28.028,-494.497 yaw=0.448 pitch=0.000 ground=0 jumps=77 landings=217 walls=892 steps=11758 move=-0.00,1.00 run=1
+12-29 16:15:24.850  6419  6419 I Ovirix  : Physics event: jumps=77 landings=218 y=28.006 vy=-0.167 grounded=0
+12-29 16:15:24.866  6419  6419 I Ovirix  : Physics event: jumps=77 landings=219 y=28.003 vy=0.000 grounded=1
+12-29 16:15:24.883  6419  6419 I Ovirix  : Physics event: jumps=77 landings=220 y=28.002 vy=0.000 grounded=1
+12-29 16:15:24.900  6419  6419 I Ovirix  : Physics event: jumps=77 landings=221 y=28.000 vy=0.000 grounded=1
+12-29 16:15:25.109  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:25.123  6419  6419 I Ovirix  : Physics event: jumps=78 landings=221 y=28.113 vy=6.667 grounded=0
+12-29 16:15:25.799  6419  6419 I Ovirix  : Physics event: jumps=78 landings=222 y=28.000 vy=0.000 grounded=1
+12-29 16:15:25.831  6419  6419 I Ovirix  : Perf: fps=48.27 frame_ms=31.818 tick_p95_ms=33.065 tick_max_ms=67.747 gen_ms=0.490 mesh_ms=13.834 upload_ms=0.028 resident=150 limit=150 gpu=136 drawn=27 generated=1315 unloaded=1165 center=7,-32 uploads_total=3868 presented_total=5570
+12-29 16:15:25.831  6419  6419 I Ovirix  : Player: pos=123.927,28.000,-499.953 yaw=0.445 pitch=0.000 ground=1 jumps=78 landings=222 walls=892 steps=11879 move=-0.00,1.00 run=1
+12-29 16:15:25.972  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5580; 3120x1440; reason=tick
+12-29 16:15:26.244  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:26.250  6419  6419 I Ovirix  : Physics event: jumps=79 landings=222 y=28.113 vy=6.667 grounded=0
+12-29 16:15:26.833  6419  6419 I Ovirix  : Perf: fps=60.91 frame_ms=16.658 tick_p95_ms=16.966 tick_max_ms=24.788 gen_ms=0.490 mesh_ms=0.540 upload_ms=0.056 resident=150 limit=150 gpu=150 drawn=23 generated=1315 unloaded=1165 center=7,-32 uploads_total=3901 presented_total=5631
+12-29 16:15:26.833  6419  6419 I Ovirix  : Player: pos=126.486,28.550,-505.435 yaw=0.427 pitch=0.000 ground=0 jumps=79 landings=222 walls=892 steps=12000 move=-0.00,1.00 run=1
+12-29 16:15:26.934  6419  6419 I Ovirix  : Physics event: jumps=79 landings=223 y=28.000 vy=0.000 grounded=1
+12-29 16:15:26.977  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5640; 3120x1440; reason=tick
+12-29 16:15:27.344  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:27.350  6419  6419 I Ovirix  : Physics event: jumps=80 landings=223 y=28.113 vy=6.667 grounded=0
+12-29 16:15:27.833  6419  6419 I Ovirix  : Physics event: jumps=80 landings=224 y=29.006 vy=-0.167 grounded=0
+12-29 16:15:27.833  6419  6419 I Ovirix  : Perf: fps=54.00 frame_ms=16.784 tick_p95_ms=31.087 tick_max_ms=52.321 gen_ms=0.484 mesh_ms=0.420 upload_ms=0.021 resident=136 limit=150 gpu=124 drawn=23 generated=1331 unloaded=1195 center=8,-32 uploads_total=3931 presented_total=5685
+12-29 16:15:27.833  6419  6419 I Ovirix  : Player: pos=128.899,29.006,-508.274 yaw=0.401 pitch=0.000 ground=0 jumps=80 landings=224 walls=950 steps=12120 move=-0.00,1.00 run=1
+12-29 16:15:27.862  6419  6419 I Ovirix  : Physics event: jumps=80 landings=225 y=29.002 vy=-0.167 grounded=0
+12-29 16:15:27.888  6419  6419 I Ovirix  : Physics event: jumps=80 landings=227 y=29.000 vy=0.000 grounded=1
+12-29 16:15:28.133  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5700; 3120x1440; reason=tick
+12-29 16:15:28.459  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:28.466  6419  6419 I Ovirix  : Physics event: jumps=81 landings=227 y=29.113 vy=6.667 grounded=0
+12-29 16:15:28.850  6419  6419 I Ovirix  : Perf: fps=51.14 frame_ms=16.862 tick_p95_ms=28.501 tick_max_ms=65.016 gen_ms=0.427 mesh_ms=14.038 upload_ms=0.024 resident=134 limit=150 gpu=122 drawn=20 generated=1359 unloaded=1225 center=8,-33 uploads_total=4022 presented_total=5737
+12-29 16:15:28.850  6419  6419 I Ovirix  : Player: pos=131.194,30.167,-513.925 yaw=0.370 pitch=0.000 ground=0 jumps=81 landings=227 walls=950 steps=12242 move=-0.00,1.00 run=1
+12-29 16:15:29.150  6419  6419 I Ovirix  : Physics event: jumps=81 landings=228 y=29.000 vy=0.000 grounded=1
+12-29 16:15:29.256  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5760; 3120x1440; reason=tick
+12-29 16:15:29.560  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:29.566  6419  6419 I Ovirix  : Physics event: jumps=82 landings=228 y=29.113 vy=6.667 grounded=0
+12-29 16:15:29.866  6419  6419 I Ovirix  : Perf: fps=58.04 frame_ms=16.670 tick_p95_ms=26.491 tick_max_ms=31.149 gen_ms=0.597 mesh_ms=0.445 upload_ms=0.097 resident=150 limit=150 gpu=150 drawn=29 generated=1375 unloaded=1225 center=8,-33 uploads_total=4091 presented_total=5796
+12-29 16:15:29.866  6419  6419 I Ovirix  : Player: pos=133.278,30.188,-519.657 yaw=0.324 pitch=0.000 ground=0 jumps=82 landings=228 walls=950 steps=12364 move=-0.00,1.00 run=1
+12-29 16:15:30.250  6419  6419 I Ovirix  : Physics event: jumps=82 landings=229 y=29.000 vy=0.000 grounded=1
+12-29 16:15:30.258  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5820; 3120x1440; reason=tick
+12-29 16:15:30.661  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:30.666  6419  6419 I Ovirix  : Physics event: jumps=83 landings=229 y=29.113 vy=6.667 grounded=0
+12-29 16:15:30.867  6419  6419 I Ovirix  : Perf: fps=59.99 frame_ms=16.699 tick_p95_ms=16.810 tick_max_ms=17.225 gen_ms=0.597 mesh_ms=0.445 upload_ms=0.097 resident=150 limit=150 gpu=150 drawn=25 generated=1375 unloaded=1225 center=8,-33 uploads_total=4091 presented_total=5856
+12-29 16:15:30.867  6419  6419 I Ovirix  : Player: pos=135.045,30.030,-525.390 yaw=0.272 pitch=0.000 ground=0 jumps=83 landings=229 walls=950 steps=12484 move=-0.00,1.00 run=1
+12-29 16:15:31.260  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5880; 3120x1440; reason=tick
+12-29 16:15:31.355  6419  6419 I Ovirix  : Physics event: jumps=83 landings=230 y=29.000 vy=0.000 grounded=1
+12-29 16:15:31.764  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:31.767  6419  6419 I Ovirix  : Physics event: jumps=84 landings=230 y=29.057 vy=6.833 grounded=0
+12-29 16:15:31.886  6419  6419 I Ovirix  : Perf: fps=51.01 frame_ms=19.701 tick_p95_ms=28.543 tick_max_ms=69.243 gen_ms=0.444 mesh_ms=0.100 upload_ms=0.011 resident=144 limit=150 gpu=129 drawn=26 generated=1399 unloaded=1255 center=8,-34 uploads_total=4137 presented_total=5908
+12-29 16:15:31.886  6419  6419 I Ovirix  : Player: pos=136.546,29.709,-531.302 yaw=0.229 pitch=0.000 ground=0 jumps=84 landings=230 walls=950 steps=12606 move=-0.00,1.00 run=1
+12-29 16:15:32.408  6419  6419 I Ovirix  : Frame presented: generation=1; frame=5940; 3120x1440; reason=tick
+12-29 16:15:32.466  6419  6419 I Ovirix  : Physics event: jumps=84 landings=231 y=29.000 vy=0.000 grounded=1
+12-29 16:15:32.894  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:32.900  6419  6419 I Ovirix  : Physics event: jumps=85 landings=231 y=29.113 vy=6.667 grounded=0
+12-29 16:15:32.900  6419  6419 I Ovirix  : Perf: fps=60.18 frame_ms=16.605 tick_p95_ms=19.382 tick_max_ms=26.994 gen_ms=0.478 mesh_ms=0.435 upload_ms=0.027 resident=150 limit=150 gpu=150 drawn=28 generated=1405 unloaded=1255 center=8,-34 uploads_total=4187 presented_total=5969
+12-29 16:15:32.900  6419  6419 I Ovirix  : Player: pos=137.774,29.113,-537.276 yaw=0.176 pitch=0.000 ground=0 jumps=85 landings=231 walls=950 steps=12728 move=-0.00,1.00 run=1
+12-29 16:15:33.403  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6000; 3120x1440; reason=tick
+12-29 16:15:33.583  6419  6419 I Ovirix  : Physics event: jumps=85 landings=232 y=29.000 vy=0.000 grounded=1
+12-29 16:15:33.916  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.678 tick_p95_ms=16.726 tick_max_ms=21.250 gen_ms=0.478 mesh_ms=0.435 upload_ms=0.027 resident=150 limit=150 gpu=150 drawn=23 generated=1405 unloaded=1255 center=8,-34 uploads_total=4187 presented_total=6030
+12-29 16:15:33.916  6419  6419 I Ovirix  : Player: pos=138.691,29.000,-543.306 yaw=0.127 pitch=0.000 ground=1 jumps=85 landings=232 walls=950 steps=12850 move=-0.00,1.00 run=1
+12-29 16:15:34.043  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:34.055  6419  6419 I Ovirix  : Physics event: jumps=86 landings=232 y=29.113 vy=6.667 grounded=0
+12-29 16:15:34.567  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6060; 3120x1440; reason=tick
+12-29 16:15:34.743  6419  6419 I Ovirix  : Physics event: jumps=86 landings=233 y=29.000 vy=0.000 grounded=1
+12-29 16:15:34.933  6419  6419 I Ovirix  : Perf: fps=50.16 frame_ms=16.660 tick_p95_ms=33.561 tick_max_ms=67.855 gen_ms=0.721 mesh_ms=0.269 upload_ms=0.011 resident=150 limit=150 gpu=145 drawn=32 generated=1435 unloaded=1285 center=8,-35 uploads_total=4273 presented_total=6081
+12-29 16:15:34.933  6419  6419 I Ovirix  : Player: pos=139.366,28.855,-549.369 yaw=0.096 pitch=0.000 ground=0 jumps=86 landings=233 walls=950 steps=12972 move=-0.00,1.00 run=1
+12-29 16:15:35.133  6419  6419 I Ovirix  : Physics event: jumps=86 landings=234 y=28.024 vy=0.000 grounded=1
+12-29 16:15:35.159  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:35.183  6419  6419 I Ovirix  : Physics event: jumps=86 landings=235 y=28.003 vy=0.000 grounded=1
+12-29 16:15:35.200  6419  6419 I Ovirix  : Physics event: jumps=86 landings=236 y=28.002 vy=0.000 grounded=1
+12-29 16:15:35.216  6419  6419 I Ovirix  : Physics event: jumps=86 landings=237 y=28.000 vy=0.000 grounded=1
+12-29 16:15:35.577  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6120; 3120x1440; reason=tick
+12-29 16:15:35.934  6419  6419 I Ovirix  : Perf: fps=59.96 frame_ms=17.315 tick_p95_ms=17.075 tick_max_ms=17.315 gen_ms=0.721 mesh_ms=0.445 upload_ms=0.043 resident=150 limit=150 gpu=150 drawn=26 generated=1435 unloaded=1285 center=8,-35 uploads_total=4282 presented_total=6141
+12-29 16:15:35.934  6419  6419 I Ovirix  : Player: pos=139.839,28.000,-555.350 yaw=0.064 pitch=0.000 ground=1 jumps=86 landings=237 walls=950 steps=13092 move=-0.00,1.00 run=1
+12-29 16:15:36.311  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:36.316  6419  6419 I Ovirix  : Physics event: jumps=87 landings=237 y=28.113 vy=6.667 grounded=0
+12-29 16:15:36.574  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6180; 3120x1440; reason=tick
+12-29 16:15:36.949  6419  6419 I Ovirix  : Perf: fps=54.20 frame_ms=16.131 tick_p95_ms=20.470 tick_max_ms=72.202 gen_ms=1.304 mesh_ms=0.121 upload_ms=0.004 resident=128 limit=150 gpu=120 drawn=22 generated=1443 unloaded=1315 center=8,-36 uploads_total=4296 presented_total=6196
+12-29 16:15:36.949  6419  6419 I Ovirix  : Player: pos=140.159,28.321,-561.391 yaw=0.045 pitch=0.000 ground=0 jumps=87 landings=237 walls=950 steps=13213 move=-0.00,1.00 run=1
+12-29 16:15:37.128  6419  6419 I Ovirix  : Physics event: jumps=87 landings=238 y=27.056 vy=-0.167 grounded=0
+12-29 16:15:37.219  6419  6419 I Ovirix  : Physics event: jumps=87 landings=240 y=27.003 vy=0.000 grounded=1
+12-29 16:15:37.249  6419  6419 I Ovirix  : Physics event: jumps=87 landings=241 y=27.000 vy=-0.167 grounded=0
+12-29 16:15:37.254  6419  6419 I Ovirix  : Physics event: jumps=87 landings=242 y=27.000 vy=0.000 grounded=1
+12-29 16:15:37.438  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:37.449  6419  6419 I Ovirix  : Physics event: jumps=88 landings=242 y=27.113 vy=6.667 grounded=0
+12-29 16:15:37.743  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6240; 3120x1440; reason=tick
+12-29 16:15:37.950  6419  6419 I Ovirix  : Perf: fps=55.91 frame_ms=16.841 tick_p95_ms=30.426 tick_max_ms=32.958 gen_ms=0.507 mesh_ms=0.511 upload_ms=0.101 resident=150 limit=150 gpu=150 drawn=32 generated=1465 unloaded=1315 center=8,-36 uploads_total=4377 presented_total=6252
+12-29 16:15:37.950  6419  6419 I Ovirix  : Player: pos=140.409,27.905,-567.436 yaw=0.039 pitch=0.000 ground=0 jumps=88 landings=242 walls=950 steps=13334 move=-0.00,1.00 run=1
+12-29 16:15:38.133  6419  6419 I Ovirix  : Physics event: jumps=88 landings=243 y=27.000 vy=0.000 grounded=1
+12-29 16:15:38.594  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:38.600  6419  6419 I Ovirix  : Physics event: jumps=89 landings=243 y=27.113 vy=6.667 grounded=0
+12-29 16:15:38.744  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6300; 3120x1440; reason=tick
+12-29 16:15:38.966  6419  6419 I Ovirix  : Perf: fps=60.01 frame_ms=16.657 tick_p95_ms=17.072 tick_max_ms=17.648 gen_ms=0.507 mesh_ms=0.511 upload_ms=0.101 resident=150 limit=150 gpu=150 drawn=24 generated=1465 unloaded=1315 center=8,-36 uploads_total=4377 presented_total=6313
+12-29 16:15:38.966  6419  6419 I Ovirix  : Player: pos=140.657,28.182,-573.532 yaw=0.044 pitch=0.000 ground=0 jumps=89 landings=243 walls=950 steps=13456 move=-0.00,1.00 run=1
+12-29 16:15:39.283  6419  6419 I Ovirix  : Physics event: jumps=89 landings=244 y=27.000 vy=0.000 grounded=1
+12-29 16:15:39.737  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:39.750  6419  6419 I Ovirix  : Physics event: jumps=90 landings=244 y=27.113 vy=6.667 grounded=0
+12-29 16:15:39.910  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6360; 3120x1440; reason=tick
+12-29 16:15:39.977  6419  6419 I Ovirix  : Perf: fps=50.48 frame_ms=24.066 tick_p95_ms=32.670 tick_max_ms=72.676 gen_ms=0.484 mesh_ms=8.382 upload_ms=0.034 resident=146 limit=150 gpu=131 drawn=29 generated=1491 unloaded=1345 center=8,-37 uploads_total=4427 presented_total=6364
+12-29 16:15:39.977  6419  6419 I Ovirix  : Player: pos=140.968,28.088,-579.573 yaw=0.057 pitch=0.000 ground=0 jumps=90 landings=244 walls=950 steps=13577 move=-0.00,1.00 run=1
+12-29 16:15:39.977  6419  6419 I Ovirix  : Target: block=141,29,-586 face=0,0,1 distance=5.44
+12-29 16:15:40.550  6419  6419 I Ovirix  : Physics event: jumps=90 landings=245 y=26.057 vy=0.000 grounded=1
+12-29 16:15:40.633  6419  6419 I Ovirix  : Physics event: jumps=90 landings=246 y=26.006 vy=-0.167 grounded=0
+12-29 16:15:40.650  6419  6419 I Ovirix  : Physics event: jumps=90 landings=247 y=26.003 vy=0.000 grounded=1
+12-29 16:15:40.666  6419  6419 I Ovirix  : Physics event: jumps=90 landings=248 y=26.002 vy=0.000 grounded=1
+12-29 16:15:40.683  6419  6419 I Ovirix  : Physics event: jumps=90 landings=249 y=26.000 vy=0.000 grounded=1
+12-29 16:15:40.827  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:40.833  6419  6419 I Ovirix  : Physics event: jumps=91 landings=249 y=26.113 vy=6.667 grounded=0
+12-29 16:15:40.893  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6420; 3120x1440; reason=tick
+12-29 16:15:40.983  6419  6419 I Ovirix  : Perf: fps=60.62 frame_ms=16.659 tick_p95_ms=16.876 tick_max_ms=18.624 gen_ms=0.446 mesh_ms=0.522 upload_ms=0.039 resident=150 limit=150 gpu=150 drawn=29 generated=1495 unloaded=1345 center=8,-37 uploads_total=4473 presented_total=6425
+12-29 16:15:40.983  6419  6419 I Ovirix  : Player: pos=141.406,26.875,-585.607 yaw=0.089 pitch=0.000 ground=0 jumps=91 landings=249 walls=950 steps=13698 move=-0.00,1.00 run=1
+12-29 16:15:41.516  6419  6419 I Ovirix  : Physics event: jumps=91 landings=250 y=26.000 vy=0.000 grounded=1
+12-29 16:15:41.893  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6480; 3120x1440; reason=tick
+12-29 16:15:41.928  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:41.933  6419  6419 I Ovirix  : Physics event: jumps=92 landings=250 y=26.113 vy=6.667 grounded=0
+12-29 16:15:41.983  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.690 tick_p95_ms=16.873 tick_max_ms=17.021 gen_ms=0.446 mesh_ms=0.522 upload_ms=0.039 resident=150 limit=150 gpu=150 drawn=24 generated=1495 unloaded=1345 center=8,-37 uploads_total=4473 presented_total=6485
+12-29 16:15:41.983  6419  6419 I Ovirix  : Player: pos=142.052,26.417,-591.572 yaw=0.129 pitch=0.000 ground=0 jumps=92 landings=250 walls=950 steps=13818 move=-0.00,1.00 run=1
+12-29 16:15:42.417  6419  6419 I Ovirix  : Physics event: jumps=92 landings=251 y=27.006 vy=-0.167 grounded=0
+12-29 16:15:42.434  6419  6419 I Ovirix  : Physics event: jumps=92 landings=252 y=27.003 vy=0.000 grounded=1
+12-29 16:15:42.453  6419  6419 I Ovirix  : Physics event: jumps=92 landings=253 y=27.002 vy=0.000 grounded=1
+12-29 16:15:42.483  6419  6419 I Ovirix  : Physics event: jumps=92 landings=254 y=27.000 vy=0.000 grounded=1
+12-29 16:15:43.000  6419  6419 I Ovirix  : Perf: fps=51.15 frame_ms=16.671 tick_p95_ms=31.804 tick_max_ms=69.812 gen_ms=0.510 mesh_ms=0.387 upload_ms=0.010 resident=150 limit=150 gpu=147 drawn=32 generated=1525 unloaded=1375 center=8,-38 uploads_total=4565 presented_total=6537
+12-29 16:15:43.000  6419  6419 I Ovirix  : Player: pos=142.749,27.000,-597.606 yaw=0.167 pitch=0.000 ground=1 jumps=92 landings=254 walls=974 steps=13940 move=-0.00,1.00 run=1
+12-29 16:15:43.000  6419  6419 I Ovirix  : Target: block=143,28,-604 face=0,0,1 distance=5.47
+12-29 16:15:43.042  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6540; 3120x1440; reason=tick
+12-29 16:15:43.043  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:43.050  6419  6419 I Ovirix  : Physics event: jumps=93 landings=254 y=27.113 vy=6.667 grounded=0
+12-29 16:15:43.533  6419  6419 I Ovirix  : Physics event: jumps=93 landings=255 y=28.006 vy=-0.167 grounded=0
+12-29 16:15:43.550  6419  6419 I Ovirix  : Physics event: jumps=93 landings=256 y=28.003 vy=0.000 grounded=1
+12-29 16:15:43.566  6419  6419 I Ovirix  : Physics event: jumps=93 landings=257 y=28.002 vy=0.000 grounded=1
+12-29 16:15:43.583  6419  6419 I Ovirix  : Physics event: jumps=93 landings=258 y=28.000 vy=0.000 grounded=1
+12-29 16:15:44.000  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.674 tick_p95_ms=16.701 tick_max_ms=17.110 gen_ms=0.510 mesh_ms=0.511 upload_ms=0.048 resident=150 limit=150 gpu=150 drawn=25 generated=1525 unloaded=1375 center=8,-38 uploads_total=4570 presented_total=6597
+12-29 16:15:44.000  6419  6419 I Ovirix  : Player: pos=143.899,28.000,-602.661 yaw=0.220 pitch=0.000 ground=1 jumps=93 landings=258 walls=991 steps=14060 move=-0.00,1.00 run=1
+12-29 16:15:44.042  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6600; 3120x1440; reason=tick
+12-29 16:15:44.303  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:44.304  6419  6419 I Ovirix  : Physics event: jumps=94 landings=258 y=28.113 vy=6.667 grounded=0
+12-29 16:15:44.783  6419  6419 I Ovirix  : Physics event: jumps=94 landings=259 y=29.006 vy=-0.167 grounded=0
+12-29 16:15:44.799  6419  6419 I Ovirix  : Physics event: jumps=94 landings=260 y=29.003 vy=0.000 grounded=1
+12-29 16:15:44.816  6419  6419 I Ovirix  : Physics event: jumps=94 landings=261 y=29.002 vy=0.000 grounded=1
+12-29 16:15:44.833  6419  6419 I Ovirix  : Physics event: jumps=94 landings=262 y=29.000 vy=0.000 grounded=1
+12-29 16:15:45.000  6419  6419 I Ovirix  : Perf: fps=53.99 frame_ms=16.860 tick_p95_ms=26.254 tick_max_ms=66.316 gen_ms=0.480 mesh_ms=0.306 upload_ms=0.023 resident=150 limit=150 gpu=150 drawn=24 generated=1555 unloaded=1405 center=9,-38 uploads_total=4664 presented_total=6651
+12-29 16:15:45.000  6419  6419 I Ovirix  : Player: pos=145.318,29.000,-606.639 yaw=0.261 pitch=0.000 ground=1 jumps=94 landings=262 walls=1029 steps=14180 move=-0.00,1.00 run=1
+12-29 16:15:45.141  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6660; 3120x1440; reason=tick
+12-29 16:15:45.492  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:45.502  6419  6419 I Ovirix  : Physics event: jumps=95 landings=262 y=29.113 vy=6.667 grounded=0
+12-29 16:15:46.020  6419  6419 I Ovirix  : Perf: fps=50.97 frame_ms=20.444 tick_p95_ms=38.869 tick_max_ms=73.037 gen_ms=0.509 mesh_ms=17.166 upload_ms=0.045 resident=150 limit=150 gpu=140 drawn=31 generated=1585 unloaded=1435 center=9,-39 uploads_total=4736 presented_total=6703
+12-29 16:15:46.020  6419  6419 I Ovirix  : Player: pos=147.020,29.845,-612.496 yaw=0.300 pitch=0.000 ground=0 jumps=95 landings=262 walls=1029 steps=14302 move=-0.00,1.00 run=1
+12-29 16:15:46.183  6419  6419 I Ovirix  : Physics event: jumps=95 landings=263 y=29.000 vy=0.000 grounded=1
+12-29 16:15:46.292  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6720; 3120x1440; reason=tick
+12-29 16:15:46.578  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:46.650  6419  6419 I Ovirix  : Physics event: jumps=95 landings=264 y=28.023 vy=-0.167 grounded=0
+12-29 16:15:46.700  6419  6419 I Ovirix  : Physics event: jumps=95 landings=265 y=28.002 vy=-0.167 grounded=0
+12-29 16:15:46.716  6419  6419 I Ovirix  : Physics event: jumps=95 landings=266 y=28.000 vy=-0.167 grounded=0
+12-29 16:15:46.733  6419  6419 I Ovirix  : Physics event: jumps=95 landings=267 y=28.000 vy=0.000 grounded=1
+12-29 16:15:47.033  6419  6419 I Ovirix  : Perf: fps=60.22 frame_ms=16.659 tick_p95_ms=16.757 tick_max_ms=17.206 gen_ms=0.509 mesh_ms=0.447 upload_ms=0.048 resident=150 limit=150 gpu=150 drawn=29 generated=1585 unloaded=1435 center=9,-39 uploads_total=4759 presented_total=6764
+12-29 16:15:47.033  6419  6419 I Ovirix  : Player: pos=148.978,28.000,-618.273 yaw=0.351 pitch=0.000 ground=1 jumps=95 landings=267 walls=1029 steps=14424 move=-0.00,1.00 run=1
+12-29 16:15:47.293  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6780; 3120x1440; reason=tick
+12-29 16:15:47.678  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:47.683  6419  6419 I Ovirix  : Physics event: jumps=96 landings=267 y=28.113 vy=6.667 grounded=0
+12-29 16:15:48.050  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.738 tick_p95_ms=16.721 tick_max_ms=16.958 gen_ms=0.509 mesh_ms=0.447 upload_ms=0.048 resident=150 limit=150 gpu=150 drawn=22 generated=1585 unloaded=1435 center=9,-39 uploads_total=4759 presented_total=6825
+12-29 16:15:48.050  6419  6419 I Ovirix  : Player: pos=151.198,29.182,-623.954 yaw=0.392 pitch=0.000 ground=0 jumps=96 landings=267 walls=1029 steps=14546 move=-0.00,1.00 run=1
+12-29 16:15:48.368  6419  6419 I Ovirix  : Physics event: jumps=96 landings=268 y=28.000 vy=0.000 grounded=1
+12-29 16:15:48.415  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6840; 3120x1440; reason=tick
+12-29 16:15:48.841  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:48.850  6419  6419 I Ovirix  : Physics event: jumps=97 landings=268 y=28.113 vy=6.667 grounded=0
+12-29 16:15:49.066  6419  6419 I Ovirix  : Perf: fps=52.13 frame_ms=16.678 tick_p95_ms=30.027 tick_max_ms=69.743 gen_ms=0.509 mesh_ms=0.443 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=28 generated=1615 unloaded=1465 center=9,-40 uploads_total=4855 presented_total=6878
+12-29 16:15:49.066  6419  6419 I Ovirix  : Player: pos=153.600,29.070,-629.561 yaw=0.417 pitch=0.000 ground=0 jumps=97 landings=268 walls=1029 steps=14668 move=-0.00,1.00 run=1
+12-29 16:15:49.066  6419  6419 I Ovirix  : Target: block=155,30,-633 face=-1,0,0 distance=3.45
+12-29 16:15:49.427  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6900; 3120x1440; reason=tick
+12-29 16:15:49.533  6419  6419 I Ovirix  : Physics event: jumps=97 landings=269 y=28.000 vy=0.000 grounded=1
+12-29 16:15:49.994  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:50.000  6419  6419 I Ovirix  : Physics event: jumps=98 landings=269 y=28.113 vy=6.667 grounded=0
+12-29 16:15:50.083  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.689 tick_p95_ms=17.156 tick_max_ms=17.432 gen_ms=0.509 mesh_ms=0.443 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=25 generated=1615 unloaded=1465 center=9,-40 uploads_total=4855 presented_total=6939
+12-29 16:15:50.083  6419  6419 I Ovirix  : Player: pos=155.509,28.592,-635.109 yaw=0.437 pitch=0.000 ground=0 jumps=98 landings=269 walls=1059 steps=14790 move=-0.00,1.00 run=1
+12-29 16:15:50.426  6419  6419 I Ovirix  : Frame presented: generation=1; frame=6960; 3120x1440; reason=tick
+12-29 16:15:50.683  6419  6419 I Ovirix  : Physics event: jumps=98 landings=270 y=28.000 vy=0.000 grounded=1
+12-29 16:15:51.089  6419  6419 I Ovirix  : Perf: fps=56.79 frame_ms=70.274 tick_p95_ms=16.915 tick_max_ms=70.274 gen_ms=2.194 mesh_ms=20.867 upload_ms=0.063 resident=122 limit=150 gpu=120 drawn=18 generated=1617 unloaded=1495 center=9,-41 uploads_total=4857 presented_total=6996
+12-29 16:15:51.089  6419  6419 I Ovirix  : Player: pos=158.075,28.000,-640.533 yaw=0.444 pitch=0.000 ground=1 jumps=98 landings=270 walls=1059 steps=14910 move=-0.00,1.00 run=1
+12-29 16:15:51.257  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:51.259  6419  6419 I Ovirix  : Physics event: jumps=99 landings=270 y=28.113 vy=6.667 grounded=0
+12-29 16:15:51.567  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7020; 3120x1440; reason=tick
+12-29 16:15:51.733  6419  6419 I Ovirix  : Physics event: jumps=99 landings=271 y=29.006 vy=-0.167 grounded=0
+12-29 16:15:51.754  6419  6419 I Ovirix  : Physics event: jumps=99 landings=272 y=29.003 vy=0.000 grounded=1
+12-29 16:15:51.766  6419  6419 I Ovirix  : Physics event: jumps=99 landings=273 y=29.002 vy=0.000 grounded=1
+12-29 16:15:51.783  6419  6419 I Ovirix  : Physics event: jumps=99 landings=274 y=29.000 vy=0.000 grounded=1
+12-29 16:15:52.094  6419  6419 I Ovirix  : Perf: fps=50.66 frame_ms=43.772 tick_p95_ms=40.333 tick_max_ms=60.724 gen_ms=0.591 mesh_ms=19.914 upload_ms=0.046 resident=125 limit=150 gpu=120 drawn=25 generated=1650 unloaded=1525 center=10,-41 uploads_total=4959 presented_total=7047
+12-29 16:15:52.094  6419  6419 I Ovirix  : Player: pos=160.367,29.000,-645.187 yaw=0.440 pitch=0.000 ground=1 jumps=99 landings=274 walls=1091 steps=15031 move=-0.00,1.00 run=1
+12-29 16:15:52.326  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:52.333  6419  6419 I Ovirix  : Physics event: jumps=100 landings=274 y=29.113 vy=6.667 grounded=0
+12-29 16:15:52.737  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7080; 3120x1440; reason=tick
+12-29 16:15:53.016  6419  6419 I Ovirix  : Physics event: jumps=100 landings=275 y=29.000 vy=0.000 grounded=1
+12-29 16:15:53.100  6419  6419 I Ovirix  : Perf: fps=53.66 frame_ms=16.687 tick_p95_ms=30.291 tick_max_ms=46.617 gen_ms=0.838 mesh_ms=0.441 upload_ms=0.028 resident=150 limit=150 gpu=150 drawn=27 generated=1675 unloaded=1525 center=10,-41 uploads_total=5045 presented_total=7101
+12-29 16:15:53.100  6419  6419 I Ovirix  : Player: pos=162.905,29.000,-650.679 yaw=0.424 pitch=0.000 ground=1 jumps=100 landings=275 walls=1091 steps=15152 move=-0.00,1.00 run=1
+12-29 16:15:53.413  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:53.416  6419  6419 I Ovirix  : Physics event: jumps=101 landings=275 y=29.113 vy=6.667 grounded=0
+12-29 16:15:53.743  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7140; 3120x1440; reason=tick
+12-29 16:15:54.107  6419  6419 I Ovirix  : Physics event: jumps=101 landings=276 y=29.000 vy=0.000 grounded=1
+12-29 16:15:54.183  6419  6419 I Ovirix  : Perf: fps=56.57 frame_ms=78.367 tick_p95_ms=16.900 tick_max_ms=78.367 gen_ms=5.195 mesh_ms=19.331 upload_ms=0.104 resident=122 limit=150 gpu=120 drawn=21 generated=1677 unloaded=1555 center=10,-42 uploads_total=5047 presented_total=7162
+12-29 16:15:54.183  6419  6419 I Ovirix  : Player: pos=165.463,28.961,-656.599 yaw=0.394 pitch=0.000 ground=0 jumps=101 landings=276 walls=1091 steps=15281 move=-0.00,1.00 run=1
+12-29 16:15:54.433  6419  6419 I Ovirix  : Physics event: jumps=101 landings=277 y=28.024 vy=0.000 grounded=1
+12-29 16:15:54.484  6419  6419 I Ovirix  : Physics event: jumps=101 landings=278 y=28.003 vy=0.000 grounded=1
+12-29 16:15:54.511  6419  6419 I Ovirix  : Physics event: jumps=101 landings=279 y=28.000 vy=-0.167 grounded=0
+12-29 16:15:54.517  6419  6419 I Ovirix  : Physics event: jumps=101 landings=280 y=28.000 vy=0.000 grounded=1
+12-29 16:15:54.606  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:54.618  6419  6419 I Ovirix  : Physics event: jumps=102 landings=280 y=28.113 vy=6.667 grounded=0
+12-29 16:15:54.887  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7200; 3120x1440; reason=tick
+12-29 16:15:55.183  6419  6419 I Ovirix  : Perf: fps=54.73 frame_ms=16.674 tick_p95_ms=31.349 tick_max_ms=40.391 gen_ms=0.680 mesh_ms=0.447 upload_ms=0.052 resident=150 limit=150 gpu=150 drawn=28 generated=1705 unloaded=1555 center=10,-42 uploads_total=5140 presented_total=7217
+12-29 16:15:55.183  6419  6419 I Ovirix  : Player: pos=167.697,28.632,-662.222 yaw=0.358 pitch=0.000 ground=0 jumps=102 landings=280 walls=1091 steps=15402 move=-0.00,1.00 run=1
+12-29 16:15:55.300  6419  6419 I Ovirix  : Physics event: jumps=102 landings=281 y=28.000 vy=0.000 grounded=1
+12-29 16:15:55.628  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:55.633  6419  6419 I Ovirix  : Physics event: jumps=103 landings=281 y=28.113 vy=6.667 grounded=0
+12-29 16:15:55.894  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7260; 3120x1440; reason=tick
+12-29 16:15:56.183  6419  6419 I Ovirix  : Perf: fps=59.99 frame_ms=16.636 tick_p95_ms=17.005 tick_max_ms=17.151 gen_ms=0.680 mesh_ms=0.447 upload_ms=0.052 resident=150 limit=150 gpu=150 drawn=24 generated=1705 unloaded=1555 center=10,-42 uploads_total=5140 presented_total=7277
+12-29 16:15:56.183  6419  6419 I Ovirix  : Player: pos=169.671,28.709,-667.887 yaw=0.310 pitch=0.000 ground=0 jumps=103 landings=281 walls=1091 steps=15522 move=-0.00,1.00 run=1
+12-29 16:15:56.316  6419  6419 I Ovirix  : Physics event: jumps=103 landings=282 y=28.000 vy=0.000 grounded=1
+12-29 16:15:56.777  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:56.783  6419  6419 I Ovirix  : Physics event: jumps=104 landings=282 y=28.113 vy=6.667 grounded=0
+12-29 16:15:56.893  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7320; 3120x1440; reason=tick
+12-29 16:15:57.200  6419  6419 I Ovirix  : Perf: fps=60.01 frame_ms=16.694 tick_p95_ms=16.886 tick_max_ms=17.162 gen_ms=0.680 mesh_ms=0.447 upload_ms=0.052 resident=150 limit=150 gpu=150 drawn=19 generated=1705 unloaded=1555 center=10,-42 uploads_total=5140 presented_total=7338
+12-29 16:15:57.200  6419  6419 I Ovirix  : Player: pos=171.041,29.120,-671.963 yaw=0.257 pitch=0.000 ground=0 jumps=104 landings=282 walls=1153 steps=15644 move=-0.00,1.00 run=1
+12-29 16:15:57.314  6419  6419 I Ovirix  : Physics event: jumps=104 landings=285 y=29.000 vy=-0.167 grounded=0
+12-29 16:15:57.347  6419  6419 I Ovirix  : Physics event: jumps=104 landings=286 y=29.000 vy=0.000 grounded=1
+12-29 16:15:57.945  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:57.949  6419  6419 I Ovirix  : Physics event: jumps=105 landings=286 y=29.113 vy=6.667 grounded=0
+12-29 16:15:58.071  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7380; 3120x1440; reason=tick
+12-29 16:15:58.217  6419  6419 I Ovirix  : Perf: fps=49.16 frame_ms=17.178 tick_p95_ms=33.352 tick_max_ms=76.315 gen_ms=0.624 mesh_ms=0.516 upload_ms=0.045 resident=150 limit=150 gpu=150 drawn=28 generated=1735 unloaded=1585 center=10,-43 uploads_total=5235 presented_total=7388
+12-29 16:15:58.217  6419  6419 I Ovirix  : Player: pos=172.474,30.157,-676.137 yaw=0.214 pitch=0.000 ground=0 jumps=105 landings=286 walls=1189 steps=15766 move=-0.00,1.00 run=1
+12-29 16:15:58.433  6419  6419 I Ovirix  : Physics event: jumps=105 landings=287 y=30.006 vy=-0.167 grounded=0
+12-29 16:15:58.450  6419  6419 I Ovirix  : Physics event: jumps=105 landings=288 y=30.003 vy=0.000 grounded=1
+12-29 16:15:58.466  6419  6419 I Ovirix  : Physics event: jumps=105 landings=289 y=30.002 vy=0.000 grounded=1
+12-29 16:15:58.483  6419  6419 I Ovirix  : Physics event: jumps=105 landings=290 y=30.000 vy=0.000 grounded=1
+12-29 16:15:59.044  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:15:59.050  6419  6419 I Ovirix  : Physics event: jumps=106 landings=290 y=30.113 vy=6.667 grounded=0
+12-29 16:15:59.076  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7440; 3120x1440; reason=tick
+12-29 16:15:59.233  6419  6419 I Ovirix  : Perf: fps=60.02 frame_ms=16.884 tick_p95_ms=16.884 tick_max_ms=16.929 gen_ms=0.624 mesh_ms=0.516 upload_ms=0.045 resident=150 limit=150 gpu=150 drawn=23 generated=1735 unloaded=1585 center=10,-43 uploads_total=5235 presented_total=7449
+12-29 16:15:59.233  6419  6419 I Ovirix  : Player: pos=173.605,30.984,-682.131 yaw=0.161 pitch=0.000 ground=0 jumps=106 landings=290 walls=1189 steps=15888 move=-0.00,1.00 run=1
+12-29 16:15:59.733  6419  6419 I Ovirix  : Physics event: jumps=106 landings=291 y=30.000 vy=0.000 grounded=1
+12-29 16:16:00.075  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7500; 3120x1440; reason=tick
+12-29 16:16:00.194  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:00.200  6419  6419 I Ovirix  : Physics event: jumps=107 landings=291 y=30.113 vy=6.667 grounded=0
+12-29 16:16:00.257  6419  6419 I Ovirix  : Perf: fps=60.01 frame_ms=16.653 tick_p95_ms=16.711 tick_max_ms=16.902 gen_ms=5.280 mesh_ms=0.516 upload_ms=0.045 resident=121 limit=150 gpu=150 drawn=21 generated=1736 unloaded=1615 center=10,-44 uploads_total=5235 presented_total=7510
+12-29 16:16:00.257  6419  6419 I Ovirix  : Player: pos=174.427,30.417,-688.175 yaw=0.111 pitch=0.000 ground=0 jumps=107 landings=291 walls=1189 steps=16010 move=-0.00,1.00 run=1
+12-29 16:16:00.257  6419  6419 I Ovirix  : Target: block=174,32,-694 face=0,0,1 distance=4.86
+12-29 16:16:00.900  6419  6419 I Ovirix  : Physics event: jumps=107 landings=292 y=30.000 vy=0.000 grounded=1
+12-29 16:16:01.223  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7560; 3120x1440; reason=tick
+12-29 16:16:01.266  6419  6419 I Ovirix  : Perf: fps=51.15 frame_ms=16.721 tick_p95_ms=33.206 tick_max_ms=77.368 gen_ms=0.499 mesh_ms=0.534 upload_ms=0.061 resident=150 limit=150 gpu=150 drawn=27 generated=1765 unloaded=1615 center=10,-44 uploads_total=5332 presented_total=7562
+12-29 16:16:01.266  6419  6419 I Ovirix  : Player: pos=175.027,30.000,-694.245 yaw=0.082 pitch=0.000 ground=1 jumps=107 landings=292 walls=1189 steps=16132 move=-0.00,1.00 run=1
+12-29 16:16:01.342  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:01.349  6419  6419 I Ovirix  : Physics event: jumps=108 landings=292 y=30.113 vy=6.667 grounded=0
+12-29 16:16:01.500  6419  6419 I Ovirix  : Physics event: jumps=108 landings=293 y=30.000 vy=0.000 grounded=1
+12-29 16:16:02.226  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7620; 3120x1440; reason=tick
+12-29 16:16:02.267  6419  6419 I Ovirix  : Perf: fps=59.94 frame_ms=17.694 tick_p95_ms=16.952 tick_max_ms=17.694 gen_ms=0.499 mesh_ms=0.534 upload_ms=0.061 resident=150 limit=150 gpu=150 drawn=25 generated=1765 unloaded=1615 center=10,-44 uploads_total=5332 presented_total=7622
+12-29 16:16:02.267  6419  6419 I Ovirix  : Player: pos=175.420,30.000,-700.232 yaw=0.052 pitch=0.000 ground=1 jumps=108 landings=293 walls=1189 steps=16252 move=-0.00,1.00 run=1
+12-29 16:16:02.445  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:02.450  6419  6419 I Ovirix  : Physics event: jumps=109 landings=293 y=30.113 vy=6.667 grounded=0
+12-29 16:16:03.149  6419  6419 I Ovirix  : Physics event: jumps=109 landings=294 y=30.000 vy=0.000 grounded=1
+12-29 16:16:03.283  6419  6419 I Ovirix  : Perf: fps=54.16 frame_ms=16.685 tick_p95_ms=34.386 tick_max_ms=69.554 gen_ms=0.428 mesh_ms=0.100 upload_ms=0.005 resident=137 limit=150 gpu=124 drawn=25 generated=1782 unloaded=1645 center=10,-45 uploads_total=5364 presented_total=7677
+12-29 16:16:03.283  6419  6419 I Ovirix  : Player: pos=175.672,30.000,-706.327 yaw=0.035 pitch=0.000 ground=1 jumps=109 landings=294 walls=1189 steps=16374 move=-0.00,1.00 run=1
+12-29 16:16:03.341  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7680; 3120x1440; reason=tick
+12-29 16:16:03.598  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:03.599  6419  6419 I Ovirix  : Physics event: jumps=110 landings=294 y=30.113 vy=6.667 grounded=0
+12-29 16:16:04.283  6419  6419 I Ovirix  : Physics event: jumps=110 landings=295 y=30.000 vy=0.000 grounded=1
+12-29 16:16:04.283  6419  6419 I Ovirix  : Perf: fps=57.00 frame_ms=16.669 tick_p95_ms=29.418 tick_max_ms=35.288 gen_ms=0.568 mesh_ms=0.505 upload_ms=0.033 resident=150 limit=150 gpu=150 drawn=25 generated=1795 unloaded=1645 center=10,-45 uploads_total=5430 presented_total=7734
+12-29 16:16:04.283  6419  6419 I Ovirix  : Player: pos=175.862,30.000,-712.326 yaw=0.030 pitch=0.000 ground=1 jumps=110 landings=295 walls=1189 steps=16494 move=-0.00,1.00 run=1
+12-29 16:16:04.377  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7740; 3120x1440; reason=tick
+12-29 16:16:04.725  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:04.733  6419  6419 I Ovirix  : Physics event: jumps=111 landings=295 y=30.113 vy=6.667 grounded=0
+12-29 16:16:05.292  6419  6419 I Ovirix  : Perf: fps=51.64 frame_ms=21.320 tick_p95_ms=31.984 tick_max_ms=73.218 gen_ms=1.866 mesh_ms=0.120 upload_ms=0.005 resident=128 limit=150 gpu=120 drawn=22 generated=1803 unloaded=1675 center=11,-45 uploads_total=5444 presented_total=7786
+12-29 16:16:05.292  6419  6419 I Ovirix  : Player: pos=176.057,30.709,-718.324 yaw=0.036 pitch=0.000 ground=0 jumps=111 landings=295 walls=1189 steps=16614 move=-0.00,1.00 run=1
+12-29 16:16:05.292  6419  6419 I Ovirix  : Target: block=176,32,-724 face=0,0,1 distance=4.68
+12-29 16:16:05.421  6419  6419 I Ovirix  : Physics event: jumps=111 landings=296 y=30.000 vy=0.000 grounded=1
+12-29 16:16:05.589  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7800; 3120x1440; reason=tick
+12-29 16:16:05.846  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:05.850  6419  6419 I Ovirix  : Physics event: jumps=112 landings=296 y=30.057 vy=6.833 grounded=0
+12-29 16:16:06.299  6419  6419 I Ovirix  : Perf: fps=52.49 frame_ms=16.644 tick_p95_ms=31.282 tick_max_ms=37.006 gen_ms=0.576 mesh_ms=0.106 upload_ms=0.004 resident=150 limit=150 gpu=126 drawn=29 generated=1851 unloaded=1701 center=11,-46 uploads_total=5550 presented_total=7839
+12-29 16:16:06.299  6419  6419 I Ovirix  : Player: pos=176.313,31.070,-722.671 yaw=0.051 pitch=0.000 ground=0 jumps=112 landings=296 walls=1224 steps=16736 move=-0.00,1.00 run=1
+12-29 16:16:06.299  6419  6419 I Ovirix  : Target: block=176,32,-724 face=0,0,1 distance=0.33
+12-29 16:16:06.549  6419  6419 I Ovirix  : Physics event: jumps=112 landings=297 y=30.000 vy=0.000 grounded=1
+12-29 16:16:06.641  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7860; 3120x1440; reason=tick
+12-29 16:16:06.977  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:06.983  6419  6419 I Ovirix  : Physics event: jumps=113 landings=297 y=30.113 vy=6.667 grounded=0
+12-29 16:16:07.300  6419  6419 I Ovirix  : Perf: fps=59.99 frame_ms=16.646 tick_p95_ms=20.026 tick_max_ms=23.521 gen_ms=0.576 mesh_ms=0.519 upload_ms=0.043 resident=150 limit=150 gpu=150 drawn=32 generated=1851 unloaded=1701 center=11,-46 uploads_total=5589 presented_total=7899
+12-29 16:16:07.300  6419  6419 I Ovirix  : Player: pos=176.709,31.195,-722.671 yaw=0.082 pitch=0.000 ground=0 jumps=113 landings=297 walls=1344 steps=16856 move=-0.00,1.00 run=1
+12-29 16:16:07.300  6419  6419 I Ovirix  : Target: block=176,32,-724 face=0,0,1 distance=0.33
+12-29 16:16:07.644  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7920; 3120x1440; reason=tick
+12-29 16:16:07.666  6419  6419 I Ovirix  : Physics event: jumps=113 landings=298 y=30.000 vy=0.000 grounded=1
+12-29 16:16:08.075  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:08.083  6419  6419 I Ovirix  : Physics event: jumps=114 landings=298 y=30.113 vy=6.667 grounded=0
+12-29 16:16:08.316  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.675 tick_p95_ms=16.726 tick_max_ms=16.992 gen_ms=0.576 mesh_ms=0.519 upload_ms=0.043 resident=150 limit=150 gpu=150 drawn=31 generated=1851 unloaded=1701 center=11,-46 uploads_total=5589 presented_total=7960
+12-29 16:16:08.317  6419  6419 I Ovirix  : Player: pos=177.337,31.105,-722.969 yaw=0.124 pitch=0.000 ground=0 jumps=114 landings=298 walls=1460 steps=16978 move=-0.00,1.00 run=1
+12-29 16:16:08.643  6419  6419 I Ovirix  : Frame presented: generation=1; frame=7980; 3120x1440; reason=tick
+12-29 16:16:08.766  6419  6419 I Ovirix  : Physics event: jumps=114 landings=299 y=30.000 vy=0.000 grounded=1
+12-29 16:16:09.228  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:09.233  6419  6419 I Ovirix  : Physics event: jumps=115 landings=299 y=30.113 vy=6.667 grounded=0
+12-29 16:16:09.333  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.695 tick_p95_ms=16.878 tick_max_ms=16.960 gen_ms=0.576 mesh_ms=0.519 upload_ms=0.043 resident=150 limit=150 gpu=150 drawn=27 generated=1851 unloaded=1701 center=11,-46 uploads_total=5589 presented_total=8021
+12-29 16:16:09.333  6419  6419 I Ovirix  : Player: pos=178.242,30.671,-729.000 yaw=0.175 pitch=0.000 ground=0 jumps=115 landings=299 walls=1460 steps=17100 move=-0.00,1.00 run=1
+12-29 16:16:09.644  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8040; 3120x1440; reason=tick
+12-29 16:16:09.917  6419  6419 I Ovirix  : Physics event: jumps=115 landings=300 y=30.000 vy=0.000 grounded=1
+12-29 16:16:10.328  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:10.333  6419  6419 I Ovirix  : Physics event: jumps=116 landings=300 y=30.113 vy=6.667 grounded=0
+12-29 16:16:10.350  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.658 tick_p95_ms=16.705 tick_max_ms=16.922 gen_ms=0.576 mesh_ms=0.519 upload_ms=0.043 resident=150 limit=150 gpu=150 drawn=22 generated=1851 unloaded=1701 center=11,-46 uploads_total=5589 presented_total=8082
+12-29 16:16:10.350  6419  6419 I Ovirix  : Player: pos=179.458,30.220,-734.977 yaw=0.228 pitch=0.000 ground=0 jumps=116 landings=300 walls=1460 steps=17222 move=-0.00,1.00 run=1
+12-29 16:16:10.761  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8100; 3120x1440; reason=tick
+12-29 16:16:11.036  6419  6419 I Ovirix  : Physics event: jumps=116 landings=301 y=30.000 vy=0.000 grounded=1
+12-29 16:16:11.366  6419  6419 I Ovirix  : Perf: fps=48.20 frame_ms=16.664 tick_p95_ms=33.687 tick_max_ms=83.929 gen_ms=0.794 mesh_ms=0.127 upload_ms=0.009 resident=150 limit=150 gpu=142 drawn=25 generated=1881 unloaded=1731 center=11,-47 uploads_total=5663 presented_total=8131
+12-29 16:16:11.366  6419  6419 I Ovirix  : Player: pos=180.961,30.000,-740.888 yaw=0.271 pitch=0.000 ground=1 jumps=116 landings=301 walls=1460 steps=17344 move=-0.00,1.00 run=1
+12-29 16:16:11.441  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:11.450  6419  6419 I Ovirix  : Physics event: jumps=117 landings=301 y=30.113 vy=6.667 grounded=0
+12-29 16:16:11.843  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8160; 3120x1440; reason=tick
+12-29 16:16:12.133  6419  6419 I Ovirix  : Physics event: jumps=117 landings=302 y=30.000 vy=0.000 grounded=1
+12-29 16:16:12.367  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.703 tick_p95_ms=16.897 tick_max_ms=17.387 gen_ms=0.794 mesh_ms=0.398 upload_ms=0.034 resident=150 limit=150 gpu=150 drawn=23 generated=1881 unloaded=1731 center=11,-47 uploads_total=5684 presented_total=8191
+12-29 16:16:12.367  6419  6419 I Ovirix  : Player: pos=182.722,29.436,-746.623 yaw=0.323 pitch=0.000 ground=0 jumps=117 landings=302 walls=1460 steps=17464 move=-0.00,1.00 run=1
+12-29 16:16:12.450  6419  6419 I Ovirix  : Physics event: jumps=117 landings=303 y=29.024 vy=0.000 grounded=1
+12-29 16:16:12.500  6419  6419 I Ovirix  : Physics event: jumps=117 landings=304 y=29.003 vy=0.000 grounded=1
+12-29 16:16:12.516  6419  6419 I Ovirix  : Physics event: jumps=117 landings=305 y=29.002 vy=0.000 grounded=1
+12-29 16:16:12.533  6419  6419 I Ovirix  : Physics event: jumps=117 landings=306 y=29.000 vy=0.000 grounded=1
+12-29 16:16:12.544  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:12.550  6419  6419 I Ovirix  : Physics event: jumps=118 landings=306 y=29.113 vy=6.667 grounded=0
+12-29 16:16:12.843  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8220; 3120x1440; reason=tick
+12-29 16:16:13.233  6419  6419 I Ovirix  : Physics event: jumps=118 landings=307 y=29.000 vy=0.000 grounded=1
+12-29 16:16:13.432  6419  6419 I Ovirix  : Perf: fps=56.56 frame_ms=77.573 tick_p95_ms=16.722 tick_max_ms=77.573 gen_ms=4.471 mesh_ms=20.323 upload_ms=0.064 resident=122 limit=150 gpu=120 drawn=18 generated=1883 unloaded=1761 center=11,-48 uploads_total=5686 presented_total=8251
+12-29 16:16:13.432  6419  6419 I Ovirix  : Player: pos=184.896,29.000,-752.588 yaw=0.371 pitch=0.000 ground=1 jumps=118 landings=307 walls=1460 steps=17591 move=-0.00,1.00 run=1
+12-29 16:16:13.721  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:13.733  6419  6419 I Ovirix  : Physics event: jumps=119 landings=307 y=29.113 vy=6.667 grounded=0
+12-29 16:16:14.002  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8280; 3120x1440; reason=tick
+12-29 16:16:14.416  6419  6419 I Ovirix  : Physics event: jumps=119 landings=308 y=29.000 vy=0.000 grounded=1
+12-29 16:16:14.433  6419  6419 I Ovirix  : Perf: fps=53.69 frame_ms=16.675 tick_p95_ms=30.873 tick_max_ms=37.465 gen_ms=0.486 mesh_ms=0.388 upload_ms=0.032 resident=150 limit=150 gpu=150 drawn=24 generated=1911 unloaded=1761 center=11,-48 uploads_total=5780 presented_total=8305
+12-29 16:16:14.433  6419  6419 I Ovirix  : Player: pos=187.173,29.000,-758.193 yaw=0.402 pitch=0.000 ground=1 jumps=119 landings=308 walls=1460 steps=17712 move=-0.00,1.00 run=1
+12-29 16:16:14.844  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:14.850  6419  6419 I Ovirix  : Physics event: jumps=120 landings=308 y=29.113 vy=6.667 grounded=0
+12-29 16:16:15.011  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8340; 3120x1440; reason=tick
+12-29 16:16:15.450  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.645 tick_p95_ms=16.884 tick_max_ms=17.259 gen_ms=0.486 mesh_ms=0.388 upload_ms=0.032 resident=150 limit=150 gpu=150 drawn=19 generated=1911 unloaded=1761 center=11,-48 uploads_total=5780 presented_total=8366
+12-29 16:16:15.450  6419  6419 I Ovirix  : Player: pos=189.654,29.463,-763.766 yaw=0.433 pitch=0.000 ground=0 jumps=120 landings=308 walls=1460 steps=17834 move=-0.00,1.00 run=1
+12-29 16:16:15.533  6419  6419 I Ovirix  : Physics event: jumps=120 landings=309 y=29.000 vy=0.000 grounded=1
+12-29 16:16:15.994  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:16.000  6419  6419 I Ovirix  : Physics event: jumps=121 landings=309 y=29.113 vy=6.667 grounded=0
+12-29 16:16:16.010  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8400; 3120x1440; reason=tick
+12-29 16:16:16.460  6419  6419 I Ovirix  : Perf: fps=56.52 frame_ms=75.200 tick_p95_ms=17.012 tick_max_ms=75.200 gen_ms=1.537 mesh_ms=18.943 upload_ms=0.103 resident=122 limit=150 gpu=120 drawn=17 generated=1913 unloaded=1791 center=12,-48 uploads_total=5782 presented_total=8423
+12-29 16:16:16.460  6419  6419 I Ovirix  : Player: pos=192.244,30.030,-767.110 yaw=0.449 pitch=0.000 ground=0 jumps=121 landings=309 walls=1507 steps=17955 move=-0.00,1.00 run=1
+12-29 16:16:16.482  6419  6419 I Ovirix  : Physics event: jumps=121 landings=310 y=30.007 vy=0.000 grounded=1
+12-29 16:16:16.545  6419  6419 I Ovirix  : Physics event: jumps=121 landings=313 y=30.000 vy=0.000 grounded=1
+12-29 16:16:17.220  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:17.222  6419  6419 I Ovirix  : Physics event: jumps=122 landings=313 y=30.113 vy=6.667 grounded=0
+12-29 16:16:17.248  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8460; 3120x1440; reason=tick
+12-29 16:16:17.467  6419  6419 I Ovirix  : Perf: fps=48.61 frame_ms=16.509 tick_p95_ms=33.176 tick_max_ms=54.482 gen_ms=0.957 mesh_ms=0.127 upload_ms=0.015 resident=147 limit=150 gpu=118 drawn=27 generated=1962 unloaded=1815 center=12,-49 uploads_total=5880 presented_total=8472
+12-29 16:16:17.467  6419  6419 I Ovirix  : Player: pos=194.883,31.134,-772.555 yaw=0.452 pitch=0.000 ground=0 jumps=122 landings=313 walls=1507 steps=18076 move=-0.00,1.00 run=1
+12-29 16:16:17.699  6419  6419 I Ovirix  : Physics event: jumps=122 landings=314 y=31.006 vy=-0.167 grounded=0
+12-29 16:16:17.716  6419  6419 I Ovirix  : Physics event: jumps=122 landings=315 y=31.003 vy=0.000 grounded=1
+12-29 16:16:17.733  6419  6419 I Ovirix  : Physics event: jumps=122 landings=316 y=31.002 vy=0.000 grounded=1
+12-29 16:16:17.749  6419  6419 I Ovirix  : Physics event: jumps=122 landings=317 y=31.000 vy=0.000 grounded=1
+12-29 16:16:18.243  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:18.250  6419  6419 I Ovirix  : Physics event: jumps=123 landings=317 y=31.113 vy=6.667 grounded=0
+12-29 16:16:18.277  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8520; 3120x1440; reason=tick
+12-29 16:16:18.466  6419  6419 I Ovirix  : Perf: fps=59.00 frame_ms=16.545 tick_p95_ms=24.382 tick_max_ms=27.901 gen_ms=0.547 mesh_ms=0.442 upload_ms=0.027 resident=150 limit=150 gpu=150 drawn=25 generated=1965 unloaded=1815 center=12,-49 uploads_total=5934 presented_total=8531
+12-29 16:16:18.466  6419  6419 I Ovirix  : Player: pos=197.488,32.070,-777.960 yaw=0.444 pitch=0.000 ground=0 jumps=123 landings=317 walls=1507 steps=18196 move=-0.00,1.00 run=1
+12-29 16:16:18.933  6419  6419 I Ovirix  : Physics event: jumps=123 landings=318 y=31.000 vy=0.000 grounded=1
+12-29 16:16:19.277  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8580; 3120x1440; reason=tick
+12-29 16:16:19.395  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:19.400  6419  6419 I Ovirix  : Physics event: jumps=124 landings=318 y=31.113 vy=6.667 grounded=0
+12-29 16:16:19.483  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.717 tick_p95_ms=16.703 tick_max_ms=16.717 gen_ms=0.547 mesh_ms=0.442 upload_ms=0.027 resident=150 limit=150 gpu=150 drawn=23 generated=1965 unloaded=1815 center=12,-49 uploads_total=5934 presented_total=8592
+12-29 16:16:19.483  6419  6419 I Ovirix  : Player: pos=200.052,31.592,-781.673 yaw=0.423 pitch=0.000 ground=0 jumps=124 landings=318 walls=1547 steps=18318 move=-0.00,1.00 run=1
+12-29 16:16:19.883  6419  6419 I Ovirix  : Physics event: jumps=124 landings=319 y=32.006 vy=-0.167 grounded=0
+12-29 16:16:19.900  6419  6419 I Ovirix  : Physics event: jumps=124 landings=320 y=32.003 vy=0.000 grounded=1
+12-29 16:16:19.916  6419  6419 I Ovirix  : Physics event: jumps=124 landings=321 y=32.002 vy=0.000 grounded=1
+12-29 16:16:19.933  6419  6419 I Ovirix  : Physics event: jumps=124 landings=322 y=32.000 vy=0.000 grounded=1
+12-29 16:16:20.407  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8640; 3120x1440; reason=tick
+12-29 16:16:20.513  6419  6419 I Ovirix  : Perf: fps=52.46 frame_ms=29.506 tick_p95_ms=29.506 tick_max_ms=61.956 gen_ms=0.472 mesh_ms=12.730 upload_ms=0.017 resident=142 limit=150 gpu=128 drawn=22 generated=1987 unloaded=1845 center=12,-50 uploads_total=5976 presented_total=8646
+12-29 16:16:20.513  6419  6419 I Ovirix  : Player: pos=202.493,32.000,-786.724 yaw=0.396 pitch=0.000 ground=1 jumps=124 landings=322 walls=1560 steps=18441 move=-0.00,1.00 run=1
+12-29 16:16:20.513  6419  6419 I Ovirix  : Target: block=204,33,-793 face=0,0,1 distance=5.72
+12-29 16:16:20.586  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:20.588  6419  6419 I Ovirix  : Physics event: jumps=125 landings=322 y=32.113 vy=6.667 grounded=0
+12-29 16:16:21.066  6419  6419 I Ovirix  : Physics event: jumps=125 landings=323 y=33.006 vy=-0.167 grounded=0
+12-29 16:16:21.083  6419  6419 I Ovirix  : Physics event: jumps=125 landings=324 y=33.003 vy=0.000 grounded=1
+12-29 16:16:21.099  6419  6419 I Ovirix  : Physics event: jumps=125 landings=325 y=33.002 vy=0.000 grounded=1
+12-29 16:16:21.117  6419  6419 I Ovirix  : Physics event: jumps=125 landings=326 y=33.000 vy=0.000 grounded=1
+12-29 16:16:21.410  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8700; 3120x1440; reason=tick
+12-29 16:16:21.516  6419  6419 I Ovirix  : Perf: fps=59.77 frame_ms=16.662 tick_p95_ms=21.222 tick_max_ms=32.871 gen_ms=0.455 mesh_ms=0.295 upload_ms=0.021 resident=150 limit=150 gpu=150 drawn=26 generated=1995 unloaded=1845 center=12,-50 uploads_total=6030 presented_total=8706
+12-29 16:16:21.516  6419  6419 I Ovirix  : Player: pos=204.306,33.000,-791.698 yaw=0.357 pitch=0.000 ground=1 jumps=125 landings=326 walls=1596 steps=18562 move=-0.00,1.00 run=1
+12-29 16:16:21.516  6419  6419 I Ovirix  : Target: block=205,34,-797 face=0,0,1 distance=4.59
+12-29 16:16:21.678  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:21.683  6419  6419 I Ovirix  : Physics event: jumps=126 landings=326 y=33.113 vy=6.667 grounded=0
+12-29 16:16:22.166  6419  6419 I Ovirix  : Physics event: jumps=126 landings=327 y=34.006 vy=-0.167 grounded=0
+12-29 16:16:22.183  6419  6419 I Ovirix  : Physics event: jumps=126 landings=328 y=34.003 vy=0.000 grounded=1
+12-29 16:16:22.200  6419  6419 I Ovirix  : Physics event: jumps=126 landings=329 y=34.002 vy=0.000 grounded=1
+12-29 16:16:22.216  6419  6419 I Ovirix  : Physics event: jumps=126 landings=330 y=34.000 vy=0.000 grounded=1
+12-29 16:16:22.408  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8760; 3120x1440; reason=tick
+12-29 16:16:22.516  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.648 tick_p95_ms=16.869 tick_max_ms=17.006 gen_ms=0.455 mesh_ms=0.295 upload_ms=0.021 resident=150 limit=150 gpu=150 drawn=21 generated=1995 unloaded=1845 center=12,-50 uploads_total=6030 presented_total=8766
+12-29 16:16:22.516  6419  6419 I Ovirix  : Player: pos=205.908,34.000,-795.349 yaw=0.308 pitch=0.000 ground=1 jumps=126 landings=330 walls=1660 steps=18682 move=-0.00,1.00 run=1
+12-29 16:16:22.516  6419  6419 I Ovirix  : Target: block=207,35,-802 face=0,0,1 distance=5.93
+12-29 16:16:22.828  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:22.833  6419  6419 I Ovirix  : Physics event: jumps=127 landings=330 y=34.113 vy=6.667 grounded=0
+12-29 16:16:23.316  6419  6419 I Ovirix  : Physics event: jumps=127 landings=331 y=35.006 vy=-0.167 grounded=0
+12-29 16:16:23.333  6419  6419 I Ovirix  : Physics event: jumps=127 landings=332 y=35.003 vy=0.000 grounded=1
+12-29 16:16:23.350  6419  6419 I Ovirix  : Physics event: jumps=127 landings=333 y=35.002 vy=0.000 grounded=1
+12-29 16:16:23.366  6419  6419 I Ovirix  : Physics event: jumps=127 landings=334 y=35.000 vy=0.000 grounded=1
+12-29 16:16:23.404  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8820; 3120x1440; reason=tick
+12-29 16:16:23.517  6419  6419 I Ovirix  : Perf: fps=59.99 frame_ms=16.863 tick_p95_ms=16.871 tick_max_ms=32.791 gen_ms=0.455 mesh_ms=0.295 upload_ms=0.021 resident=150 limit=150 gpu=150 drawn=17 generated=1995 unloaded=1845 center=12,-50 uploads_total=6030 presented_total=8826
+12-29 16:16:23.517  6419  6419 I Ovirix  : Player: pos=207.472,35.000,-798.528 yaw=0.255 pitch=0.000 ground=1 jumps=127 landings=334 walls=1721 steps=18802 move=-0.00,1.00 run=1
+12-29 16:16:24.040  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:24.051  6419  6419 I Ovirix  : Physics event: jumps=128 landings=334 y=35.113 vy=6.667 grounded=0
+12-29 16:16:24.537  6419  6419 I Ovirix  : Physics event: jumps=128 landings=335 y=36.006 vy=-0.167 grounded=0
+12-29 16:16:24.537  6419  6419 I Ovirix  : Perf: fps=50.96 frame_ms=20.680 tick_p95_ms=39.124 tick_max_ms=45.715 gen_ms=0.501 mesh_ms=0.108 upload_ms=0.005 resident=132 limit=150 gpu=108 drawn=17 generated=2031 unloaded=1899 center=13,-51 uploads_total=6100 presented_total=8878
+12-29 16:16:24.537  6419  6419 I Ovirix  : Player: pos=208.879,36.006,-802.370 yaw=0.214 pitch=0.000 ground=0 jumps=128 landings=335 walls=1764 steps=18924 move=-0.00,1.00 run=1
+12-29 16:16:24.550  6419  6419 I Ovirix  : Physics event: jumps=128 landings=336 y=36.003 vy=0.000 grounded=1
+12-29 16:16:24.565  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8880; 3120x1440; reason=tick
+12-29 16:16:24.567  6419  6419 I Ovirix  : Physics event: jumps=128 landings=337 y=36.002 vy=0.000 grounded=1
+12-29 16:16:24.583  6419  6419 I Ovirix  : Physics event: jumps=128 landings=338 y=36.000 vy=0.000 grounded=1
+12-29 16:16:25.138  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:25.150  6419  6419 I Ovirix  : Physics event: jumps=129 landings=338 y=36.113 vy=6.667 grounded=0
+12-29 16:16:25.550  6419  6419 I Ovirix  : Perf: fps=57.27 frame_ms=16.513 tick_p95_ms=29.498 tick_max_ms=34.260 gen_ms=0.429 mesh_ms=0.448 upload_ms=0.036 resident=150 limit=150 gpu=150 drawn=26 generated=2049 unloaded=1899 center=13,-51 uploads_total=6177 presented_total=8936
+12-29 16:16:25.550  6419  6419 I Ovirix  : Player: pos=210.047,37.146,-807.914 yaw=0.168 pitch=0.000 ground=0 jumps=129 landings=338 walls=1773 steps=19046 move=-0.00,1.00 run=1
+12-29 16:16:25.609  6419  6419 I Ovirix  : Frame presented: generation=1; frame=8940; 3120x1440; reason=tick
+12-29 16:16:25.633  6419  6419 I Ovirix  : Physics event: jumps=129 landings=339 y=37.006 vy=-0.167 grounded=0
+12-29 16:16:25.650  6419  6419 I Ovirix  : Physics event: jumps=129 landings=340 y=37.003 vy=0.000 grounded=1
+12-29 16:16:25.666  6419  6419 I Ovirix  : Physics event: jumps=129 landings=341 y=37.002 vy=0.000 grounded=1
+12-29 16:16:25.683  6419  6419 I Ovirix  : Physics event: jumps=129 landings=342 y=37.000 vy=0.000 grounded=1
+12-29 16:16:26.245  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:26.250  6419  6419 I Ovirix  : Physics event: jumps=130 landings=342 y=37.113 vy=6.667 grounded=0
+12-29 16:16:26.550  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.667 tick_p95_ms=16.892 tick_max_ms=17.157 gen_ms=0.429 mesh_ms=0.448 upload_ms=0.036 resident=150 limit=150 gpu=150 drawn=18 generated=2049 unloaded=1899 center=13,-51 uploads_total=6177 presented_total=8996
+12-29 16:16:26.550  6419  6419 I Ovirix  : Player: pos=210.908,38.188,-813.306 yaw=0.121 pitch=0.000 ground=0 jumps=130 landings=342 walls=1784 steps=19166 move=-0.00,1.00 run=1
+12-29 16:16:26.610  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9000; 3120x1440; reason=tick
+12-29 16:16:26.733  6419  6419 I Ovirix  : Physics event: jumps=130 landings=343 y=38.006 vy=-0.167 grounded=0
+12-29 16:16:26.750  6419  6419 I Ovirix  : Physics event: jumps=130 landings=344 y=38.003 vy=0.000 grounded=1
+12-29 16:16:26.766  6419  6419 I Ovirix  : Physics event: jumps=130 landings=345 y=38.002 vy=0.000 grounded=1
+12-29 16:16:26.783  6419  6419 I Ovirix  : Physics event: jumps=130 landings=346 y=38.000 vy=0.000 grounded=1
+12-29 16:16:27.426  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:27.426  6419  6419 I Ovirix  : Physics event: jumps=131 landings=346 y=38.167 vy=6.500 grounded=0
+12-29 16:16:27.552  6419  6419 I Ovirix  : Perf: fps=52.97 frame_ms=34.008 tick_p95_ms=31.508 tick_max_ms=45.733 gen_ms=2.267 mesh_ms=14.020 upload_ms=0.029 resident=145 limit=150 gpu=128 drawn=17 generated=2074 unloaded=1929 center=13,-52 uploads_total=6225 presented_total=9049
+12-29 16:16:27.552  6419  6419 I Ovirix  : Player: pos=211.528,38.813,-819.273 yaw=0.091 pitch=0.000 ground=0 jumps=131 landings=346 walls=1784 steps=19286 move=-0.00,1.00 run=1
+12-29 16:16:27.740  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9060; 3120x1440; reason=tick
+12-29 16:16:27.899  6419  6419 I Ovirix  : Physics event: jumps=131 landings=347 y=39.006 vy=-0.167 grounded=0
+12-29 16:16:27.916  6419  6419 I Ovirix  : Physics event: jumps=131 landings=348 y=39.003 vy=0.000 grounded=1
+12-29 16:16:27.933  6419  6419 I Ovirix  : Physics event: jumps=131 landings=349 y=39.002 vy=0.000 grounded=1
+12-29 16:16:27.949  6419  6419 I Ovirix  : Physics event: jumps=131 landings=350 y=39.000 vy=0.000 grounded=1
+12-29 16:16:28.512  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:28.516  6419  6419 I Ovirix  : Physics event: jumps=132 landings=350 y=39.113 vy=6.667 grounded=0
+12-29 16:16:28.566  6419  6419 I Ovirix  : Perf: fps=60.04 frame_ms=16.667 tick_p95_ms=18.810 tick_max_ms=26.203 gen_ms=0.433 mesh_ms=0.265 upload_ms=0.028 resident=150 limit=150 gpu=150 drawn=19 generated=2079 unloaded=1929 center=13,-52 uploads_total=6271 presented_total=9110
+12-29 16:16:28.566  6419  6419 I Ovirix  : Player: pos=211.990,39.417,-825.355 yaw=0.062 pitch=0.000 ground=0 jumps=132 landings=350 walls=1784 steps=19408 move=-0.00,1.00 run=1
+12-29 16:16:28.728  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9120; 3120x1440; reason=tick
+12-29 16:16:29.000  6419  6419 I Ovirix  : Physics event: jumps=132 landings=351 y=40.006 vy=-0.167 grounded=0
+12-29 16:16:29.016  6419  6419 I Ovirix  : Physics event: jumps=132 landings=352 y=40.003 vy=0.000 grounded=1
+12-29 16:16:29.033  6419  6419 I Ovirix  : Physics event: jumps=132 landings=353 y=40.002 vy=0.000 grounded=1
+12-29 16:16:29.050  6419  6419 I Ovirix  : Physics event: jumps=132 landings=354 y=40.000 vy=0.000 grounded=1
+12-29 16:16:29.567  6419  6419 I Ovirix  : Perf: fps=59.97 frame_ms=17.176 tick_p95_ms=16.890 tick_max_ms=17.176 gen_ms=0.433 mesh_ms=0.265 upload_ms=0.028 resident=150 limit=150 gpu=150 drawn=14 generated=2079 unloaded=1929 center=13,-52 uploads_total=6271 presented_total=9170
+12-29 16:16:29.567  6419  6419 I Ovirix  : Player: pos=212.308,40.000,-831.346 yaw=0.045 pitch=0.000 ground=1 jumps=132 landings=354 walls=1784 steps=19528 move=-0.00,1.00 run=1
+12-29 16:16:29.659  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:29.666  6419  6419 I Ovirix  : Physics event: jumps=133 landings=354 y=40.113 vy=6.667 grounded=0
+12-29 16:16:29.780  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9180; 3120x1440; reason=tick
+12-29 16:16:30.352  6419  6419 I Ovirix  : Physics event: jumps=133 landings=355 y=40.000 vy=0.000 grounded=1
+12-29 16:16:30.583  6419  6419 I Ovirix  : Perf: fps=54.12 frame_ms=16.853 tick_p95_ms=33.082 tick_max_ms=47.702 gen_ms=0.423 mesh_ms=0.187 upload_ms=0.016 resident=150 limit=150 gpu=150 drawn=23 generated=2109 unloaded=1959 center=13,-53 uploads_total=6365 presented_total=9225
+12-29 16:16:30.583  6419  6419 I Ovirix  : Player: pos=212.572,40.000,-835.690 yaw=0.043 pitch=0.000 ground=1 jumps=133 landings=355 walls=1819 steps=19650 move=-0.00,1.00 run=1
+12-29 16:16:30.795  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:30.800  6419  6419 I Ovirix  : Physics event: jumps=134 landings=355 y=40.113 vy=6.667 grounded=0
+12-29 16:16:30.827  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9240; 3120x1440; reason=tick
+12-29 16:16:31.283  6419  6419 I Ovirix  : Physics event: jumps=134 landings=356 y=41.006 vy=-0.167 grounded=0
+12-29 16:16:31.300  6419  6419 I Ovirix  : Physics event: jumps=134 landings=357 y=41.003 vy=0.000 grounded=1
+12-29 16:16:31.316  6419  6419 I Ovirix  : Physics event: jumps=134 landings=358 y=41.002 vy=0.000 grounded=1
+12-29 16:16:31.333  6419  6419 I Ovirix  : Physics event: jumps=134 landings=359 y=41.000 vy=0.000 grounded=1
+12-29 16:16:31.583  6419  6419 I Ovirix  : Perf: fps=59.99 frame_ms=16.930 tick_p95_ms=16.930 tick_max_ms=17.015 gen_ms=0.423 mesh_ms=0.187 upload_ms=0.016 resident=150 limit=150 gpu=150 drawn=20 generated=2109 unloaded=1959 center=13,-53 uploads_total=6365 presented_total=9285
+12-29 16:16:31.583  6419  6419 I Ovirix  : Player: pos=212.848,41.000,-839.235 yaw=0.051 pitch=0.000 ground=1 jumps=134 landings=359 walls=1868 steps=19770 move=-0.00,1.00 run=1
+12-29 16:16:31.824  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9300; 3120x1440; reason=tick
+12-29 16:16:31.895  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:31.916  6419  6419 I Ovirix  : Physics event: jumps=134 landings=360 y=40.023 vy=-0.167 grounded=0
+12-29 16:16:31.966  6419  6419 I Ovirix  : Physics event: jumps=134 landings=361 y=40.002 vy=-0.167 grounded=0
+12-29 16:16:31.983  6419  6419 I Ovirix  : Physics event: jumps=134 landings=362 y=40.000 vy=-0.167 grounded=0
+12-29 16:16:32.000  6419  6419 I Ovirix  : Physics event: jumps=134 landings=363 y=40.000 vy=0.000 grounded=1
+12-29 16:16:32.600  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.657 tick_p95_ms=16.714 tick_max_ms=17.178 gen_ms=0.423 mesh_ms=0.187 upload_ms=0.016 resident=150 limit=150 gpu=150 drawn=16 generated=2109 unloaded=1959 center=13,-53 uploads_total=6365 presented_total=9346
+12-29 16:16:32.600  6419  6419 I Ovirix  : Player: pos=213.224,40.000,-845.323 yaw=0.074 pitch=0.000 ground=1 jumps=134 landings=363 walls=1868 steps=19892 move=-0.00,1.00 run=1
+12-29 16:16:32.827  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9360; 3120x1440; reason=tick
+12-29 16:16:32.994  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:33.124  6419  6419 I Ovirix  : Physics event: jumps=134 landings=364 y=39.003 vy=-0.833 grounded=0
+12-29 16:16:33.157  6419  6419 I Ovirix  : Physics event: jumps=134 landings=366 y=39.000 vy=-0.167 grounded=0
+12-29 16:16:33.196  6419  6419 I Ovirix  : Physics event: jumps=134 landings=367 y=39.000 vy=0.000 grounded=1
+12-29 16:16:33.602  6419  6419 I Ovirix  : Perf: fps=52.89 frame_ms=19.022 tick_p95_ms=32.088 tick_max_ms=53.768 gen_ms=0.443 mesh_ms=0.102 upload_ms=0.009 resident=146 limit=150 gpu=129 drawn=18 generated=2135 unloaded=1989 center=13,-54 uploads_total=6415 presented_total=9399
+12-29 16:16:33.602  6419  6419 I Ovirix  : Player: pos=213.744,39.000,-851.301 yaw=0.098 pitch=0.000 ground=1 jumps=134 landings=367 walls=1868 steps=20012 move=-0.00,1.00 run=1
+12-29 16:16:33.954  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9420; 3120x1440; reason=tick
+12-29 16:16:34.108  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:34.116  6419  6419 I Ovirix  : Physics event: jumps=135 landings=367 y=39.113 vy=6.667 grounded=0
+12-29 16:16:34.617  6419  6419 I Ovirix  : Perf: fps=59.14 frame_ms=16.847 tick_p95_ms=19.575 tick_max_ms=29.909 gen_ms=0.436 mesh_ms=0.265 upload_ms=0.019 resident=150 limit=150 gpu=150 drawn=19 generated=2139 unloaded=1989 center=13,-54 uploads_total=6459 presented_total=9459
+12-29 16:16:34.617  6419  6419 I Ovirix  : Player: pos=214.461,39.905,-857.357 yaw=0.140 pitch=0.000 ground=0 jumps=135 landings=367 walls=1868 steps=20134 move=-0.00,1.00 run=1
+12-29 16:16:34.800  6419  6419 I Ovirix  : Physics event: jumps=135 landings=368 y=39.000 vy=0.000 grounded=1
+12-29 16:16:34.958  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9480; 3120x1440; reason=tick
+12-29 16:16:35.211  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:35.216  6419  6419 I Ovirix  : Physics event: jumps=136 landings=368 y=39.113 vy=6.667 grounded=0
+12-29 16:16:35.633  6419  6419 I Ovirix  : Perf: fps=60.01 frame_ms=16.701 tick_p95_ms=16.717 tick_max_ms=17.122 gen_ms=0.436 mesh_ms=0.265 upload_ms=0.019 resident=150 limit=150 gpu=150 drawn=17 generated=2139 unloaded=1989 center=13,-54 uploads_total=6459 presented_total=9520
+12-29 16:16:35.633  6419  6419 I Ovirix  : Player: pos=215.460,40.120,-863.375 yaw=0.190 pitch=0.000 ground=0 jumps=136 landings=368 walls=1868 steps=20256 move=-0.00,1.00 run=1
+12-29 16:16:35.901  6419  6419 I Ovirix  : Physics event: jumps=136 landings=369 y=39.000 vy=0.000 grounded=1
+12-29 16:16:36.056  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9540; 3120x1440; reason=tick
+12-29 16:16:36.403  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:36.403  6419  6419 I Ovirix  : Physics event: jumps=137 landings=369 y=39.113 vy=6.667 grounded=0
+12-29 16:16:36.650  6419  6419 I Ovirix  : Perf: fps=54.10 frame_ms=16.701 tick_p95_ms=32.978 tick_max_ms=48.395 gen_ms=0.431 mesh_ms=0.237 upload_ms=0.021 resident=150 limit=150 gpu=149 drawn=22 generated=2169 unloaded=2019 center=13,-55 uploads_total=6553 presented_total=9575
+12-29 16:16:36.650  6419  6419 I Ovirix  : Player: pos=216.731,40.134,-869.341 yaw=0.229 pitch=0.000 ground=0 jumps=137 landings=369 walls=1868 steps=20378 move=-0.00,1.00 run=1
+12-29 16:16:37.056  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9600; 3120x1440; reason=tick
+12-29 16:16:37.200  6419  6419 I Ovirix  : Physics event: jumps=137 landings=370 y=38.057 vy=0.000 grounded=1
+12-29 16:16:37.283  6419  6419 I Ovirix  : Physics event: jumps=137 landings=371 y=38.006 vy=-0.167 grounded=0
+12-29 16:16:37.300  6419  6419 I Ovirix  : Physics event: jumps=137 landings=372 y=38.003 vy=0.000 grounded=1
+12-29 16:16:37.317  6419  6419 I Ovirix  : Physics event: jumps=137 landings=373 y=38.002 vy=0.000 grounded=1
+12-29 16:16:37.333  6419  6419 I Ovirix  : Physics event: jumps=137 landings=374 y=38.000 vy=0.000 grounded=1
+12-29 16:16:37.461  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:37.466  6419  6419 I Ovirix  : Physics event: jumps=138 landings=374 y=38.113 vy=6.667 grounded=0
+12-29 16:16:37.650  6419  6419 I Ovirix  : Perf: fps=59.97 frame_ms=17.147 tick_p95_ms=17.153 tick_max_ms=17.248 gen_ms=0.431 mesh_ms=0.309 upload_ms=0.035 resident=150 limit=150 gpu=150 drawn=19 generated=2169 unloaded=2019 center=13,-55 uploads_total=6554 presented_total=9635
+12-29 16:16:37.650  6419  6419 I Ovirix  : Player: pos=218.262,38.984,-875.141 yaw=0.284 pitch=0.000 ground=0 jumps=138 landings=374 walls=1868 steps=20498 move=-0.00,1.00 run=1
+12-29 16:16:38.060  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9660; 3120x1440; reason=tick
+12-29 16:16:38.150  6419  6419 I Ovirix  : Physics event: jumps=138 landings=375 y=38.000 vy=0.000 grounded=1
+12-29 16:16:38.520  6419  6419 I Ovirix  : Physics event: jumps=138 landings=376 y=37.024 vy=0.000 grounded=1
+12-29 16:16:38.609  6419  6419 I Ovirix  : Physics event: jumps=138 landings=379 y=37.000 vy=0.000 grounded=1
+12-29 16:16:38.677  6419  6419 I Ovirix  : Perf: fps=53.66 frame_ms=67.454 tick_p95_ms=17.223 tick_max_ms=67.454 gen_ms=1.915 mesh_ms=24.401 upload_ms=0.024 resident=124 limit=150 gpu=120 drawn=16 generated=2173 unloaded=2049 center=13,-56 uploads_total=6560 presented_total=9690
+12-29 16:16:38.677  6419  6419 I Ovirix  : Player: pos=220.148,37.000,-880.994 yaw=0.333 pitch=0.000 ground=1 jumps=138 landings=379 walls=1868 steps=20621 move=-0.00,1.00 run=1
+12-29 16:16:38.681  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:38.684  6419  6419 I Ovirix  : Physics event: jumps=139 landings=379 y=37.057 vy=6.833 grounded=0
+12-29 16:16:39.252  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9720; 3120x1440; reason=tick
+12-29 16:16:39.499  6419  6419 I Ovirix  : Physics event: jumps=139 landings=380 y=36.056 vy=-0.167 grounded=0
+12-29 16:16:39.566  6419  6419 I Ovirix  : Physics event: jumps=139 landings=381 y=36.007 vy=0.000 grounded=1
+12-29 16:16:39.600  6419  6419 I Ovirix  : Physics event: jumps=139 landings=382 y=36.002 vy=-0.167 grounded=0
+12-29 16:16:39.616  6419  6419 I Ovirix  : Physics event: jumps=139 landings=383 y=36.000 vy=-0.167 grounded=0
+12-29 16:16:39.633  6419  6419 I Ovirix  : Physics event: jumps=139 landings=384 y=36.000 vy=0.000 grounded=1
+12-29 16:16:39.683  6419  6419 I Ovirix  : Perf: fps=53.58 frame_ms=16.673 tick_p95_ms=33.564 tick_max_ms=45.219 gen_ms=0.437 mesh_ms=0.369 upload_ms=0.033 resident=150 limit=150 gpu=150 drawn=23 generated=2199 unloaded=2049 center=13,-56 uploads_total=6649 presented_total=9744
+12-29 16:16:39.683  6419  6419 I Ovirix  : Player: pos=222.241,36.000,-886.670 yaw=0.373 pitch=0.000 ground=1 jumps=139 landings=384 walls=1868 steps=20742 move=-0.00,1.00 run=1
+12-29 16:16:39.795  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:39.800  6419  6419 I Ovirix  : Physics event: jumps=140 landings=384 y=36.113 vy=6.667 grounded=0
+12-29 16:16:40.277  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9780; 3120x1440; reason=tick
+12-29 16:16:40.611  6419  6419 I Ovirix  : Physics event: jumps=140 landings=385 y=35.056 vy=-0.167 grounded=0
+12-29 16:16:40.693  6419  6419 I Ovirix  : Physics event: jumps=140 landings=386 y=35.003 vy=-0.333 grounded=0
+12-29 16:16:40.693  6419  6419 I Ovirix  : Perf: fps=54.50 frame_ms=24.516 tick_p95_ms=24.516 tick_max_ms=48.955 gen_ms=1.161 mesh_ms=11.782 upload_ms=0.030 resident=128 limit=150 gpu=120 drawn=18 generated=2207 unloaded=2079 center=14,-56 uploads_total=6663 presented_total=9799
+12-29 16:16:40.693  6419  6419 I Ovirix  : Player: pos=224.562,35.003,-892.256 yaw=0.408 pitch=0.000 ground=0 jumps=140 landings=386 walls=1868 steps=20863 move=-0.00,1.00 run=1
+12-29 16:16:40.711  6419  6419 I Ovirix  : Physics event: jumps=140 landings=387 y=35.002 vy=-0.167 grounded=0
+12-29 16:16:40.733  6419  6419 I Ovirix  : Physics event: jumps=140 landings=388 y=35.000 vy=-0.167 grounded=0
+12-29 16:16:40.760  6419  6419 I Ovirix  : Physics event: jumps=140 landings=389 y=35.000 vy=0.000 grounded=1
+12-29 16:16:40.993  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:41.000  6419  6419 I Ovirix  : Physics event: jumps=141 landings=389 y=35.113 vy=6.667 grounded=0
+12-29 16:16:41.515  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9840; 3120x1440; reason=tick
+12-29 16:16:41.701  6419  6419 I Ovirix  : Physics event: jumps=141 landings=390 y=35.000 vy=0.000 grounded=1
+12-29 16:16:41.701  6419  6419 I Ovirix  : Perf: fps=49.63 frame_ms=30.885 tick_p95_ms=32.695 tick_max_ms=34.642 gen_ms=1.459 mesh_ms=13.815 upload_ms=0.024 resident=135 limit=150 gpu=120 drawn=18 generated=2244 unloaded=2109 center=14,-57 uploads_total=6763 presented_total=9849
+12-29 16:16:41.701  6419  6419 I Ovirix  : Player: pos=226.999,35.000,-897.739 yaw=0.427 pitch=0.000 ground=1 jumps=141 landings=390 walls=1868 steps=20983 move=-0.00,1.00 run=1
+12-29 16:16:42.103  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:42.116  6419  6419 I Ovirix  : Physics event: jumps=142 landings=390 y=35.113 vy=6.667 grounded=0
+12-29 16:16:42.594  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9900; 3120x1440; reason=tick
+12-29 16:16:42.700  6419  6419 I Ovirix  : Perf: fps=56.99 frame_ms=16.669 tick_p95_ms=30.797 tick_max_ms=36.993 gen_ms=0.547 mesh_ms=0.349 upload_ms=0.044 resident=150 limit=150 gpu=150 drawn=22 generated=2259 unloaded=2109 center=14,-57 uploads_total=6831 presented_total=9906
+12-29 16:16:42.700  6419  6419 I Ovirix  : Player: pos=229.549,35.550,-903.226 yaw=0.442 pitch=0.000 ground=0 jumps=142 landings=390 walls=1868 steps=21104 move=-0.00,1.00 run=1
+12-29 16:16:42.800  6419  6419 I Ovirix  : Physics event: jumps=142 landings=391 y=35.000 vy=0.000 grounded=1
+12-29 16:16:43.228  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:43.233  6419  6419 I Ovirix  : Physics event: jumps=143 landings=391 y=35.113 vy=6.667 grounded=0
+12-29 16:16:43.593  6419  6419 I Ovirix  : Frame presented: generation=1; frame=9960; 3120x1440; reason=tick
+12-29 16:16:43.700  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.668 tick_p95_ms=16.906 tick_max_ms=17.189 gen_ms=0.547 mesh_ms=0.349 upload_ms=0.044 resident=150 limit=150 gpu=150 drawn=18 generated=2259 unloaded=2109 center=14,-57 uploads_total=6831 presented_total=9966
+12-29 16:16:43.700  6419  6419 I Ovirix  : Player: pos=231.397,36.007,-908.642 yaw=0.445 pitch=0.000 ground=0 jumps=143 landings=391 walls=1902 steps=21224 move=-0.00,1.00 run=1
+12-29 16:16:43.917  6419  6419 I Ovirix  : Physics event: jumps=143 landings=392 y=35.000 vy=0.000 grounded=1
+12-29 16:16:44.528  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:44.529  6419  6419 I Ovirix  : Physics event: jumps=144 landings=392 y=35.271 vy=6.167 grounded=0
+12-29 16:16:44.724  6419  6419 I Ovirix  : Perf: fps=50.80 frame_ms=23.803 tick_p95_ms=34.352 tick_max_ms=63.634 gen_ms=0.443 mesh_ms=5.948 upload_ms=0.029 resident=134 limit=150 gpu=123 drawn=15 generated=2273 unloaded=2139 center=14,-58 uploads_total=6857 presented_total=10018
+12-29 16:16:44.724  6419  6419 I Ovirix  : Player: pos=233.041,36.070,-914.155 yaw=0.439 pitch=0.000 ground=0 jumps=144 landings=392 walls=1947 steps=21346 move=-0.00,1.00 run=1
+12-29 16:16:44.763  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10020; 3120x1440; reason=tick
+12-29 16:16:45.183  6419  6419 I Ovirix  : Physics event: jumps=144 landings=393 y=35.000 vy=0.000 grounded=1
+12-29 16:16:45.527  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:45.533  6419  6419 I Ovirix  : Physics event: jumps=145 landings=393 y=35.113 vy=6.667 grounded=0
+12-29 16:16:45.733  6419  6419 I Ovirix  : Perf: fps=56.46 frame_ms=16.605 tick_p95_ms=28.959 tick_max_ms=33.402 gen_ms=0.425 mesh_ms=0.322 upload_ms=0.034 resident=150 limit=150 gpu=150 drawn=21 generated=2289 unloaded=2139 center=14,-58 uploads_total=6926 presented_total=10075
+12-29 16:16:45.733  6419  6419 I Ovirix  : Player: pos=235.583,36.030,-919.700 yaw=0.418 pitch=0.000 ground=0 jumps=145 landings=393 walls=1947 steps=21468 move=-0.00,1.00 run=1
+12-29 16:16:45.809  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10080; 3120x1440; reason=tick
+12-29 16:16:46.216  6419  6419 I Ovirix  : Physics event: jumps=145 landings=394 y=35.000 vy=0.000 grounded=1
+12-29 16:16:46.627  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:46.633  6419  6419 I Ovirix  : Physics event: jumps=146 landings=394 y=35.113 vy=6.667 grounded=0
+12-29 16:16:46.750  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.702 tick_p95_ms=16.922 tick_max_ms=17.652 gen_ms=0.425 mesh_ms=0.322 upload_ms=0.034 resident=150 limit=150 gpu=150 drawn=16 generated=2289 unloaded=2139 center=14,-58 uploads_total=6926 presented_total=10136
+12-29 16:16:46.750  6419  6419 I Ovirix  : Player: pos=237.968,35.745,-925.314 yaw=0.384 pitch=0.000 ground=0 jumps=146 landings=394 walls=1947 steps=21590 move=-0.00,1.00 run=1
+12-29 16:16:46.810  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10140; 3120x1440; reason=tick
+12-29 16:16:47.340  6419  6419 I Ovirix  : Physics event: jumps=146 landings=395 y=35.000 vy=0.000 grounded=1
+12-29 16:16:47.767  6419  6419 I Ovirix  : Perf: fps=50.12 frame_ms=28.518 tick_p95_ms=35.569 tick_max_ms=59.236 gen_ms=0.435 mesh_ms=14.903 upload_ms=0.024 resident=142 limit=150 gpu=128 drawn=18 generated=2311 unloaded=2169 center=14,-59 uploads_total=6968 presented_total=10187
+12-29 16:16:47.768  6419  6419 I Ovirix  : Player: pos=239.698,35.000,-931.011 yaw=0.348 pitch=0.000 ground=1 jumps=146 landings=395 walls=1973 steps=21712 move=-0.00,1.00 run=1
+12-29 16:16:47.821  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:47.834  6419  6419 I Ovirix  : Physics event: jumps=147 landings=395 y=35.113 vy=6.667 grounded=0
+12-29 16:16:48.046  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10200; 3120x1440; reason=tick
+12-29 16:16:48.317  6419  6419 I Ovirix  : Physics event: jumps=147 landings=396 y=36.006 vy=-0.167 grounded=0
+12-29 16:16:48.339  6419  6419 I Ovirix  : Physics event: jumps=147 landings=397 y=36.003 vy=0.000 grounded=1
+12-29 16:16:48.362  6419  6419 I Ovirix  : Physics event: jumps=147 landings=398 y=36.000 vy=-0.167 grounded=0
+12-29 16:16:48.380  6419  6419 I Ovirix  : Physics event: jumps=147 landings=399 y=36.000 vy=0.000 grounded=1
+12-29 16:16:48.770  6419  6419 I Ovirix  : Perf: fps=50.86 frame_ms=36.718 tick_p95_ms=31.940 tick_max_ms=41.281 gen_ms=0.564 mesh_ms=17.395 upload_ms=0.042 resident=149 limit=150 gpu=127 drawn=22 generated=2348 unloaded=2199 center=15,-59 uploads_total=7070 presented_total=10238
+12-29 16:16:48.770  6419  6419 I Ovirix  : Player: pos=241.121,36.000,-936.686 yaw=0.314 pitch=0.000 ground=1 jumps=147 landings=399 walls=2004 steps=21832 move=-0.00,1.00 run=1
+12-29 16:16:48.930  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:48.933  6419  6419 I Ovirix  : Physics event: jumps=148 landings=399 y=36.113 vy=6.667 grounded=0
+12-29 16:16:49.173  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10260; 3120x1440; reason=tick
+12-29 16:16:49.616  6419  6419 I Ovirix  : Physics event: jumps=148 landings=400 y=36.000 vy=0.000 grounded=1
+12-29 16:16:49.783  6419  6419 I Ovirix  : Perf: fps=57.25 frame_ms=16.468 tick_p95_ms=24.848 tick_max_ms=36.133 gen_ms=0.492 mesh_ms=0.271 upload_ms=0.018 resident=150 limit=150 gpu=150 drawn=21 generated=2349 unloaded=2199 center=15,-59 uploads_total=7108 presented_total=10296
+12-29 16:16:49.783  6419  6419 I Ovirix  : Player: pos=242.857,36.000,-942.533 yaw=0.263 pitch=0.000 ground=1 jumps=148 landings=400 walls=2004 steps=21954 move=-0.00,1.00 run=1
+12-29 16:16:50.046  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:50.050  6419  6419 I Ovirix  : Physics event: jumps=149 landings=400 y=36.113 vy=6.667 grounded=0
+12-29 16:16:50.288  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10320; 3120x1440; reason=tick
+12-29 16:16:50.742  6419  6419 I Ovirix  : Physics event: jumps=149 landings=401 y=36.000 vy=0.000 grounded=1
+12-29 16:16:50.784  6419  6419 I Ovirix  : Perf: fps=50.93 frame_ms=18.122 tick_p95_ms=34.453 tick_max_ms=58.722 gen_ms=0.476 mesh_ms=15.685 upload_ms=0.027 resident=150 limit=150 gpu=138 drawn=29 generated=2379 unloaded=2229 center=15,-60 uploads_total=7176 presented_total=10347
+12-29 16:16:50.784  6419  6419 I Ovirix  : Player: pos=244.280,36.000,-948.362 yaw=0.219 pitch=0.000 ground=1 jumps=149 landings=401 walls=2004 steps=22074 move=-0.00,1.00 run=1
+12-29 16:16:50.784  6419  6419 I Ovirix  : Target: block=245,37,-954 face=0,0,1 distance=4.75
+12-29 16:16:51.175  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:51.183  6419  6419 I Ovirix  : Physics event: jumps=150 landings=401 y=36.113 vy=6.667 grounded=0
+12-29 16:16:51.325  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10380; 3120x1440; reason=tick
+12-29 16:16:51.666  6419  6419 I Ovirix  : Physics event: jumps=150 landings=402 y=37.006 vy=-0.167 grounded=0
+12-29 16:16:51.684  6419  6419 I Ovirix  : Physics event: jumps=150 landings=403 y=37.003 vy=0.000 grounded=1
+12-29 16:16:51.700  6419  6419 I Ovirix  : Physics event: jumps=150 landings=404 y=37.002 vy=0.000 grounded=1
+12-29 16:16:51.716  6419  6419 I Ovirix  : Physics event: jumps=150 landings=405 y=37.000 vy=0.000 grounded=1
+12-29 16:16:51.800  6419  6419 I Ovirix  : Perf: fps=60.08 frame_ms=16.661 tick_p95_ms=17.090 tick_max_ms=19.292 gen_ms=0.476 mesh_ms=0.238 upload_ms=0.022 resident=150 limit=150 gpu=150 drawn=28 generated=2379 unloaded=2229 center=15,-60 uploads_total=7202 presented_total=10408
+12-29 16:16:51.800  6419  6419 I Ovirix  : Player: pos=245.451,37.000,-951.164 yaw=0.168 pitch=0.000 ground=1 jumps=150 landings=405 walls=2069 steps=22196 move=-0.00,1.00 run=1
+12-29 16:16:51.800  6419  6419 I Ovirix  : Target: block=246,38,-957 face=0,0,1 distance=4.90
+12-29 16:16:52.272  6419  6419 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 16:16:52.283  6419  6419 I Ovirix  : Physics event: jumps=151 landings=405 y=37.113 vy=6.667 grounded=0
+12-29 16:16:52.324  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10440; 3120x1440; reason=tick
+12-29 16:16:52.767  6419  6419 I Ovirix  : Physics event: jumps=151 landings=406 y=38.006 vy=-0.167 grounded=0
+12-29 16:16:52.783  6419  6419 I Ovirix  : Physics event: jumps=151 landings=407 y=38.003 vy=0.000 grounded=1
+12-29 16:16:52.800  6419  6419 I Ovirix  : Physics event: jumps=151 landings=408 y=38.002 vy=0.000 grounded=1
+12-29 16:16:52.800  6419  6419 I Ovirix  : Perf: fps=59.99 frame_ms=16.896 tick_p95_ms=16.938 tick_max_ms=17.335 gen_ms=0.476 mesh_ms=0.238 upload_ms=0.022 resident=150 limit=150 gpu=150 drawn=20 generated=2379 unloaded=2229 center=15,-60 uploads_total=7202 presented_total=10468
+12-29 16:16:52.800  6419  6419 I Ovirix  : Player: pos=246.309,38.002,-954.628 yaw=0.121 pitch=0.000 ground=1 jumps=151 landings=408 walls=2119 steps=22316 move=-0.00,1.00 run=1
+12-29 16:16:52.800  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=4.40
+12-29 16:16:52.817  6419  6419 I Ovirix  : Physics event: jumps=151 landings=409 y=38.000 vy=0.000 grounded=1
+12-29 16:16:53.327  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10500; 3120x1440; reason=tick
+12-29 16:16:53.330  6419  6435 I OvirixTest: QUALIFICATION exploration end; route=NativeActivity.InputQueue
+12-29 16:16:53.816  6419  6419 I Ovirix  : Perf: fps=60.01 frame_ms=16.667 tick_p95_ms=16.846 tick_max_ms=16.947 gen_ms=0.476 mesh_ms=0.238 upload_ms=0.022 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7202 presented_total=10529
+12-29 16:16:53.816  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=22438 move=0.00,0.00 run=0
+12-29 16:16:53.816  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:16:54.322  6419  6419 I Ovirix  : Frame presented: generation=1; frame=10560; 3120x1440; reason=tick
+12-29 16:16:54.816  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.709 tick_p95_ms=16.965 tick_max_ms=17.346 gen_ms=0.476 mesh_ms=0.238 upload_ms=0.022 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7202 presented_total=10589
+12-29 16:16:54.816  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=22558 move=0.00,0.00 run=0
+12-29 16:16:54.816  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:16:54.969  6419  6419 I Ovirix  : Native application paused
+12-29 16:16:54.970  6419  6419 I Ovirix  : Voxel GL resources released: meshes=150 current=1
+12-29 16:16:54.972  6419  6419 I Ovirix  : EGL resources released: generation=1; frames=10598
+12-29 16:16:54.972  6419  6419 I Ovirix  : Graphics suspended: frames=10598
+12-29 16:16:55.001  6419  6419 I Ovirix  : Input reset on focus loss
+12-29 16:16:55.351  6419  6419 I Ovirix  : Native window destroyed
+12-29 16:16:56.805  6419  6419 I Ovirix  : Native application resumed
+12-29 16:16:56.815  6419  6419 I Ovirix  : Native window created: 3120x1440
+12-29 16:16:56.815  6419  6419 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 16:16:56.819  6419  6419 I Ovirix  : GL_VENDOR: ARM
+12-29 16:16:56.819  6419  6419 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 16:16:56.819  6419  6419 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 16:16:56.819  6419  6419 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 16:16:56.819  6419  6419 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 16:16:56.819  6419  6419 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 16:16:56.819  6419  6419 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 16:16:56.819  6419  6419 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 16:16:56.819  6419  6419 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 16:16:56.820  6419  6419 I Ovirix  : Voxel renderer ready: streaming CPU chunks=150; indexed; depth; CCW culling; seven original textures
+12-29 16:16:56.820  6419  6419 I Ovirix  : EGL context/surface created: generation=2; client_version=3
+12-29 16:16:56.820  6419  6419 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 16:16:56.841  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10599; 3120x1440; reason=window created
+12-29 16:16:56.841  6419  6419 I Ovirix  : Native window resized: 3120x1440
+12-29 16:16:56.865  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10600; 3120x1440; reason=window resized
+12-29 16:16:56.877  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10601; 3120x1440; reason=window redraw
+12-29 16:16:56.900  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10602; 3120x1440; reason=window redraw
+12-29 16:16:56.926  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10603; 3120x1440; reason=focus gained
+12-29 16:16:57.223  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10618; 3120x1440; reason=window redraw
+12-29 16:16:57.272  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10620; 3120x1440; reason=tick
+12-29 16:16:57.926  6419  6419 I Ovirix  : Perf: fps=53.99 frame_ms=16.800 tick_p95_ms=30.010 tick_max_ms=45.412 gen_ms=0.476 mesh_ms=0.098 upload_ms=0.010 resident=150 limit=150 gpu=118 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7320 presented_total=10657
+12-29 16:16:57.926  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=22694 move=0.00,0.00 run=0
+12-29 16:16:57.926  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:16:58.319  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10680; 3120x1440; reason=tick
+12-29 16:16:58.943  6419  6419 I Ovirix  : Perf: fps=59.02 frame_ms=16.654 tick_p95_ms=17.213 tick_max_ms=25.262 gen_ms=0.476 mesh_ms=0.241 upload_ms=0.026 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7352 presented_total=10717
+12-29 16:16:58.943  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=22816 move=0.00,0.00 run=0
+12-29 16:16:58.943  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:16:59.317  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10740; 3120x1440; reason=tick
+12-29 16:16:59.960  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.661 tick_p95_ms=16.702 tick_max_ms=16.909 gen_ms=0.476 mesh_ms=0.241 upload_ms=0.026 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7352 presented_total=10778
+12-29 16:16:59.960  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=22938 move=0.00,0.00 run=0
+12-29 16:16:59.960  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:00.319  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10800; 3120x1440; reason=tick
+12-29 16:17:00.960  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.673 tick_p95_ms=16.821 tick_max_ms=17.174 gen_ms=0.476 mesh_ms=0.241 upload_ms=0.026 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7352 presented_total=10838
+12-29 16:17:00.960  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=23058 move=0.00,0.00 run=0
+12-29 16:17:00.960  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:01.317  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10860; 3120x1440; reason=tick
+12-29 16:17:01.960  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.650 tick_p95_ms=16.874 tick_max_ms=17.024 gen_ms=0.476 mesh_ms=0.241 upload_ms=0.026 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7352 presented_total=10898
+12-29 16:17:01.960  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=23178 move=0.00,0.00 run=0
+12-29 16:17:01.960  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:02.320  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10920; 3120x1440; reason=tick
+12-29 16:17:02.976  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.726 tick_p95_ms=16.714 tick_max_ms=17.006 gen_ms=0.476 mesh_ms=0.241 upload_ms=0.026 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7352 presented_total=10959
+12-29 16:17:02.977  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=23300 move=0.00,0.00 run=0
+12-29 16:17:02.977  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:03.319  6419  6419 I Ovirix  : Frame presented: generation=2; frame=10980; 3120x1440; reason=tick
+12-29 16:17:03.976  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.614 tick_p95_ms=16.747 tick_max_ms=17.017 gen_ms=0.476 mesh_ms=0.241 upload_ms=0.026 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7352 presented_total=11019
+12-29 16:17:03.976  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=23420 move=0.00,0.00 run=0
+12-29 16:17:03.976  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:04.313  6419  6419 I Ovirix  : Frame presented: generation=2; frame=11040; 3120x1440; reason=tick
+12-29 16:17:04.796  6419  6419 I Ovirix  : Native application paused
+12-29 16:17:04.798  6419  6419 I Ovirix  : Voxel GL resources released: meshes=150 current=1
+12-29 16:17:04.804  6419  6419 I Ovirix  : EGL resources released: generation=2; frames=11069
+12-29 16:17:04.804  6419  6419 I Ovirix  : Graphics suspended: frames=11069
+12-29 16:17:04.830  6419  6419 I Ovirix  : Input reset on focus loss
+12-29 16:17:05.214  6419  6419 I Ovirix  : Native window destroyed
+12-29 16:17:06.657  6419  6419 I Ovirix  : Native application resumed
+12-29 16:17:06.663  6419  6419 I Ovirix  : Native window created: 3120x1440
+12-29 16:17:06.663  6419  6419 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 16:17:06.667  6419  6419 I Ovirix  : GL_VENDOR: ARM
+12-29 16:17:06.667  6419  6419 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 16:17:06.667  6419  6419 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 16:17:06.667  6419  6419 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 16:17:06.667  6419  6419 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 16:17:06.667  6419  6419 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 16:17:06.667  6419  6419 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 16:17:06.667  6419  6419 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 16:17:06.667  6419  6419 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 16:17:06.668  6419  6419 I Ovirix  : Voxel renderer ready: streaming CPU chunks=150; indexed; depth; CCW culling; seven original textures
+12-29 16:17:06.668  6419  6419 I Ovirix  : EGL context/surface created: generation=3; client_version=3
+12-29 16:17:06.668  6419  6419 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 16:17:06.687  6419  6419 I Ovirix  : Frame presented: generation=3; frame=11070; 3120x1440; reason=window created
+12-29 16:17:06.687  6419  6419 I Ovirix  : Native window resized: 3120x1440
+12-29 16:17:06.712  6419  6419 I Ovirix  : Frame presented: generation=3; frame=11071; 3120x1440; reason=window resized
+12-29 16:17:06.725  6419  6419 I Ovirix  : Frame presented: generation=3; frame=11072; 3120x1440; reason=window redraw
+12-29 16:17:06.755  6419  6419 I Ovirix  : Frame presented: generation=3; frame=11073; 3120x1440; reason=window redraw
+12-29 16:17:06.780  6419  6419 I Ovirix  : Frame presented: generation=3; frame=11074; 3120x1440; reason=focus gained
+12-29 16:17:07.100  6419  6419 I Ovirix  : Frame presented: generation=3; frame=11090; 3120x1440; reason=window redraw
+12-29 16:17:07.226  6419  6419 I Ovirix  : Native application paused
+12-29 16:17:07.227  6419  6419 I Ovirix  : Voxel GL resources released: meshes=56 current=1
+12-29 16:17:07.229  6419  6419 I Ovirix  : EGL resources released: generation=3; frames=11097
+12-29 16:17:07.229  6419  6419 I Ovirix  : Graphics suspended: frames=11097
+12-29 16:17:07.250  6419  6419 I Ovirix  : Input reset on focus loss
+12-29 16:17:07.634  6419  6419 I Ovirix  : Native window destroyed
+12-29 16:17:09.063  6419  6419 I Ovirix  : Native application resumed
+12-29 16:17:09.068  6419  6419 I Ovirix  : Native window created: 3120x1440
+12-29 16:17:09.068  6419  6419 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 16:17:09.072  6419  6419 I Ovirix  : GL_VENDOR: ARM
+12-29 16:17:09.072  6419  6419 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 16:17:09.072  6419  6419 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 16:17:09.072  6419  6419 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 16:17:09.072  6419  6419 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 16:17:09.072  6419  6419 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 16:17:09.072  6419  6419 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 16:17:09.072  6419  6419 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 16:17:09.072  6419  6419 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 16:17:09.073  6419  6419 I Ovirix  : Voxel renderer ready: streaming CPU chunks=150; indexed; depth; CCW culling; seven original textures
+12-29 16:17:09.073  6419  6419 I Ovirix  : EGL context/surface created: generation=4; client_version=3
+12-29 16:17:09.074  6419  6419 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 16:17:09.094  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11098; 3120x1440; reason=window created
+12-29 16:17:09.094  6419  6419 I Ovirix  : Native window resized: 3120x1440
+12-29 16:17:09.119  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11099; 3120x1440; reason=window resized
+12-29 16:17:09.129  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11100; 3120x1440; reason=window redraw
+12-29 16:17:09.159  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11101; 3120x1440; reason=window redraw
+12-29 16:17:09.186  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11102; 3120x1440; reason=focus gained
+12-29 16:17:09.469  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11116; 3120x1440; reason=window redraw
+12-29 16:17:10.186  6419  6419 I Ovirix  : Perf: fps=54.00 frame_ms=16.400 tick_p95_ms=31.733 tick_max_ms=40.475 gen_ms=0.476 mesh_ms=0.105 upload_ms=0.011 resident=150 limit=150 gpu=118 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7526 presented_total=11156
+12-29 16:17:10.186  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=23690 move=0.00,0.00 run=0
+12-29 16:17:10.186  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:10.245  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11160; 3120x1440; reason=tick
+12-29 16:17:11.186  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.660 tick_p95_ms=17.367 tick_max_ms=26.223 gen_ms=0.476 mesh_ms=0.157 upload_ms=0.016 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7558 presented_total=11216
+12-29 16:17:11.187  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=23810 move=0.00,0.00 run=0
+12-29 16:17:11.187  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:11.247  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11220; 3120x1440; reason=tick
+12-29 16:17:12.187  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.655 tick_p95_ms=16.924 tick_max_ms=17.208 gen_ms=0.476 mesh_ms=0.157 upload_ms=0.016 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7558 presented_total=11276
+12-29 16:17:12.187  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=23930 move=0.00,0.00 run=0
+12-29 16:17:12.187  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:12.247  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11280; 3120x1440; reason=tick
+12-29 16:17:13.187  6419  6419 I Ovirix  : Perf: fps=60.00 frame_ms=16.643 tick_p95_ms=16.724 tick_max_ms=16.769 gen_ms=0.476 mesh_ms=0.157 upload_ms=0.016 resident=150 limit=150 gpu=150 drawn=19 generated=2379 unloaded=2229 center=15,-60 uploads_total=7558 presented_total=11336
+12-29 16:17:13.187  6419  6419 I Ovirix  : Player: pos=246.650,38.000,-955.671 yaw=0.101 pitch=0.000 ground=1 jumps=151 landings=409 walls=2160 steps=24050 move=0.00,0.00 run=0
+12-29 16:17:13.187  6419  6419 I Ovirix  : Target: block=246,39,-960 face=0,0,1 distance=3.35
+12-29 16:17:13.245  6419  6419 I Ovirix  : Frame presented: generation=4; frame=11340; 3120x1440; reason=tick

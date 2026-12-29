@@ -1,0 +1,27 @@
+Internal ctest changing into directory: /home/softadastra/gk/ovirix/build/host-sanitized
+UpdateCTestConfiguration  from :/home/softadastra/gk/ovirix/build/host-sanitized/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/softadastra/gk/ovirix/build/host-sanitized/DartConfiguration.tcl
+Test project /home/softadastra/gk/ovirix/build/host-sanitized
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: core_tests
+
+1: Test command: /home/softadastra/gk/ovirix/build/host-sanitized/core_tests
+1: Working Directory: /home/softadastra/gk/ovirix/build/host-sanitized
+1: Test timeout computed to be: 10000000
+1: PASS phase3: math, negative coordinates, winding, internal/seam face culling; chunks=9 blocks=14891 faces=6170 naive=89346
+1: PASS phase4: fixed timestep 20/120 Hz equivalence, wall/diagonal collisions, jump/gravity/landing, ray face, multitouch roles and cancel
+1: Generator features: trunks=9 leaves=194 cave samples=372 sampled height range=22..80
+1: Reference bootstrap seed=424242 chunks=54 fingerprint=1042162865458043970
+1: PASS streaming distances 1/2/3: complete bounded caches, one generation per update, positive/negative travel and identical regeneration after eviction
+1: PASS phase5: generator=1 seed=424242 fingerprint=1843128652888474448 order independence, multiple seeds, sample/seam agreement, negative streaming, safe spawn, resident bound and frustum
+1/1 Test #1: core_tests .......................   Passed    4.36 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   4.36 sec

@@ -1,0 +1,169 @@
+--------- beginning of main
+12-29 15:42:23.800 25866 25866 I Ovirix  : Physics event: jumps=0 landings=2 y=24.000 vy=0.000 grounded=1
+12-29 15:42:23.982 25866 25866 I Ovirix  : Frame presented: generation=1; frame=14; 3120x1440; reason=window redraw
+12-29 15:42:24.704 25866 25866 I Ovirix  : Perf: fps=35.76 frame_ms=20.692 gen_ms=3.259 mesh_ms=16.950 upload_ms=0.029 resident=90 limit=150 gpu=53 drawn=14 generated=90 unloaded=0 center=0,0
+12-29 15:42:24.704 25866 25866 I Ovirix  : Player: pos=0.500,24.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=120 move=0.00,0.00 run=0
+12-29 15:42:24.874 25866 25866 I Ovirix  : Touch down: id=0 pointers=1 x=1613.0 y=1359.0
+12-29 15:42:25.424 25866 25866 I Ovirix  : Native application paused
+12-29 15:42:25.425 25866 25866 I Ovirix  : Voxel GL resources released: meshes=58 current=1
+12-29 15:42:25.429 25866 25866 I Ovirix  : EGL resources released: generation=1; frames=56
+12-29 15:42:25.429 25866 25866 I Ovirix  : Graphics suspended: frames=56
+12-29 15:42:25.439 25866 25866 I Ovirix  : Native window destroyed
+12-29 15:42:26.242 25986 25986 I Ovirix  : World bootstrap: chunks=54 fingerprint=13548141886545961355
+12-29 15:42:26.242 25986 25986 I Ovirix  : World: generator=1 seed=14205088393000985761 distance=2 resident_limit=150 spawn=0.500,31.010,0.500
+12-29 15:42:26.242 25986 25986 I Ovirix  : Native application started
+12-29 15:42:26.242 25986 25986 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 15:42:26.253 25986 25986 I Ovirix  : Native application resumed
+12-29 15:42:26.273 25986 25986 I Ovirix  : Native window created: 3120x1440
+12-29 15:42:26.274 25986 25986 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:42:26.279 25986 25986 I Ovirix  : GL_VENDOR: ARM
+12-29 15:42:26.279 25986 25986 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:42:26.279 25986 25986 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:42:26.279 25986 25986 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:42:26.279 25986 25986 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:42:26.279 25986 25986 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:42:26.279 25986 25986 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:42:26.280 25986 25986 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:42:26.280 25986 25986 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:42:26.280 25986 25986 I Ovirix  : Voxel renderer ready: streaming CPU chunks=54; indexed; depth; CCW culling; seven original textures
+12-29 15:42:26.280 25986 25986 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 15:42:26.280 25986 25986 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:42:26.307 25986 25986 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 15:42:26.307 25986 25986 I Ovirix  : Native window resized: 3120x1440
+12-29 15:42:26.329 25986 25986 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 15:42:26.346 25986 25986 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 15:42:26.349 25986 25986 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 15:42:26.389 25986 25986 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-29 15:42:26.420 25986 25986 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-29 15:42:26.539 25986 25986 I Ovirix  : Frame presented: generation=1; frame=8; 3120x1440; reason=window redraw
+12-29 15:42:26.542 25986 25986 I Ovirix  : Physics event: jumps=0 landings=2 y=31.000 vy=0.000 grounded=1
+12-29 15:42:27.034 26130 26130 I Ovirix  : World bootstrap: chunks=54 fingerprint=1042162865458043970
+12-29 15:42:27.034 26130 26130 I Ovirix  : World: generator=1 seed=424242 distance=2 resident_limit=150 spawn=0.500,32.010,0.500
+12-29 15:42:27.034 26130 26130 I Ovirix  : Native application started
+12-29 15:42:27.034 26130 26130 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 15:42:27.048 26130 26130 I Ovirix  : Native application resumed
+12-29 15:42:27.069 26130 26130 I Ovirix  : Native window created: 3120x1440
+12-29 15:42:27.071 26130 26130 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:42:27.076 26130 26130 I Ovirix  : GL_VENDOR: ARM
+12-29 15:42:27.076 26130 26130 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:42:27.076 26130 26130 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:42:27.076 26130 26130 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:42:27.076 26130 26130 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:42:27.076 26130 26130 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:42:27.076 26130 26130 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:42:27.077 26130 26130 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:42:27.077 26130 26130 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:42:27.078 26130 26130 I Ovirix  : Voxel renderer ready: streaming CPU chunks=54; indexed; depth; CCW culling; seven original textures
+12-29 15:42:27.078 26130 26130 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 15:42:27.078 26130 26130 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:42:27.098 26130 26130 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 15:42:27.098 26130 26130 I Ovirix  : Native window resized: 3120x1440
+12-29 15:42:27.102 26130 26130 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 15:42:27.130 26130 26130 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 15:42:27.150 26130 26130 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 15:42:27.165 26130 26130 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-29 15:42:27.207 26130 26130 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-29 15:42:27.241 26130 26130 I Ovirix  : Physics event: jumps=0 landings=1 y=32.002 vy=0.000 grounded=1
+12-29 15:42:27.258 26130 26130 I Ovirix  : Physics event: jumps=0 landings=2 y=32.000 vy=0.000 grounded=1
+12-29 15:42:28.201 26130 26130 I Ovirix  : Touch down: id=0 pointers=1 x=1520.0 y=1356.0
+12-29 15:42:28.208 26130 26130 I Ovirix  : Perf: fps=46.00 frame_ms=16.282 gen_ms=0.502 mesh_ms=0.106 upload_ms=0.005 resident=101 limit=150 gpu=54 drawn=16 generated=101 unloaded=0 center=0,0
+12-29 15:42:28.208 26130 26130 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=120 move=0.00,0.00 run=0
+12-29 15:42:28.231 26130 26130 I Ovirix  : Touch cancelled
+12-29 15:42:28.354 26130 26130 I Ovirix  : Input reset on focus loss
+12-29 15:42:29.463 26130 26130 I Ovirix  : Native application paused
+12-29 15:42:29.464 26130 26130 I Ovirix  : Voxel GL resources released: meshes=56 current=1
+12-29 15:42:29.467 26130 26130 I Ovirix  : EGL resources released: generation=1; frames=57
+12-29 15:42:29.467 26130 26130 I Ovirix  : Graphics suspended: frames=57
+12-29 15:42:29.841 26130 26130 I Ovirix  : Native window destroyed
+12-29 15:42:33.317 26130 26130 I Ovirix  : Native application resumed
+12-29 15:42:33.327 26130 26130 I Ovirix  : Native window created: 3120x1440
+12-29 15:42:33.327 26130 26130 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:42:33.330 26130 26130 I Ovirix  : GL_VENDOR: ARM
+12-29 15:42:33.330 26130 26130 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:42:33.330 26130 26130 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:42:33.330 26130 26130 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:42:33.330 26130 26130 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:42:33.330 26130 26130 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:42:33.330 26130 26130 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:42:33.331 26130 26130 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:42:33.331 26130 26130 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:42:33.331 26130 26130 I Ovirix  : Voxel renderer ready: streaming CPU chunks=105; indexed; depth; CCW culling; seven original textures
+12-29 15:42:33.331 26130 26130 I Ovirix  : EGL context/surface created: generation=2; client_version=3
+12-29 15:42:33.331 26130 26130 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:42:33.348 26130 26130 I Ovirix  : Frame presented: generation=2; frame=58; 3120x1440; reason=window created
+12-29 15:42:33.348 26130 26130 I Ovirix  : Native window resized: 3120x1440
+12-29 15:42:33.352 26130 26130 I Ovirix  : Frame presented: generation=2; frame=59; 3120x1440; reason=window resized
+12-29 15:42:33.384 26130 26130 I Ovirix  : Frame presented: generation=2; frame=60; 3120x1440; reason=window redraw
+12-29 15:42:33.406 26130 26130 I Ovirix  : Frame presented: generation=2; frame=61; 3120x1440; reason=window redraw
+12-29 15:42:33.412 26130 26130 I Ovirix  : Frame presented: generation=2; frame=62; 3120x1440; reason=focus gained
+12-29 15:42:33.793 26130 26130 I Ovirix  : Frame presented: generation=2; frame=78; 3120x1440; reason=window redraw
+12-29 15:42:34.414 26130 26130 I Ovirix  : Perf: fps=47.93 frame_ms=18.092 gen_ms=0.521 mesh_ms=0.111 upload_ms=0.012 resident=150 limit=150 gpu=91 drawn=21 generated=150 unloaded=0 center=0,0
+12-29 15:42:34.414 26130 26130 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=254 move=0.00,0.00 run=0
+12-29 15:42:34.589 26130 26130 I Ovirix  : Frame presented: generation=2; frame=120; 3120x1440; reason=tick
+12-29 15:42:35.429 26130 26130 I Ovirix  : Perf: fps=59.08 frame_ms=16.697 gen_ms=0.521 mesh_ms=0.459 upload_ms=0.053 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:35.429 26130 26130 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=376 move=0.00,0.00 run=0
+12-29 15:42:35.588 26130 26130 I Ovirix  : Frame presented: generation=2; frame=180; 3120x1440; reason=tick
+12-29 15:42:36.401 26396 26396 I Ovirix  : World bootstrap: chunks=54 fingerprint=1042162865458043970
+12-29 15:42:36.401 26396 26396 I Ovirix  : World: generator=1 seed=424242 distance=2 resident_limit=150 spawn=0.500,32.010,0.500
+12-29 15:42:36.401 26396 26396 I Ovirix  : Native application started
+12-29 15:42:36.401 26396 26396 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 15:42:36.408 26396 26396 I Ovirix  : Native application resumed
+12-29 15:42:36.424 26396 26396 I Ovirix  : Native window created: 3120x1440
+12-29 15:42:36.427 26396 26396 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:42:36.431 26396 26396 I Ovirix  : GL_VENDOR: ARM
+12-29 15:42:36.431 26396 26396 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:42:36.431 26396 26396 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:42:36.431 26396 26396 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:42:36.431 26396 26396 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:42:36.431 26396 26396 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:42:36.431 26396 26396 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:42:36.433 26396 26396 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:42:36.433 26396 26396 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:42:36.433 26396 26396 I Ovirix  : Voxel renderer ready: streaming CPU chunks=54; indexed; depth; CCW culling; seven original textures
+12-29 15:42:36.434 26396 26396 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 15:42:36.434 26396 26396 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:42:36.451 26396 26396 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 15:42:36.451 26396 26396 I Ovirix  : Native window resized: 3120x1440
+12-29 15:42:36.455 26396 26396 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 15:42:36.480 26396 26396 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 15:42:36.498 26396 26396 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 15:42:36.509 26396 26396 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-29 15:42:36.539 26396 26396 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-29 15:42:36.573 26396 26396 I Ovirix  : Physics event: jumps=0 landings=1 y=32.002 vy=0.000 grounded=1
+12-29 15:42:36.590 26396 26396 I Ovirix  : Physics event: jumps=0 landings=2 y=32.000 vy=0.000 grounded=1
+12-29 15:42:37.573 26396 26396 I Ovirix  : Perf: fps=48.42 frame_ms=33.753 gen_ms=0.577 mesh_ms=14.727 upload_ms=0.031 resident=105 limit=150 gpu=56 drawn=16 generated=105 unloaded=0 center=0,0
+12-29 15:42:37.573 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=123 move=0.00,0.00 run=0
+12-29 15:42:37.676 26396 26396 I Ovirix  : Frame presented: generation=1; frame=60; 3120x1440; reason=tick
+12-29 15:42:38.573 26396 26396 I Ovirix  : Perf: fps=51.95 frame_ms=16.938 gen_ms=0.660 mesh_ms=5.571 upload_ms=0.142 resident=150 limit=150 gpu=114 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:38.573 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=244 move=0.00,0.00 run=0
+12-29 15:42:38.765 26396 26396 I Ovirix  : Frame presented: generation=1; frame=120; 3120x1440; reason=tick
+12-29 15:42:39.590 26396 26396 I Ovirix  : Perf: fps=59.98 frame_ms=17.204 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:39.590 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=366 move=0.00,0.00 run=0
+12-29 15:42:39.767 26396 26396 I Ovirix  : Frame presented: generation=1; frame=180; 3120x1440; reason=tick
+12-29 15:42:40.606 26396 26396 I Ovirix  : Perf: fps=60.03 frame_ms=16.679 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:40.607 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=488 move=0.00,0.00 run=0
+12-29 15:42:40.766 26396 26396 I Ovirix  : Frame presented: generation=1; frame=240; 3120x1440; reason=tick
+12-29 15:42:41.623 26396 26396 I Ovirix  : Perf: fps=60.00 frame_ms=16.654 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:41.623 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=610 move=0.00,0.00 run=0
+12-29 15:42:41.767 26396 26396 I Ovirix  : Frame presented: generation=1; frame=300; 3120x1440; reason=tick
+12-29 15:42:42.623 26396 26396 I Ovirix  : Perf: fps=59.98 frame_ms=17.026 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:42.624 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=730 move=0.00,0.00 run=0
+12-29 15:42:42.767 26396 26396 I Ovirix  : Frame presented: generation=1; frame=360; 3120x1440; reason=tick
+12-29 15:42:43.640 26396 26396 I Ovirix  : Perf: fps=60.02 frame_ms=16.686 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:43.640 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=852 move=0.00,0.00 run=0
+12-29 15:42:43.767 26396 26396 I Ovirix  : Frame presented: generation=1; frame=420; 3120x1440; reason=tick
+12-29 15:42:44.640 26396 26396 I Ovirix  : Perf: fps=60.00 frame_ms=16.667 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:44.640 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=972 move=0.00,0.00 run=0
+12-29 15:42:44.762 26396 26396 I Ovirix  : Frame presented: generation=1; frame=480; 3120x1440; reason=tick
+12-29 15:42:46.052 26396 26396 I Ovirix  : Perf: fps=35.40 frame_ms=595.886 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:46.052 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=1082 move=0.00,0.00 run=0
+12-29 15:42:46.329 26396 26396 I Ovirix  : Frame presented: generation=1; frame=540; 3120x1440; reason=tick
+12-29 15:42:47.056 26396 26396 I Ovirix  : Perf: fps=60.75 frame_ms=16.654 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:47.056 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=1202 move=0.00,0.00 run=0
+12-29 15:42:47.326 26396 26396 I Ovirix  : Frame presented: generation=1; frame=600; 3120x1440; reason=tick
+12-29 15:42:48.056 26396 26396 I Ovirix  : Perf: fps=60.00 frame_ms=16.679 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:48.056 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=1322 move=0.00,0.00 run=0
+12-29 15:42:48.328 26396 26396 I Ovirix  : Frame presented: generation=1; frame=660; 3120x1440; reason=tick
+12-29 15:42:49.073 26396 26396 I Ovirix  : Perf: fps=60.00 frame_ms=16.676 gen_ms=0.660 mesh_ms=0.387 upload_ms=0.025 resident=150 limit=150 gpu=150 drawn=24 generated=150 unloaded=0 center=0,0
+12-29 15:42:49.073 26396 26396 I Ovirix  : Player: pos=0.500,32.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=1444 move=0.00,0.00 run=0
+12-29 15:42:49.333 26396 26396 I Ovirix  : Frame presented: generation=1; frame=720; 3120x1440; reason=tick

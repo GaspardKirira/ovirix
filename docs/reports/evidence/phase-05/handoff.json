@@ -1,0 +1,15 @@
+{
+  "time": "12-29 17:55:21.000",
+  "pid": "32247",
+  "world": [
+    "1",
+    "569098877928066776",
+    "2",
+    "150"
+  ],
+  "foreground": true,
+  "instrumentation_installed": false,
+  "airplane_mode": 0,
+  "apk_sha256": "61db0d669d33fc8855ee8b46245dc8690893f24f25256989755387a473f9d977",
+  "prior_pid_14784_exit": "USER REQUESTED / REMOVE TASK at 16:55:10.156"
+}

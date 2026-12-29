@@ -1,0 +1,18 @@
+[
+  {
+    "source": "docs/reports/evidence/phase-05/attempts/before-run-20261229-131834/profile-live.log",
+    "fps_windows": 178,
+    "mean": 56.26207865168539,
+    "min": 46.26,
+    "centers": 72,
+    "path_m": 994.75
+  },
+  {
+    "source": "docs/reports/evidence/phase-05/profile-live.log",
+    "fps_windows": 178,
+    "mean": 58.39691011235955,
+    "min": 47.99,
+    "centers": 31,
+    "path_m": 436.73
+  }
+]

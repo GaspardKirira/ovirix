@@ -1,0 +1,8 @@
+{
+  "serial": "21251FDEE003KB",
+  "airplane_mode_initial": "0",
+  "restoration_required": false,
+  "last_status": "Pixel reconnected, airplane mode disabled by ADB and verified; uptime 711068 seconds excludes a recent device reboot",
+  "restore_command": "$HOME/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell cmd connectivity airplane-mode disable",
+  "confirmed_airplane_mode": "0"
+}

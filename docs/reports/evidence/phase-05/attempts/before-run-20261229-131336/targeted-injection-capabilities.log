@@ -1,0 +1,6 @@
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'env CLASSPATH=/data/local/tmp/ovirix-touch-driver.jar app_process / org.ovirix.test.TouchDriver capabilities 3120 1440 0 10430'
+START TouchDriver main
+TouchDriver targeted injector ready uid=10430
+PASS targeted UID injection supported; no events sent
+
+[exit=0]

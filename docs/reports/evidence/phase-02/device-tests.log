@@ -1,0 +1,371 @@
+Phase 2: 2026-12-29T11:56:44.527708+00:00
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: device authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.cpu.abi'
+arm64-v8a
+
+[exit=0]
+PASS: ARM64 device
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.build.version.sdk'
+37
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm dismiss-keyguard'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 14:56:49.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm size'
+Physical size: 1440x3120
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 277
+WaitTime: 294
+Complete
+
+[exit=0]
+PASS: am start succeeds
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+15294
+
+[exit=0]
+PASS: application process active: 15294
+PASS: Frame presented: count >= 1
+PASS: Shader program linked and validated count >= 1
+PASS: phase 1 C++20 proof retained
+PASS: EGL ES3 context confirmed
+PASS: device capability captured: EGL version:
+PASS: device capability captured: GL_VENDOR:
+PASS: device capability captured: GL_RENDERER:
+PASS: device capability captured: GL_VERSION:
+PASS: device capability captured: GL_SHADING_LANGUAGE_VERSION:
+PASS: device capability captured: GL_MAX_TEXTURE_SIZE:
+PASS: device capability captured: GL_MAX_VERTEX_ATTRIBS:
+PASS: valid PNG capture: triangle.png
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-02/triangle.png
+PNG dimensions: 3120x1440
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: Native application paused count >= 1
+PASS: Graphics suspended: count >= 1
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 12157 0 2 0 73 8 0 0 20 0 44 0 70838544 18057867264 33041 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 0 0 3 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 12581 0 2 0 79 10 0 0 20 0 44 0 70838544 18056687616 32585 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 2 0 3 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+PASS: cycle 1: no rendering while suspended
+Background CPU observation cycle 1: 8 CPU ticks / 1.5 s
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 31
+WaitTime: 33
+Complete
+
+[exit=0]
+PASS: am start succeeds
+PASS: EGL context/surface created: count >= 2
+PASS: Frame presented: count >= 7
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+15294
+
+[exit=0]
+PASS: application process active: 15294
+PASS: cycle 1: same process resumes
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: Native application paused count >= 2
+PASS: Graphics suspended: count >= 2
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 14261 0 2 0 85 12 0 0 20 0 44 0 70838544 18057867264 33450 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 0 0 3 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 14263 0 2 0 85 13 0 0 20 0 44 0 70838544 18056687616 32815 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 2 0 3 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+PASS: cycle 2: no rendering while suspended
+Background CPU observation cycle 2: 1 CPU ticks / 1.5 s
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 26
+WaitTime: 28
+Complete
+
+[exit=0]
+PASS: am start succeeds
+PASS: EGL context/surface created: count >= 3
+PASS: Frame presented: count >= 11
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+15294
+
+[exit=0]
+PASS: application process active: 15294
+PASS: cycle 2: same process resumes
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: Native application paused count >= 3
+PASS: Graphics suspended: count >= 3
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 15576 0 2 0 89 16 0 0 20 0 44 0 70838544 18057867264 33407 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 2 0 3 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 15576 0 2 0 90 16 0 0 20 0 44 0 70838544 18056687616 32845 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 0 0 3 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+PASS: cycle 3: no rendering while suspended
+Background CPU observation cycle 3: 1 CPU ticks / 1.5 s
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 28
+WaitTime: 30
+Complete
+
+[exit=0]
+PASS: am start succeeds
+PASS: EGL context/surface created: count >= 4
+PASS: Frame presented: count >= 16
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+15294
+
+[exit=0]
+PASS: application process active: 15294
+PASS: cycle 3: same process resumes
+PASS: valid PNG capture: triangle-after-resumes.png
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-02/triangle-after-resumes.png
+PNG dimensions: 3120x1440
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 16873 0 2 0 95 17 0 0 10 -10 44 0 70838544 18113122304 34528 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 5 0 0 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'run-as com.gaspardkirira.ovirix cat /proc/15294/stat'
+15294 (rdkirira.ovirix) S 1474 1474 0 0 -1 4194624 16873 0 2 0 95 17 0 0 10 -10 44 0 70838544 18113122304 34528 18446744073709551615 431947919360 431947923504 549703633600 0 0 0 4612 1 1073775864 0 0 0 17 0 0 0 0 0 0 431947931648 431947931672 432583528448 549703637230 549703637329 549703637329 549703643102 0
+
+[exit=0]
+PASS: no continuous foreground render loop
+Foreground idle CPU observation: 0 CPU ticks / 2 s
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm size 1080x2340'
+
+[exit=0]
+PASS: render surface dimensions changed after wm size
+PASS: Native window resized: count >= 5
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+15294
+
+[exit=0]
+PASS: application process active: 15294
+PASS: display resize retains process
+PASS: valid PNG capture: triangle-resized.png
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-02/triangle-resized.png
+PNG dimensions: 2340x1080
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm size reset'
+
+[exit=0]
+PASS: render surface dimensions restored
+PASS: valid PNG capture: triangle-restored.png
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-02/triangle-restored.png
+PNG dimensions: 3120x1440
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -f 0x10008000 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { flg=0x10008000 cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 41
+WaitTime: 42
+Complete
+
+[exit=0]
+PASS: am start succeeds
+PASS: Native application destroyed count >= 1
+PASS: Native application started count >= 2
+PASS: Frame presented: count >= 30
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+15294
+
+[exit=0]
+PASS: application process active: 15294
+PASS: task recreation retains process and renders again
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_BACK'
+
+[exit=0]
+PASS: Native application paused count >= 5
+PASS: Graphics suspended: count >= 5
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 44
+WaitTime: 47
+Complete
+
+[exit=0]
+PASS: am start succeeds
+PASS: Frame presented: count >= 35
+PASS: valid PNG capture: triangle-final.png
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-02/triangle-final.png
+PNG dimensions: 3120x1440
+PASS: Android native window destruction and recreation observed
+PASS: explicit GL and EGL teardown observed
+PASS: no Ovirix EGL/OpenGL errors in tested scenarios
+PASS: all recorded frames occurred while resumed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB logcat -b crash -d -v threadtime -T '12-29 14:56:49.000' --pid=15294
+
+[exit=0]
+PASS: no fatal exception or native crash
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys activity exit-info com.gaspardkirira.ovirix'
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-29 14:33:32.657
+  package: com.gaspardkirira.ovirix
+    Historical Process Exit for uid=10430
+        ApplicationExitInfo #0:
+          timestamp=2026-12-29 14:56:49.316 pid=15120 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 15174
+          anrInfo=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-29 14:56:47.023 pid=14338 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-29 14:54:08.093 pid=10578 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=400 pss=0.00 rss=126MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-29 14:39:58.727 pid=9454 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-29 14:38:19.879 pid=8770 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=325 pss=0.00 rss=126MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-29 14:36:40.968 pid=8276 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+
+[exit=0]
+PASS: no crash or ANR in exit history
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+15294
+
+[exit=0]
+PASS: application process active: 15294
+PASS: final process still active
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pm path com.gaspardkirira.ovirix'
+package:/data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/base.apk
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'sha256sum '"'"'/data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/base.apk'"'"''
+3e3223ce8c02751694ebf407d0e168e214bf47447616cd6ad3940831ab46e312  /data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/base.apk
+
+[exit=0]
+PASS: installed APK matches inspected APK
+
+Final device state after phase 1 regression:
+PID: 16252
+Physical size: 1440x3120
+topResumedActivity=ActivityRecord{165549441 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9624}
+PASS: final process active, Ovirix resumed, display override restored

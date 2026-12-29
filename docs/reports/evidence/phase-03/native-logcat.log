@@ -1,0 +1,134 @@
+--------- beginning of main
+12-29 15:11:37.301 17991 17991 I Ovirix  : Native application started
+12-29 15:11:37.301 17991 17991 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 15:11:37.313 17991 17991 I Ovirix  : Native application resumed
+12-29 15:11:37.344 17991 17991 I Ovirix  : Native window created: 3120x1440
+12-29 15:11:37.346 17991 17991 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:11:37.350 17991 17991 I Ovirix  : GL_VENDOR: ARM
+12-29 15:11:37.350 17991 17991 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:11:37.350 17991 17991 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:11:37.350 17991 17991 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:11:37.350 17991 17991 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:11:37.350 17991 17991 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:11:37.350 17991 17991 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:11:37.352 17991 17991 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:11:37.352 17991 17991 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:11:37.404 17991 17991 I Ovirix  : Voxel renderer ready: chunks=9 blocks=14891 faces=6170 naive=89346 reduction=93.09%; indexed; depth; CCW culling; six original textures
+12-29 15:11:37.404 17991 17991 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 15:11:37.404 17991 17991 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:11:37.412 17991 17991 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 15:11:37.412 17991 17991 I Ovirix  : Native window resized: 3120x1440
+12-29 15:11:37.414 17991 17991 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 15:11:37.416 17991 17991 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 15:11:37.420 17991 17991 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 15:11:37.428 17991 17991 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-29 15:11:37.445 17991 17991 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-29 15:11:37.790 17991 17991 I Ovirix  : Frame presented: generation=1; frame=7; 3120x1440; reason=window redraw
+12-29 15:11:39.280 17991 17991 I Ovirix  : Native application paused
+12-29 15:11:39.281 17991 17991 I Ovirix  : Voxel GL resources released: meshes=9 current=1
+12-29 15:11:39.285 17991 17991 I Ovirix  : EGL resources released: generation=1; frames=7
+12-29 15:11:39.285 17991 17991 I Ovirix  : Graphics suspended: frames=7
+12-29 15:11:39.699 17991 17991 I Ovirix  : Native window destroyed
+12-29 15:11:40.894 17991 17991 I Ovirix  : Native application resumed
+12-29 15:11:40.902 17991 17991 I Ovirix  : Native window created: 3120x1440
+12-29 15:11:40.902 17991 17991 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:11:40.906 17991 17991 I Ovirix  : GL_VENDOR: ARM
+12-29 15:11:40.906 17991 17991 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:11:40.906 17991 17991 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:11:40.906 17991 17991 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:11:40.906 17991 17991 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:11:40.906 17991 17991 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:11:40.906 17991 17991 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:11:40.906 17991 17991 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:11:40.906 17991 17991 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:11:40.951 17991 17991 I Ovirix  : Voxel renderer ready: chunks=9 blocks=14891 faces=6170 naive=89346 reduction=93.09%; indexed; depth; CCW culling; six original textures
+12-29 15:11:40.951 17991 17991 I Ovirix  : EGL context/surface created: generation=2; client_version=3
+12-29 15:11:40.951 17991 17991 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:11:40.952 17991 17991 I Ovirix  : Frame presented: generation=2; frame=8; 3120x1440; reason=window created
+12-29 15:11:40.952 17991 17991 I Ovirix  : Native window resized: 3120x1440
+12-29 15:11:40.954 17991 17991 I Ovirix  : Frame presented: generation=2; frame=9; 3120x1440; reason=window resized
+12-29 15:11:40.955 17991 17991 I Ovirix  : Frame presented: generation=2; frame=10; 3120x1440; reason=window redraw
+12-29 15:11:40.968 17991 17991 I Ovirix  : Frame presented: generation=2; frame=11; 3120x1440; reason=window redraw
+12-29 15:11:40.995 17991 17991 I Ovirix  : Frame presented: generation=2; frame=12; 3120x1440; reason=focus gained
+12-29 15:11:41.152 17991 17991 I Ovirix  : Native application paused
+12-29 15:11:41.152 17991 17991 I Ovirix  : Voxel GL resources released: meshes=9 current=1
+12-29 15:11:41.156 17991 17991 I Ovirix  : EGL resources released: generation=2; frames=12
+12-29 15:11:41.156 17991 17991 I Ovirix  : Graphics suspended: frames=12
+12-29 15:11:41.548 17991 17991 I Ovirix  : Native window destroyed
+12-29 15:11:42.740 17991 17991 I Ovirix  : Native application resumed
+12-29 15:11:42.753 17991 17991 I Ovirix  : Native window created: 3120x1440
+12-29 15:11:42.753 17991 17991 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:11:42.756 17991 17991 I Ovirix  : GL_VENDOR: ARM
+12-29 15:11:42.756 17991 17991 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:11:42.756 17991 17991 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:11:42.756 17991 17991 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:11:42.756 17991 17991 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:11:42.756 17991 17991 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:11:42.756 17991 17991 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:11:42.756 17991 17991 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:11:42.756 17991 17991 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:11:42.801 17991 17991 I Ovirix  : Voxel renderer ready: chunks=9 blocks=14891 faces=6170 naive=89346 reduction=93.09%; indexed; depth; CCW culling; six original textures
+12-29 15:11:42.801 17991 17991 I Ovirix  : EGL context/surface created: generation=3; client_version=3
+12-29 15:11:42.801 17991 17991 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:11:42.803 17991 17991 I Ovirix  : Frame presented: generation=3; frame=13; 3120x1440; reason=window created
+12-29 15:11:42.803 17991 17991 I Ovirix  : Native window resized: 3120x1440
+12-29 15:11:42.805 17991 17991 I Ovirix  : Frame presented: generation=3; frame=14; 3120x1440; reason=window resized
+12-29 15:11:42.807 17991 17991 I Ovirix  : Frame presented: generation=3; frame=15; 3120x1440; reason=window redraw
+12-29 15:11:42.816 17991 17991 I Ovirix  : Frame presented: generation=3; frame=16; 3120x1440; reason=window redraw
+12-29 15:11:42.841 17991 17991 I Ovirix  : Frame presented: generation=3; frame=17; 3120x1440; reason=focus gained
+12-29 15:11:43.007 17991 17991 I Ovirix  : Native application paused
+12-29 15:11:43.008 17991 17991 I Ovirix  : Voxel GL resources released: meshes=9 current=1
+12-29 15:11:43.010 17991 17991 I Ovirix  : EGL resources released: generation=3; frames=17
+12-29 15:11:43.010 17991 17991 I Ovirix  : Graphics suspended: frames=17
+12-29 15:11:43.405 17991 17991 I Ovirix  : Native window destroyed
+12-29 15:11:44.632 17991 17991 I Ovirix  : Native application resumed
+12-29 15:11:44.640 17991 17991 I Ovirix  : Native window created: 3120x1440
+12-29 15:11:44.640 17991 17991 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:11:44.643 17991 17991 I Ovirix  : GL_VENDOR: ARM
+12-29 15:11:44.643 17991 17991 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:11:44.643 17991 17991 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:11:44.643 17991 17991 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:11:44.643 17991 17991 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:11:44.643 17991 17991 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:11:44.643 17991 17991 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:11:44.643 17991 17991 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:11:44.643 17991 17991 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:11:44.690 17991 17991 I Ovirix  : Voxel renderer ready: chunks=9 blocks=14891 faces=6170 naive=89346 reduction=93.09%; indexed; depth; CCW culling; six original textures
+12-29 15:11:44.690 17991 17991 I Ovirix  : EGL context/surface created: generation=4; client_version=3
+12-29 15:11:44.690 17991 17991 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:11:44.691 17991 17991 I Ovirix  : Frame presented: generation=4; frame=18; 3120x1440; reason=window created
+12-29 15:11:44.691 17991 17991 I Ovirix  : Native window resized: 3120x1440
+12-29 15:11:44.693 17991 17991 I Ovirix  : Frame presented: generation=4; frame=19; 3120x1440; reason=window resized
+12-29 15:11:44.695 17991 17991 I Ovirix  : Frame presented: generation=4; frame=20; 3120x1440; reason=window redraw
+12-29 15:11:44.705 17991 17991 I Ovirix  : Frame presented: generation=4; frame=21; 3120x1440; reason=window redraw
+12-29 15:11:44.730 17991 17991 I Ovirix  : Frame presented: generation=4; frame=22; 3120x1440; reason=focus gained
+12-29 15:11:44.981 17991 17991 I Ovirix  : Frame presented: generation=4; frame=23; 3120x1440; reason=window redraw
+12-29 15:11:45.845 17991 17991 I Ovirix  : Native application paused
+12-29 15:11:45.845 17991 17991 I Ovirix  : Voxel GL resources released: meshes=9 current=1
+12-29 15:11:45.847 17991 17991 I Ovirix  : EGL resources released: generation=4; frames=23
+12-29 15:11:45.847 17991 17991 I Ovirix  : Graphics suspended: frames=23
+12-29 15:11:45.859 17991 17991 I Ovirix  : Native application started
+12-29 15:11:45.859 17991 17991 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 15:11:45.860 17991 17991 I Ovirix  : Native application resumed
+12-29 15:11:45.872 17991 17991 I Ovirix  : Native window created: 3120x1440
+12-29 15:11:45.872 17991 17991 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:11:45.874 17991 17991 I Ovirix  : GL_VENDOR: ARM
+12-29 15:11:45.874 17991 17991 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:11:45.874 17991 17991 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:11:45.874 17991 17991 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:11:45.874 17991 17991 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:11:45.874 17991 17991 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:11:45.874 17991 17991 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:11:45.874 17991 17991 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:11:45.874 17991 17991 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:11:45.916 17991 17991 I Ovirix  : Voxel renderer ready: chunks=9 blocks=14891 faces=6170 naive=89346 reduction=93.09%; indexed; depth; CCW culling; six original textures
+12-29 15:11:45.916 17991 17991 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 15:11:45.916 17991 17991 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:11:45.919 17991 17991 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 15:11:45.919 17991 17991 I Ovirix  : Native window resized: 3120x1440
+12-29 15:11:45.921 17991 17991 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 15:11:45.924 17991 17991 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 15:11:45.926 17991 17991 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 15:11:45.963 17991 17991 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=focus gained
+12-29 15:11:46.336 17991 17991 I Ovirix  : Native window destroyed
+12-29 15:11:46.337 17991 17991 I Ovirix  : Native application destroyed

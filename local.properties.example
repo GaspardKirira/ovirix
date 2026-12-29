@@ -1,0 +1,4 @@
+# Copy to local.properties and adapt these absolute paths.
+sdk.dir=/home/softadastra/Android/Sdk
+cmake.dir=/usr
+ovirix.ndk.dir=/home/softadastra/gk/gkvix/experiments/android-ndk/android-ndk-r27c

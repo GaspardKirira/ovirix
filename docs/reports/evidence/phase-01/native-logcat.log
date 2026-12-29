@@ -1,0 +1,16 @@
+--------- beginning of main
+12-29 14:40:11.715 10578 10578 I Ovirix  : Native application started
+12-29 14:40:11.715 10578 10578 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 14:40:11.725 10578 10578 I Ovirix  : Native application resumed
+12-29 14:40:14.099 10578 10578 I Ovirix  : Native application paused
+12-29 14:40:14.201 10578 10578 I Ovirix  : Native application resumed
+12-29 14:40:16.463 10578 10578 I Ovirix  : Native application paused
+12-29 14:40:16.581 10578 10578 I Ovirix  : Native application started
+12-29 14:40:16.581 10578 10578 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 14:40:16.582 10578 10578 I Ovirix  : Native application resumed
+12-29 14:40:16.606 10578 10578 I Ovirix  : Native application destroyed
+12-29 14:40:18.825 10578 10578 I Ovirix  : Native application paused
+12-29 14:40:18.832 10578 10578 I Ovirix  : Native application started
+12-29 14:40:18.832 10578 10578 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 14:40:18.832 10578 10578 I Ovirix  : Native application resumed
+12-29 14:40:19.319 10578 10578 I Ovirix  : Native application destroyed

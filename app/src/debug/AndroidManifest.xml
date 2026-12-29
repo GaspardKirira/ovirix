@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Android refuses instrumentation of hasCode=false packages. Only the
+         generated Gradle DEX is enabled here; the game entry remains C++ NativeActivity. -->
+    <application android:hasCode="true" tools:replace="android:hasCode" />
+</manifest>

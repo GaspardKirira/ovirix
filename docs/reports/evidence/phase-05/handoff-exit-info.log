@@ -1,0 +1,100 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-29 17:54:02.609
+  package: com.gaspardkirira.ovirix
+    Historical Process Exit for uid=10430
+        ApplicationExitInfo #0:
+          timestamp=2026-12-29 16:55:10.156 pid=14784 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=22 (REMOVE TASK) status=0
+          importance=400 pss=0.00 rss=149MB state=empty trace=null
+          description=remove task
+          anrInfo=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-29 16:30:50.623 pid=14550 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-29 16:30:32.097 pid=11794 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=177MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-29 16:24:55.128 pid=11552 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-29 16:24:50.203 pid=11386 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 11496
+          anrInfo=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-29 16:24:47.958 pid=10933 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #6:
+          timestamp=2026-12-29 16:22:40.064 pid=10731 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #7:
+          timestamp=2026-12-29 16:22:21.505 pid=8903 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=175MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #8:
+          timestamp=2026-12-29 16:18:44.507 pid=8783 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #9:
+          timestamp=2026-12-29 16:17:13.342 pid=6419 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=165MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #10:
+          timestamp=2026-12-29 16:13:46.370 pid=6198 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #11:
+          timestamp=2026-12-29 16:13:41.267 pid=6129 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 6185
+          anrInfo=null
+        ApplicationExitInfo #12:
+          timestamp=2026-12-29 16:13:38.924 pid=5516 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #13:
+          timestamp=2026-12-29 16:08:38.303 pid=4665 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #14:
+          timestamp=2026-12-29 16:08:32.271 pid=4533 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #15:
+          timestamp=2026-12-29 16:08:30.283 pid=1365 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null

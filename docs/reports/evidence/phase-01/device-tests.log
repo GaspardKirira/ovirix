@@ -1,0 +1,416 @@
+Phase 1 device test: 2026-12-29T11:39:56.166362+00:00
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: device connected and authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.cpu.abi'
+arm64-v8a
+
+[exit=0]
+PASS: ARM64 device
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.build.version.sdk'
+37
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getconf PAGESIZE'
+4096
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm dismiss-keyguard'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: debug APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.gaspardkirira.ovirix'
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+com.gaspardkirira.ovirix/android.app.NativeActivity
+
+[exit=0]
+PASS: launcher entry resolves to NativeActivity
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys package com.gaspardkirira.ovirix'
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        4b0e72a com.gaspardkirira.ovirix/android.app.NativeActivity filter b6b4fbf
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Domain verification status:
+
+Key Set Manager:
+  [com.gaspardkirira.ovirix]
+      Signing KeySets: 245
+
+Packages:
+  Package [com.gaspardkirira.ovirix] (f605823):
+    appId=10430
+    pccId=-1
+    pkg=Package{c6a3b9a com.gaspardkirira.ovirix}
+    codePath=/data/app/~~y6OdLludSb8pgi-nzgsFvQ==/com.gaspardkirira.ovirix-oT1Q34tSdvTxZwLHiXlDdw==
+    resourcePath=/data/app/~~y6OdLludSb8pgi-nzgsFvQ==/com.gaspardkirira.ovirix-oT1Q34tSdvTxZwLHiXlDdw==
+    legacyNativeLibraryDir=/data/app/~~y6OdLludSb8pgi-nzgsFvQ==/com.gaspardkirira.ovirix-oT1Q34tSdvTxZwLHiXlDdw==/lib
+    extractNativeLibs=true
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=21 targetSdk=35
+    minExtensionVersions=[]
+    versionName=0.1.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-12-29 14:39:58
+    lastUpdateTime=2026-12-29 14:39:58
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{f5ae2f4 version:2, signatures:[7892eb16], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ DEBUGGABLE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    User 0: ceDataInode=1094801 deDataInode=1086084 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.gaspardkirira.ovirix
+      firstInstallTime=2026-12-29 14:34:15
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-mHuK.frro
+        /data/resource-cache/com.android.systemui-accent-9TKg.frro
+        /data/resource-cache/com.android.systemui-dynamic-VDTd.frro
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      runtime permissions:
+    User 10: ceDataInode=0 deDataInode=0 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=true notLaunched=true enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/10/com.gaspardkirira.ovirix
+      firstInstallTime=2026-12-29 14:34:15
+      uninstallReason=0
+      overlay paths:
+        /data/resource-cache/com.android.systemui-neutral-mHuK.frro
+        /data/resource-cache/com.android.systemui-accent-9TKg.frro
+        /data/resource-cache/com.android.systemui-dynamic-VDTd.frro
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.airtel.africa.selfcare:
+      com.gaspardkirira.ovirix
+    com.google.android.apps.camera.services:
+      com.gaspardkirira.ovirix
+    com.google.android.as:
+      com.gaspardkirira.ovirix
+    com.google.android.as.oss:
+      com.gaspardkirira.ovirix
+    com.google.android.apps.diagnosticstool:
+      com.gaspardkirira.ovirix
+    com.google.android.settings.intelligence:
+      com.gaspardkirira.ovirix
+    com.google.android.apps.accessibility.voiceaccess:
+      com.gaspardkirira.ovirix
+    com.verizon.mips.services:
+      com.gaspardkirira.ovirix
+    com.whatsapp:
+      com.gaspardkirira.ovirix
+    com.facebook.katana:
+      com.gaspardkirira.ovirix
+    com.microsoft.office.outlook:
+      com.gaspardkirira.ovirix
+    com.openai.chatgpt:
+      com.gaspardkirira.ovirix
+    com.snapchat.android:
+      com.gaspardkirira.ovirix
+    com.whatsapp.w4b:
+      com.gaspardkirira.ovirix
+    com.binance.dev:
+      com.gaspardkirira.ovirix
+    com.drilens.wamr:
+      com.gaspardkirira.ovirix
+    com.adobe.reader:
+      com.gaspardkirira.ovirix
+    com.bittorrent.client:
+      com.gaspardkirira.ovirix
+    com.snaptube.premium:
+      com.gaspardkirira.ovirix
+    com.facebook.orca:
+      com.gaspardkirira.ovirix
+    com.afmobi.boomplayer:
+      com.gaspardkirira.ovirix
+    eu.faircode.netguard:
+      com.gaspardkirira.ovirix
+    com.instagram.android:
+      com.gaspardkirira.ovirix
+    com.zhiliaoapp.musically:
+      com.gaspardkirira.ovirix
+  queryable via interaction:
+    User 0:
+    User 10:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.gaspardkirira.ovirix]
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: current display dimensions available
+Current display for launcher gestures: 1440x3120
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input swipe 720 2808 720 780 500'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'uiautomator dump /data/local/tmp/ovirix-phase1-launcher.xml'
+UI hierchary dumped to: /data/local/tmp/ovirix-phase1-launcher.xml
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input swipe 720 2496 720 1040 400'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'uiautomator dump /data/local/tmp/ovirix-phase1-launcher.xml'
+UI hierchary dumped to: /data/local/tmp/ovirix-phase1-launcher.xml
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input swipe 720 2496 720 1040 400'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'uiautomator dump /data/local/tmp/ovirix-phase1-launcher.xml'
+UI hierchary dumped to: /data/local/tmp/ovirix-phase1-launcher.xml
+
+[exit=0]
+PASS: Ovirix visible in Pixel Launcher app drawer
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'rm /data/local/tmp/ovirix-phase1-launcher.xml'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 14:40:11.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 153
+WaitTime: 154
+Complete
+
+[exit=0]
+PASS: activity launch 
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+10578
+
+[exit=0]
+PASS: application process active: 10578
+PASS: C++20 runtime proof executed on phone
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+WaitTime: 7
+Complete
+
+[exit=0]
+PASS: activity launch 
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+10578
+
+[exit=0]
+PASS: application process active: 10578
+PASS: Home/resume retains process
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input tap 720 720'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_BACK'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 27
+WaitTime: 28
+Complete
+
+[exit=0]
+PASS: activity launch 
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -f 0x10008000 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { flg=0x10008000 cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 25
+WaitTime: 26
+Complete
+
+[exit=0]
+PASS: activity launch -f 0x10008000
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+10578
+
+[exit=0]
+PASS: application process active: 10578
+PASS: Ovirix is the resumed foreground activity
+PASS: landscape configuration observed
+
+Selected dumpsys activity/window evidence:
+  * Task{6d4682e #9618 type=standard A=10430:com.gaspardkirira.ovirix U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    topResumedActivity=ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+    * Hist  #0: ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+      packageName=com.gaspardkirira.ovirix processName=com.gaspardkirira.ovirix
+      app=ProcessRecord{add15fd 10578:com.gaspardkirira.ovirix/u0a430}
+      Intent { flg=0x10008000 xflg=0x5 cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+      rootOfTask=true task=Task{6d4682e #9618 type=standard A=10430:com.gaspardkirira.ovirix}
+      taskAffinity=10430:com.gaspardkirira.ovirix
+      mActivityComponent=com.gaspardkirira.ovirix/android.app.NativeActivity
+      baseDir=/data/app/~~y6OdLludSb8pgi-nzgsFvQ==/com.gaspardkirira.ovirix-oT1Q34tSdvTxZwLHiXlDdw==/base.apk
+      dataDir=/data/user/0/com.gaspardkirira.ovirix
+      CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.2 fontWeightAdjustment=0}
+      windows=[Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}]
+        CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.992 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.11 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.30 fontWeightAdjustment=0}
+    Resumed: ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+  ResumedActivity: ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+  topDisplayFocusedRootTask=Task{6d4682e #9618 type=standard A=10430:com.gaspardkirira.ovirix}
+  deepestLastOrientationSource=ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+  mImeLayeringTarget=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  mImeInputTarget=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  mImeControlTarget=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  mImeParent=ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+  mCurrentFocus=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  mFocusedApp=ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+      mPreferredTopFocusableRootTask=Task{6d4682e #9618 type=standard A=10430:com.gaspardkirira.ovirix}
+      mLastFocusedRootTask=Task{6d4682e #9618 type=standard A=10430:com.gaspardkirira.ovirix}
+      * Task{6d4682e #9618 type=standard A=10430:com.gaspardkirira.ovirix U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+        * ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}
+    mFocusedWindow=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mTopFullscreenOpaqueWindowState=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mSystemUiControllingWindow=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mSystemBarColorApps={ActivityRecord{204348347 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9618}}
+    mNavBarColorWindowCandidate=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mNavBarBackgroundWindowCandidate=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+      Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+        source=ActivityRecord{613536 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9614} SCREEN_ORIENTATION_LANDSCAPE
+        source=ActivityRecord{193411568 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615} SCREEN_ORIENTATION_LANDSCAPE
+        source=ActivityRecord{193411568 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615} SCREEN_ORIENTATION_LANDSCAPE
+        source=ActivityRecord{22143912 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9617} SCREEN_ORIENTATION_LANDSCAPE
+      Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}:
+        mControlTarget=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+        mControlTarget=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+        mControlTarget=Window{f914ffa u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+        (fullscreen) Task{6d4682e #9618 type=standard A=10430:com.gaspardkirira.ovirix}
+  VisibleActivityProcess:[ ProcessRecord{add15fd 10578:com.gaspardkirira.ovirix/u0a430}]
+
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+10578
+
+[exit=0]
+PASS: application process active: 10578
+PASS: process remains alive after observation
+PASS: all four native lifecycle messages captured
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB logcat -b crash -d -v threadtime -T '12-29 14:40:11.000' --pid=10578
+
+[exit=0]
+PASS: no native crash or fatal exception in tested process crash buffers
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys activity exit-info com.gaspardkirira.ovirix'
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-29 14:33:32.657
+  package: com.gaspardkirira.ovirix
+    Historical Process Exit for uid=10430
+        ApplicationExitInfo #0:
+          timestamp=2026-12-29 14:39:58.727 pid=9454 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-29 14:38:19.879 pid=8770 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=325 pss=0.00 rss=126MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-29 14:36:40.968 pid=8276 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+
+[exit=0]
+PASS: no crash or ANR in recorded application exit history
+
+Final installed APK identity:
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'sha256sum '"'"'/data/app/~~y6OdLludSb8pgi-nzgsFvQ==/com.gaspardkirira.ovirix-oT1Q34tSdvTxZwLHiXlDdw==/base.apk'"'"''
+a1ef2fa484eb4fb5f956b477a35096c3a9d5aa4d302ca0a52485b81f4196bab5  /data/app/~~y6OdLludSb8pgi-nzgsFvQ==/com.gaspardkirira.ovirix-oT1Q34tSdvTxZwLHiXlDdw==/base.apk
+[exit=0]
+PASS: installed base.apk SHA-256 matches inspected final APK

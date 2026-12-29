@@ -1,0 +1,227 @@
+Phase 3 device qualification
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: ADB authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm dismiss-keyguard'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 15:11:37.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 240
+WaitTime: 242
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+17991
+
+[exit=0]
+PASS: native process active: 17991
+PASS: C++20 retained
+PASS: mesh counts match independently tested CPU scene
+PASS: indexed voxel renderer initialized
+PASS: PNG captured: voxels.png
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-03/voxels.png
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: cycle 1: no suspended frames
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 72
+WaitTime: 74
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+17991
+
+[exit=0]
+PASS: cycle 1: process retained
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: cycle 2: no suspended frames
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 77
+WaitTime: 79
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+17991
+
+[exit=0]
+PASS: cycle 2: process retained
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: cycle 3: no suspended frames
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 74
+WaitTime: 75
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+17991
+
+[exit=0]
+PASS: cycle 3: process retained
+PASS: PNG captured: voxels-after-resume.png
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-03/voxels-after-resume.png
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -f 0x10008000 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { flg=0x10008000 cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 89
+WaitTime: 90
+Complete
+
+[exit=0]
+PASS: am start successful
+PASS: voxel GL resources released during lifecycle
+PASS: no application or graphics errors
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB logcat -b crash -d -v threadtime -T '12-29 15:11:37.000' --pid=17991
+
+[exit=0]
+PASS: no native/fatal crash
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys activity exit-info com.gaspardkirira.ovirix'
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-29 15:04:14.689
+  package: com.gaspardkirira.ovirix
+    Historical Process Exit for uid=10430
+        ApplicationExitInfo #0:
+          timestamp=2026-12-29 15:11:34.827 pid=16252 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=400 pss=0.00 rss=132MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-29 14:57:35.049 pid=15294 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-29 14:56:49.316 pid=15120 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 15174
+          anrInfo=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-29 14:56:47.023 pid=14338 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-29 14:54:08.093 pid=10578 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=400 pss=0.00 rss=126MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-29 14:39:58.727 pid=9454 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #6:
+          timestamp=2026-12-29 14:38:19.879 pid=8770 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=325 pss=0.00 rss=126MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #7:
+          timestamp=2026-12-29 14:36:40.968 pid=8276 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+
+[exit=0]
+PASS: no crash/ANR in exit history
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+17991
+
+[exit=0]
+PASS: final process active
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pm path com.gaspardkirira.ovirix'
+package:/data/app/~~KXDNsCVszj9QdbuDasNR9g==/com.gaspardkirira.ovirix-QH9hXW_T-ZBb0XXYF9wJDw==/base.apk
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'sha256sum '"'"'/data/app/~~KXDNsCVszj9QdbuDasNR9g==/com.gaspardkirira.ovirix-QH9hXW_T-ZBb0XXYF9wJDw==/base.apk'"'"''
+9e6f05c4239ab52ba810ca446cf7841ddfa2701d73a6fceed76401f254227950  /data/app/~~KXDNsCVszj9QdbuDasNR9g==/com.gaspardkirira.ovirix-QH9hXW_T-ZBb0XXYF9wJDw==/base.apk
+
+[exit=0]
+PASS: installed APK identity matches

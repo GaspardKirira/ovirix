@@ -1,0 +1,4 @@
+START TouchDriver main
+TouchDriver targeted injector ready uid=10430
+Target-only cleanup unavailable; no fallback injection: java.lang.reflect.InvocationTargetException
+TEST ABORTED: java.lang.reflect.InvocationTargetException cause=java.lang.IllegalArgumentException: Targeted input event injection from pid 1646 was not directed at a window owned by uid 10430.

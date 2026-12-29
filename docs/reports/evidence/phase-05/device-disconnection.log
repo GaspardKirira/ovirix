@@ -1,0 +1,21 @@
+2026-12-29T12:36:57.880660+00:00
+$ /home/softadastra/Android/Sdk/platform-tools/adb devices -l
+List of devices attached
+
+
+[exit=0]
+$ lsusb
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 214b:7250 Huasheng Electronics USB2.0 HUB
+Bus 001 Device 003: ID 8087:0a2b Intel Corp. Bluetooth wireless interface
+Bus 001 Device 004: ID 1a86:e397 QinHeng Electronics USB 10/100 LAN
+Bus 001 Device 005: ID 138a:00ab Validity Sensors, Inc. 
+Bus 001 Device 006: ID 214b:7250 Huasheng Electronics USB2.0 HUB
+Bus 001 Device 007: ID 04ca:7078 Lite-On Technology Corp. HP Full-HD Camera
+Bus 001 Device 008: ID 1ea7:0066 SHARKOON Technologies GmbH [Mediatrack Edge Mini Keyboard]
+Bus 001 Device 009: ID 05e3:0751 Genesys Logic, Inc. microSD Card Reader
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+
+[exit=0]

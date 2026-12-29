@@ -1,0 +1,257 @@
+--------- beginning of main
+12-29 14:56:49.531 15294 15294 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10430/pid_15294
+12-29 14:56:49.545 15294 15294 I Zygote  : Process 15294 created for com.gaspardkirira.ovirix
+12-29 14:56:49.546 15294 15294 I rdkirira.ovirix: Late-enabling -Xcheck:jni
+12-29 14:56:49.578 15294 15294 I rdkirira.ovirix: Using generational CollectorTypeCMC GC.
+12-29 14:56:49.588 15294 15294 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-29 14:56:49.627 15294 15294 W System  : ClassLoader referenced unknown path: 
+12-29 14:56:49.631 15294 15294 D nativeloader: Configuring clns-9 for other apk . target_sdk_version=35, uses_libraries=, library_path=/data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/lib/arm64:/data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.gaspardkirira.ovirix
+--------- beginning of system
+12-29 14:56:49.638 15294 15294 D ActivityThread: Set OS env TMPDIR to /data/user/0/com.gaspardkirira.ovirix/cache
+12-29 14:56:49.640 15294 15294 D CompatChangeReporter: Compat change id reported: 202956589; UID 10430; state: ENABLED
+12-29 14:56:49.640 15294 15294 V GraphicsEnvironment: Currently set values for:
+12-29 14:56:49.640 15294 15294 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[com.android.angle]
+12-29 14:56:49.640 15294 15294 V GraphicsEnvironment:   angle_gl_driver_selection_values=[angle]
+12-29 14:56:49.640 15294 15294 V GraphicsEnvironment: com.gaspardkirira.ovirix is not listed in per-application setting
+12-29 14:56:49.640 15294 15294 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-29 14:56:49.641 15294 15294 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-29 14:56:49.654 15294 15329 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-29 14:56:49.655 15294 15329 D vulkan  : searching for layers in '/data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/lib/arm64'
+12-29 14:56:49.656 15294 15329 D vulkan  : searching for layers in '/data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/base.apk!/lib/arm64-v8a'
+12-29 14:56:49.677 15294 15294 D CompatChangeReporter: Compat change id reported: 309578419; UID 10430; state: ENABLED
+12-29 14:56:49.683 15294 15294 D nativeloader: Load /data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/lib/arm64/libovirix.so using class loader ns clns-9 (caller=<unknown>): ok
+12-29 14:56:49.683 15294 15294 I Ovirix  : Native application started
+12-29 14:56:49.683 15294 15294 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 14:56:49.698 15294 15294 I Ovirix  : Native application resumed
+12-29 14:56:49.702 15294 15294 D CompatChangeReporter: Compat change id reported: 349153669; UID 10430; state: ENABLED
+12-29 14:56:49.704 15294 15294 D InsetsController: Setting requestedVisibleTypes to 498 (was 503)
+12-29 14:56:49.712 15294 15294 D VRI[NativeActivity]: WindowInsets changed: 3120x1440 statusBars:[0,98,0,0] navigationBars:[0,0,0,84] mandatorySystemGestures:[0,98,0,112] 
+12-29 14:56:49.712 15294 15294 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@8d9b37
+12-29 14:56:49.714 15294 15355 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.view.ViewRootImpl$$ExternalSyntheticLambda14@8d9b37
+12-29 14:56:49.716 15294 15294 I Surface : Creating surface for consumer unnamed-15294-0 with slotExpansion=1 for 64 slots
+12-29 14:56:49.718 15294 15294 I Surface : Creating surface for consumer VRI[NativeActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-29 14:56:49.720 15294 15294 D VRI[NativeActivity]: WindowInsets changed: statusBars:null 
+12-29 14:56:49.720 15294 15294 I Ovirix  : Native window created: 3120x1440
+12-29 14:56:49.722 15294 15294 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 14:56:49.726 15294 15294 I Ovirix  : GL_VENDOR: ARM
+12-29 14:56:49.726 15294 15294 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 14:56:49.726 15294 15294 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 14:56:49.726 15294 15294 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 14:56:49.726 15294 15294 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 14:56:49.726 15294 15294 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 14:56:49.726 15294 15294 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 14:56:49.728 15294 15294 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 14:56:49.728 15294 15294 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 14:56:49.728 15294 15294 I Ovirix  : Shader program linked and validated; VBO=1; VAO=1
+12-29 14:56:49.728 15294 15294 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 14:56:49.728 15294 15294 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 14:56:49.732 15294 15294 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 14:56:49.732 15294 15294 I Ovirix  : Native window resized: 3120x1440
+12-29 14:56:49.737 15294 15294 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 14:56:49.743 15294 15294 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 14:56:49.752 15294 15294 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 14:56:49.761 15294 15294 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-29 14:56:49.787 15294 15294 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-29 14:56:49.803 15294 15294 D InsetsController: hide(ime())
+12-29 14:56:49.803 15294 15294 I ImeTracker: com.gaspardkirira.ovirix:0aef78fa: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-29 14:56:50.104 15294 15374 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.gaspardkirira.ovirix
+12-29 14:56:50.125 15294 15313 I rdkirira.ovirix: Compiler allocated 5599KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-29 14:56:51.499 15294 15294 I Ovirix  : Native application paused
+12-29 14:56:51.499 15294 15294 I Ovirix  : GL resources released with current context
+12-29 14:56:51.502 15294 15294 I Ovirix  : EGL resources released: generation=1; frames=6
+12-29 14:56:51.503 15294 15294 I Ovirix  : Graphics suspended: frames=6
+12-29 14:56:51.880 15294 15294 D VRI[NativeActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-29 14:56:51.881 15294 15294 I Ovirix  : Native window destroyed
+12-29 14:56:51.970 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:56:53.696 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:56:53.697 15294 15294 I Ovirix  : Native application resumed
+12-29 14:56:53.704 15294 15294 I Surface : Creating surface for consumer unnamed-15294-1 with slotExpansion=1 for 64 slots
+12-29 14:56:53.705 15294 15294 I Surface : Creating surface for consumer VRI[NativeActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-29 14:56:53.705 15294 15294 I Ovirix  : Native window created: 3120x1440
+12-29 14:56:53.705 15294 15294 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 14:56:53.709 15294 15294 I Ovirix  : GL_VENDOR: ARM
+12-29 14:56:53.709 15294 15294 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 14:56:53.709 15294 15294 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 14:56:53.709 15294 15294 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 14:56:53.709 15294 15294 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 14:56:53.709 15294 15294 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 14:56:53.709 15294 15294 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 14:56:53.709 15294 15294 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 14:56:53.710 15294 15294 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 14:56:53.710 15294 15294 I Ovirix  : Shader program linked and validated; VBO=1; VAO=1
+12-29 14:56:53.710 15294 15294 I Ovirix  : EGL context/surface created: generation=2; client_version=3
+12-29 14:56:53.710 15294 15294 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 14:56:53.711 15294 15294 I Ovirix  : Frame presented: generation=2; frame=7; 3120x1440; reason=window created
+12-29 14:56:53.711 15294 15294 I Ovirix  : Native window resized: 3120x1440
+12-29 14:56:53.714 15294 15294 I Ovirix  : Frame presented: generation=2; frame=8; 3120x1440; reason=window resized
+12-29 14:56:53.717 15294 15294 I Ovirix  : Frame presented: generation=2; frame=9; 3120x1440; reason=window redraw
+12-29 14:56:53.751 15294 15294 I Ovirix  : Frame presented: generation=2; frame=10; 3120x1440; reason=focus gained
+12-29 14:56:53.754 15294 15294 D InsetsController: hide(ime())
+12-29 14:56:53.754 15294 15294 I ImeTracker: com.gaspardkirira.ovirix:ed67cb8f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-29 14:56:54.038 15294 15294 I Ovirix  : Frame presented: generation=2; frame=11; 3120x1440; reason=window redraw
+12-29 14:56:54.065 15294 15294 I Ovirix  : Native application paused
+12-29 14:56:54.065 15294 15294 I Ovirix  : GL resources released with current context
+12-29 14:56:54.068 15294 15294 I Ovirix  : EGL resources released: generation=2; frames=11
+12-29 14:56:54.068 15294 15294 I Ovirix  : Graphics suspended: frames=11
+12-29 14:56:54.476 15294 15294 D VRI[NativeActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-29 14:56:54.479 15294 15294 I Ovirix  : Native window destroyed
+12-29 14:56:54.542 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:56:56.310 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:56:56.310 15294 15294 I Ovirix  : Native application resumed
+12-29 14:56:56.317 15294 15294 I Surface : Creating surface for consumer unnamed-15294-2 with slotExpansion=1 for 64 slots
+12-29 14:56:56.317 15294 15294 I Surface : Creating surface for consumer VRI[NativeActivity]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-29 14:56:56.317 15294 15294 I Ovirix  : Native window created: 3120x1440
+12-29 14:56:56.317 15294 15294 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 14:56:56.320 15294 15294 I Ovirix  : GL_VENDOR: ARM
+12-29 14:56:56.320 15294 15294 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 14:56:56.320 15294 15294 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 14:56:56.320 15294 15294 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 14:56:56.320 15294 15294 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 14:56:56.320 15294 15294 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 14:56:56.320 15294 15294 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 14:56:56.320 15294 15294 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 14:56:56.320 15294 15294 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 14:56:56.321 15294 15294 I Ovirix  : Shader program linked and validated; VBO=1; VAO=1
+12-29 14:56:56.321 15294 15294 I Ovirix  : EGL context/surface created: generation=3; client_version=3
+12-29 14:56:56.321 15294 15294 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 14:56:56.322 15294 15294 I Ovirix  : Frame presented: generation=3; frame=12; 3120x1440; reason=window created
+12-29 14:56:56.322 15294 15294 I Ovirix  : Native window resized: 3120x1440
+12-29 14:56:56.324 15294 15294 I Ovirix  : Frame presented: generation=3; frame=13; 3120x1440; reason=window resized
+12-29 14:56:56.325 15294 15294 I Ovirix  : Frame presented: generation=3; frame=14; 3120x1440; reason=window redraw
+12-29 14:56:56.363 15294 15294 I Ovirix  : Frame presented: generation=3; frame=15; 3120x1440; reason=focus gained
+12-29 14:56:56.373 15294 15294 D InsetsController: hide(ime())
+12-29 14:56:56.373 15294 15294 I ImeTracker: com.gaspardkirira.ovirix:b04aa854: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-29 14:56:56.658 15294 15294 I Ovirix  : Frame presented: generation=3; frame=16; 3120x1440; reason=window redraw
+12-29 14:56:56.685 15294 15294 I Ovirix  : Native application paused
+12-29 14:56:56.685 15294 15294 I Ovirix  : GL resources released with current context
+12-29 14:56:56.688 15294 15294 I Ovirix  : EGL resources released: generation=3; frames=16
+12-29 14:56:56.688 15294 15294 I Ovirix  : Graphics suspended: frames=16
+12-29 14:56:57.067 15294 15294 D VRI[NativeActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-29 14:56:57.077 15294 15294 I Ovirix  : Native window destroyed
+12-29 14:56:57.132 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:56:58.904 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:56:58.904 15294 15294 I Ovirix  : Native application resumed
+12-29 14:56:58.913 15294 15294 I Surface : Creating surface for consumer unnamed-15294-3 with slotExpansion=1 for 64 slots
+12-29 14:56:58.913 15294 15294 I Surface : Creating surface for consumer VRI[NativeActivity]#3(BLAST Consumer)3 with slotExpansion=1 for 64 slots
+12-29 14:56:58.913 15294 15294 I Ovirix  : Native window created: 3120x1440
+12-29 14:56:58.914 15294 15294 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 14:56:58.917 15294 15294 I Ovirix  : GL_VENDOR: ARM
+12-29 14:56:58.917 15294 15294 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 14:56:58.917 15294 15294 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 14:56:58.917 15294 15294 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 14:56:58.917 15294 15294 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 14:56:58.917 15294 15294 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 14:56:58.917 15294 15294 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 14:56:58.917 15294 15294 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 14:56:58.917 15294 15294 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 14:56:58.917 15294 15294 I Ovirix  : Shader program linked and validated; VBO=1; VAO=1
+12-29 14:56:58.917 15294 15294 I Ovirix  : EGL context/surface created: generation=4; client_version=3
+12-29 14:56:58.917 15294 15294 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 14:56:58.919 15294 15294 I Ovirix  : Frame presented: generation=4; frame=17; 3120x1440; reason=window created
+12-29 14:56:58.919 15294 15294 I Ovirix  : Native window resized: 3120x1440
+12-29 14:56:58.920 15294 15294 I Ovirix  : Frame presented: generation=4; frame=18; 3120x1440; reason=window resized
+12-29 14:56:58.922 15294 15294 I Ovirix  : Frame presented: generation=4; frame=19; 3120x1440; reason=window redraw
+12-29 14:56:58.951 15294 15294 I Ovirix  : Frame presented: generation=4; frame=20; 3120x1440; reason=focus gained
+12-29 14:56:58.953 15294 15294 D InsetsController: hide(ime())
+12-29 14:56:58.953 15294 15294 I ImeTracker: com.gaspardkirira.ovirix:e221339e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-29 14:56:59.247 15294 15294 I Ovirix  : Frame presented: generation=4; frame=21; 3120x1440; reason=window redraw
+12-29 14:57:04.013 15294 15294 I Ovirix  : Native configuration changed
+12-29 14:57:04.014 15294 15294 I Ovirix  : Frame presented: generation=4; frame=22; 3120x1440; reason=configuration changed
+12-29 14:57:04.016 15294 15294 D VRI[NativeActivity]: WindowInsets changed: 2340x1080 
+12-29 14:57:04.030 15294 15294 I Ovirix  : Native window resized: 2340x1080
+12-29 14:57:04.031 15294 15294 I Ovirix  : Frame presented: generation=4; frame=23; 3120x1440; reason=window resized
+12-29 14:57:04.032 15294 15294 I Ovirix  : Render surface dimensions: 2340x1080
+12-29 14:57:04.033 15294 15294 I Ovirix  : Frame presented: generation=4; frame=24; 2340x1080; reason=content rectangle changed
+12-29 14:57:04.040 15294 15294 I Ovirix  : Frame presented: generation=4; frame=25; 2340x1080; reason=window redraw
+12-29 14:57:05.613 15294 15294 I Ovirix  : Native configuration changed
+12-29 14:57:05.618 15294 15294 I Ovirix  : Frame presented: generation=4; frame=26; 2340x1080; reason=configuration changed
+12-29 14:57:05.622 15294 15294 D VRI[NativeActivity]: WindowInsets changed: 3120x1440 
+12-29 14:57:05.629 15294 15294 I Ovirix  : Native window resized: 3120x1440
+12-29 14:57:05.633 15294 15294 I Ovirix  : Frame presented: generation=4; frame=27; 2340x1080; reason=window resized
+12-29 14:57:05.633 15294 15294 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 14:57:05.637 15294 15294 I Ovirix  : Frame presented: generation=4; frame=28; 3120x1440; reason=content rectangle changed
+12-29 14:57:05.646 15294 15294 I Ovirix  : Frame presented: generation=4; frame=29; 3120x1440; reason=window redraw
+12-29 14:57:07.222 15294 15294 I Ovirix  : Native application paused
+12-29 14:57:07.222 15294 15294 I Ovirix  : GL resources released with current context
+12-29 14:57:07.225 15294 15294 I Ovirix  : EGL resources released: generation=4; frames=29
+12-29 14:57:07.225 15294 15294 I Ovirix  : Graphics suspended: frames=29
+12-29 14:57:07.232 15294 15294 D nativeloader: Load /data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/lib/arm64/libovirix.so using class loader ns clns-9 (caller=<unknown>): ok
+12-29 14:57:07.232 15294 15294 I Ovirix  : Native application started
+12-29 14:57:07.232 15294 15294 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 14:57:07.232 15294 15294 I Ovirix  : Native application resumed
+12-29 14:57:07.234 15294 15294 D InsetsController: Setting requestedVisibleTypes to 498 (was 503)
+12-29 14:57:07.238 15294 15294 D VRI[NativeActivity]: WindowInsets changed: 3120x1440 navigationBars:[0,0,0,84] mandatorySystemGestures:[0,98,0,112] 
+12-29 14:57:07.238 15294 15294 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@a053a0b
+12-29 14:57:07.238 15294 15355 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.view.ViewRootImpl$$ExternalSyntheticLambda14@a053a0b
+12-29 14:57:07.240 15294 15294 I Surface : Creating surface for consumer unnamed-15294-4 with slotExpansion=1 for 64 slots
+12-29 14:57:07.240 15294 15294 I Surface : Creating surface for consumer VRI[NativeActivity]#4(BLAST Consumer)4 with slotExpansion=1 for 64 slots
+12-29 14:57:07.240 15294 15294 I Ovirix  : Native window created: 3120x1440
+12-29 14:57:07.240 15294 15294 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 14:57:07.243 15294 15294 I Ovirix  : GL_VENDOR: ARM
+12-29 14:57:07.243 15294 15294 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 14:57:07.243 15294 15294 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 14:57:07.243 15294 15294 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 14:57:07.243 15294 15294 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 14:57:07.243 15294 15294 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 14:57:07.243 15294 15294 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 14:57:07.243 15294 15294 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 14:57:07.243 15294 15294 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 14:57:07.243 15294 15294 I Ovirix  : Shader program linked and validated; VBO=1; VAO=1
+12-29 14:57:07.243 15294 15294 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 14:57:07.243 15294 15294 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 14:57:07.245 15294 15294 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 14:57:07.245 15294 15294 I Ovirix  : Native window resized: 3120x1440
+12-29 14:57:07.247 15294 15294 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 14:57:07.250 15294 15294 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 14:57:07.253 15294 15294 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 14:57:07.332 15294 15294 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=focus gained
+12-29 14:57:07.334 15294 15294 D InsetsController: hide(ime())
+12-29 14:57:07.334 15294 15294 I ImeTracker: com.gaspardkirira.ovirix:0bfea825: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-29 14:57:07.712 15294 15294 D VRI[NativeActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-29 14:57:07.720 15294 15294 I Ovirix  : Native window destroyed
+12-29 14:57:07.722 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:57:07.722 15294 15294 I Ovirix  : Native application destroyed
+12-29 14:57:07.723 15294 15294 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-29 14:57:08.329 15294 15294 I Ovirix  : Native application paused
+12-29 14:57:08.329 15294 15294 I Ovirix  : GL resources released with current context
+12-29 14:57:08.342 15294 15294 I Ovirix  : EGL resources released: generation=1; frames=5
+12-29 14:57:08.342 15294 15294 I Ovirix  : Graphics suspended: frames=5
+12-29 14:57:08.563 15294 15294 D nativeloader: Load /data/app/~~jgrf1Podlj2Obx6K8nUM6A==/com.gaspardkirira.ovirix-w7L5MddDLrZ-nmOEh4yMuw==/lib/arm64/libovirix.so using class loader ns clns-9 (caller=<unknown>): ok
+12-29 14:57:08.563 15294 15294 I Ovirix  : Native application started
+12-29 14:57:08.563 15294 15294 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 14:57:08.564 15294 15294 I Ovirix  : Native application resumed
+12-29 14:57:08.564 15294 15294 D InsetsController: Setting requestedVisibleTypes to 498 (was 503)
+12-29 14:57:08.571 15294 15294 D VRI[NativeActivity]: WindowInsets changed: 3120x1440 statusBars:[0,98,0,0] navigationBars:[0,0,0,84] mandatorySystemGestures:[0,98,0,112] 
+12-29 14:57:08.571 15294 15294 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@67fa82e
+12-29 14:57:08.572 15294 15355 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.view.ViewRootImpl$$ExternalSyntheticLambda14@67fa82e
+12-29 14:57:08.575 15294 15294 I Surface : Creating surface for consumer unnamed-15294-5 with slotExpansion=1 for 64 slots
+12-29 14:57:08.575 15294 15294 I Surface : Creating surface for consumer VRI[NativeActivity]#5(BLAST Consumer)5 with slotExpansion=1 for 64 slots
+12-29 14:57:08.575 15294 15294 D VRI[NativeActivity]: WindowInsets changed: statusBars:null 
+12-29 14:57:08.575 15294 15294 I Ovirix  : Native window created: 3120x1440
+12-29 14:57:08.575 15294 15294 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 14:57:08.578 15294 15294 I Ovirix  : GL_VENDOR: ARM
+12-29 14:57:08.578 15294 15294 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 14:57:08.578 15294 15294 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 14:57:08.578 15294 15294 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 14:57:08.578 15294 15294 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 14:57:08.578 15294 15294 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 14:57:08.578 15294 15294 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 14:57:08.578 15294 15294 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 14:57:08.578 15294 15294 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 14:57:08.579 15294 15294 I Ovirix  : Shader program linked and validated; VBO=1; VAO=1
+12-29 14:57:08.579 15294 15294 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 14:57:08.579 15294 15294 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 14:57:08.583 15294 15294 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 14:57:08.583 15294 15294 I Ovirix  : Native window resized: 3120x1440
+12-29 14:57:08.586 15294 15294 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 14:57:08.589 15294 15294 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 14:57:08.592 15294 15294 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 14:57:08.592 15294 15294 D VRI[NativeActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-29 14:57:08.593 15294 15294 I Ovirix  : Native window destroyed
+12-29 14:57:08.597 15294 15294 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-29 14:57:08.598 15294 15294 D ViewRootImpl: Skipping stats log for color mode
+12-29 14:57:08.598 15294 15294 I Ovirix  : Native application destroyed
+12-29 14:57:08.598 15294 15294 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-29 14:57:08.622 15294 15294 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-29 14:57:08.623 15294 15294 D InsetsController: hide(ime())
+12-29 14:57:08.623 15294 15294 I ImeTracker: com.gaspardkirira.ovirix:f82e0b39: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN

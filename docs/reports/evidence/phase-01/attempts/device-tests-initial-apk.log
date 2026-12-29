@@ -1,0 +1,1506 @@
+Phase 1 device test: 2026-12-29T11:36:38.630072+00:00
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: device connected and authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.cpu.abi'
+arm64-v8a
+
+[exit=0]
+PASS: ARM64 device
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.build.version.sdk'
+37
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getconf PAGESIZE'
+4096
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm dismiss-keyguard'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: debug APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.gaspardkirira.ovirix'
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+com.gaspardkirira.ovirix/android.app.NativeActivity
+
+[exit=0]
+PASS: launcher entry resolves to NativeActivity
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys package com.gaspardkirira.ovirix'
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        7ba973d com.gaspardkirira.ovirix/android.app.NativeActivity filter 347660d
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Domain verification status:
+
+Key Set Manager:
+  [com.gaspardkirira.ovirix]
+      Signing KeySets: 245
+
+Packages:
+  Package [com.gaspardkirira.ovirix] (ac5241b):
+    appId=10430
+    pccId=-1
+    pkg=Package{74da387 com.gaspardkirira.ovirix}
+    codePath=/data/app/~~Y7Hds_pD9haA2xVWYUpm0A==/com.gaspardkirira.ovirix-7Ri0THq-JybssvIp1nOrww==
+    resourcePath=/data/app/~~Y7Hds_pD9haA2xVWYUpm0A==/com.gaspardkirira.ovirix-7Ri0THq-JybssvIp1nOrww==
+    legacyNativeLibraryDir=/data/app/~~Y7Hds_pD9haA2xVWYUpm0A==/com.gaspardkirira.ovirix-7Ri0THq-JybssvIp1nOrww==/lib
+    extractNativeLibs=true
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=21 targetSdk=35
+    minExtensionVersions=[]
+    versionName=0.1.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-12-29 14:36:40
+    lastUpdateTime=2026-12-29 14:36:40
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{f5ae2f4 version:2, signatures:[7892eb16], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ DEBUGGABLE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    User 0: ceDataInode=1094801 deDataInode=1086084 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.gaspardkirira.ovirix
+      firstInstallTime=2026-12-29 14:34:15
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-mHuK.frro
+        /data/resource-cache/com.android.systemui-accent-9TKg.frro
+        /data/resource-cache/com.android.systemui-dynamic-VDTd.frro
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      runtime permissions:
+    User 10: ceDataInode=0 deDataInode=0 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=true notLaunched=true enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/10/com.gaspardkirira.ovirix
+      firstInstallTime=2026-12-29 14:34:15
+      uninstallReason=0
+      overlay paths:
+        /data/resource-cache/com.android.systemui-neutral-mHuK.frro
+        /data/resource-cache/com.android.systemui-accent-9TKg.frro
+        /data/resource-cache/com.android.systemui-dynamic-VDTd.frro
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.airtel.africa.selfcare:
+      com.gaspardkirira.ovirix
+    com.google.android.apps.camera.services:
+      com.gaspardkirira.ovirix
+    com.google.android.as:
+      com.gaspardkirira.ovirix
+    com.google.android.as.oss:
+      com.gaspardkirira.ovirix
+    com.google.android.apps.diagnosticstool:
+      com.gaspardkirira.ovirix
+    com.google.android.settings.intelligence:
+      com.gaspardkirira.ovirix
+    com.google.android.apps.accessibility.voiceaccess:
+      com.gaspardkirira.ovirix
+    com.verizon.mips.services:
+      com.gaspardkirira.ovirix
+    com.whatsapp:
+      com.gaspardkirira.ovirix
+    com.facebook.katana:
+      com.gaspardkirira.ovirix
+    com.microsoft.office.outlook:
+      com.gaspardkirira.ovirix
+    com.openai.chatgpt:
+      com.gaspardkirira.ovirix
+    com.snapchat.android:
+      com.gaspardkirira.ovirix
+    com.whatsapp.w4b:
+      com.gaspardkirira.ovirix
+    com.binance.dev:
+      com.gaspardkirira.ovirix
+    com.drilens.wamr:
+      com.gaspardkirira.ovirix
+    com.adobe.reader:
+      com.gaspardkirira.ovirix
+    com.bittorrent.client:
+      com.gaspardkirira.ovirix
+    com.snaptube.premium:
+      com.gaspardkirira.ovirix
+    com.facebook.orca:
+      com.gaspardkirira.ovirix
+    com.afmobi.boomplayer:
+      com.gaspardkirira.ovirix
+    eu.faircode.netguard:
+      com.gaspardkirira.ovirix
+    com.instagram.android:
+      com.gaspardkirira.ovirix
+    com.zhiliaoapp.musically:
+      com.gaspardkirira.ovirix
+  queryable via interaction:
+    User 0:
+    User 10:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.gaspardkirira.ovirix]
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm size'
+Physical size: 1440x3120
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input swipe 720 2808 720 780 500'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'uiautomator dump /data/local/tmp/ovirix-phase1-launcher.xml'
+UI hierchary dumped to: /data/local/tmp/ovirix-phase1-launcher.xml
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input swipe 720 2496 720 1040 400'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'uiautomator dump /data/local/tmp/ovirix-phase1-launcher.xml'
+UI hierchary dumped to: /data/local/tmp/ovirix-phase1-launcher.xml
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input swipe 720 2496 720 1040 400'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'uiautomator dump /data/local/tmp/ovirix-phase1-launcher.xml'
+UI hierchary dumped to: /data/local/tmp/ovirix-phase1-launcher.xml
+
+[exit=0]
+PASS: Ovirix visible in Pixel Launcher app drawer
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'rm /data/local/tmp/ovirix-phase1-launcher.xml'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 14:36:54.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 155
+WaitTime: 156
+Complete
+
+[exit=0]
+PASS: activity launch 
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+8770
+
+[exit=0]
+PASS: application process active: 8770
+PASS: C++20 runtime proof executed on phone
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+WaitTime: 12
+Complete
+
+[exit=0]
+PASS: activity launch 
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+8770
+
+[exit=0]
+PASS: application process active: 8770
+PASS: Home/resume retains process
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input tap 720 720'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_BACK'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 26
+WaitTime: 27
+Complete
+
+[exit=0]
+PASS: activity launch 
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -f 0x10008000 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { flg=0x10008000 cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 23
+WaitTime: 24
+Complete
+
+[exit=0]
+PASS: activity launch -f 0x10008000
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+8770
+
+[exit=0]
+PASS: application process active: 8770
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys activity activities com.gaspardkirira.ovirix'
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{c70e03c #9615 type=standard A=10430:com.gaspardkirira.ovirix U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    fullscreenRequestAllowMode=NONE
+    mLastNonFullscreenBounds=Rect(931, 474 - 2189, 981)
+    isSleeping=false
+    topResumedActivity=ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+    * Hist  #0: ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+      packageName=com.gaspardkirira.ovirix processName=com.gaspardkirira.ovirix
+      launchedFromUid=2000 launchedFromPackage=com.android.shell launchedFromFeature=null userId=0
+      app=ProcessRecord{292a915 8770:com.gaspardkirira.ovirix/u0a430}
+      Intent { flg=0x10008000 xflg=0x5 cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+      rootOfTask=true task=Task{c70e03c #9615 type=standard A=10430:com.gaspardkirira.ovirix}
+      taskAffinity=10430:com.gaspardkirira.ovirix
+      mActivityComponent=com.gaspardkirira.ovirix/android.app.NativeActivity
+      baseDir=/data/app/~~Y7Hds_pD9haA2xVWYUpm0A==/com.gaspardkirira.ovirix-7Ri0THq-JybssvIp1nOrww==/base.apk
+      dataDir=/data/user/0/com.gaspardkirira.ovirix
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={560dpi} theme=0x103022f
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.2 fontWeightAdjustment=0}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 3120, 1440), taskFragmentBounds=Rect(0, 0 - 3120, 1440)}
+      CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.2 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?round ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff212121
+        backgroundColor=ff303030 statusBarColor=ff000000 navigationBarColor=808080
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=1 lastLaunchTime=-2s255ms
+      mHaveState=false mIcicle=null
+      state=RESUMED finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true mNoDisplay=false immersive=false launchMode=0
+      mActivityType=standard
+      windows=[Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_LANDSCAPE
+      requestedOrientation=SCREEN_ORIENTATION_LANDSCAPE
+      mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true)
+      startingData=null firstWindowDrawn=true
+      nowVisible=true lastVisibleTime=-1s942ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x407b
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+
+  * Task{ec45780 #1 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    fullscreenRequestAllowMode=NONE
+    * Task{7c0ac03 #6 type=home I=com.google.android.apps.nexuslauncher/.NexusLauncherActivity U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+      fullscreenRequestAllowMode=NONE
+      mLastPausedActivity: ActivityRecord{26035378 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+      mLastNonFullscreenBounds=Rect(1345, 193 - 1775, 1261)
+      isSleeping=false
+      * Hist  #1: ActivityRecord{26035378 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+        packageName=com.google.android.apps.nexuslauncher processName=com.google.android.apps.nexuslauncher
+        launchedFromUid=0 launchedFromPackage=null launchedFromFeature=null userId=0
+        app=ProcessRecord{a4cdac9 16293:com.google.android.apps.nexuslauncher/u0a245}
+        Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras) }
+        rootOfTask=true task=Task{7c0ac03 #6 type=home I=com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+        taskAffinity=null
+        mActivityComponent=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+        baseDir=/system_ext/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk
+        dataDir=/data/user/0/com.google.android.apps.nexuslauncher
+        stateNotNeeded=true componentSpecified=true mActivityType=home
+        compat={560dpi} theme=0x7f140026
+        mLastReportedConfigurations:
+          mGlobalConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.35231 fontWeightAdjustment=0}
+          mOverrideConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.672 fontWeightAdjustment=0}
+        mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1440, 3120), taskFragmentBounds=Rect(0, 0 - 1440, 3120)}
+        CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.981 fontWeightAdjustment=0}
+        RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?round ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=home mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+        taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff1b1b1b
+          backgroundColor=ff1f1f1f statusBarColor=0 navigationBarColor=0
+         backgroundColorFloating=ff1b1b1b
+        launchFailed=false launchCount=0 lastLaunchTime=-15h40m6s788ms
+        mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=16160]
+        state=STOPPED finishing=false
+        keysPaused=false inHistory=true idle=true
+        occludesParent=true mNoDisplay=false immersive=false launchMode=2
+        mActivityType=home
+        windows=[Window{799fb69 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}]
+        windowType=2
+        mOccludesParent=true
+        overrideOrientation=SCREEN_ORIENTATION_NOSENSOR
+        requestedOrientation=SCREEN_ORIENTATION_NOSENSOR
+        mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+        mAppStopped=true
+        mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=false)
+        nowVisible=false lastVisibleTime=-4s511ms
+        resizeMode=RESIZE_MODE_RESIZEABLE
+        mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+        supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+        configChanges=0x4ffb
+        neverSandboxDisplayApis=false
+        alwaysSandboxDisplayApis=false
+        isTransparentPolicyRunning=false
+        areBoundsLetterboxed=false
+        isLetterboxRunning=false
+        mRecreateConfigMask=0
+      * TaskFragment{77d8211 mode=multi-window organizerUid=10245 organizerProc=com.google.android.apps.nexuslauncher}
+        mForceHiddenFlags=4
+        fullscreenRequestAllowMode=NONE
+
+  * Task{a85849d #9611 type=standard A=10427:com.zhiliaoapp.musically U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    fullscreenRequestAllowMode=NONE
+    mLastPausedActivity: ActivityRecord{209458017 u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity t9611}
+    mLastNonFullscreenBounds=Rect(362, 870 - 1079, 2310)
+    isSleeping=false
+    * Hist  #0: ActivityRecord{209458017 u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity t9611}
+      packageName=com.zhiliaoapp.musically processName=com.zhiliaoapp.musically
+      launchedFromUid=10245 launchedFromPackage=com.google.android.apps.nexuslauncher launchedFromFeature=null userId=0
+      app=ProcessRecord{f399c6a 2125:com.zhiliaoapp.musically/u0a427}
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 pkg=com.zhiliaoapp.musically cmp=com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity bnds=[746,1278][1034,1606] }
+      rootOfTask=true task=Task{a85849d #9611 type=standard A=10427:com.zhiliaoapp.musically}
+      taskAffinity=10427:com.zhiliaoapp.musically
+      mActivityComponent=com.zhiliaoapp.musically/com.ss.android.ugc.aweme.main.MainActivity
+      baseDir=/data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/base.apk
+      dataDir=/data/user/0/com.zhiliaoapp.musically
+      splitDir=[/data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_config.en.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_config.fr.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_config.xxxhdpi.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_a_dex.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_camera_biz.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_camera_biz.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_commerce.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_im_bootfinish.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_im_bootfinish.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_kakao.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_kakao.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_kids_mode.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_kids_mode.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_line.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_line.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_cast.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_cast.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_cast.config.en.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_cast.config.fr.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_cast.config.xxxhdpi.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_cmaf.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_cmaf.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_p2p.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_p2p.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_quic.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_live_quic.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_location.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_location.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_music_dsp.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_music_dsp.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_music_dsp.config.en.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_music_dsp.config.fr.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_music_dsp.config.xxxhdpi.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_pipo_bnpl.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_pipo_bnpl.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_pipo_bnpl.config.xxxhdpi.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_pitaya.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_pitaya.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_pns_biz.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_pns_biz.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_search_biz.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_search_biz.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_ship.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_ship.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_ship.config.en.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_ship.config.fr.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_social_fi.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_social_fi.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_tiktok_font.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_vmsdk.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_vmsdk.config.arm64_v8a.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_wallpaper_main.apk, /data/app/~~l6queHU1MelgOJ3iED97Lg==/com.zhiliaoapp.musically-dTZmpaFV94ivtSSdtC0Fug==/split_df_wallpaper_main.config.arm64_v8a.apk]
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={560dpi} theme=0x7f12036a
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.41003 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.2 fontWeightAdjustment=0}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1440, 3120), taskFragmentBounds=Rect(0, 0 - 1440, 3120)}
+      CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.5 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?round ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=fff5f5f5
+        backgroundColor=ffffffff statusBarColor=ffffffff navigationBarColor=ffffffff
+       backgroundColorFloating=ffffffff
+      launchFailed=false launchCount=0 lastLaunchTime=-17m28s850ms
+      launchCookie=android.os.BinderProxy@875cf0d
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=7492]
+      state=STOPPED finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true mNoDisplay=false immersive=false launchMode=1
+      mActivityType=standard
+      windows=[Window{8c7edfc u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_PORTRAIT
+      requestedOrientation=SCREEN_ORIENTATION_PORTRAIT
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=false)
+      nowVisible=false lastVisibleTime=-8m58s484ms
+      resizeMode=RESIZE_MODE_RESIZEABLE
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsPictureInPicture=true supportsEnterPipOnTaskSwitch=false autoEnteringPip=false mPauseSchedulePendingForPip=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x4ffb
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+
+  * Task{b299af5 #9593 type=standard A=10209:com.google.android.youtube U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    fullscreenRequestAllowMode=NONE
+    mLastPausedActivity: ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593}
+    mLastNonFullscreenBounds=Rect(362, 870 - 1079, 2310)
+    isSleeping=false
+    * Hist  #0: ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593}
+      packageName=com.google.android.youtube processName=com.google.android.youtube
+      launchedFromUid=10245 launchedFromPackage=com.google.android.apps.nexuslauncher launchedFromFeature=null userId=0
+      app=ProcessRecord{fc5f171 29322:com.google.android.youtube/u0a209}
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 pkg=com.google.android.youtube cmp=com.google.android.youtube/.app.honeycomb.Shell$HomeActivity bnds=[1086,1277][1374,1605] }
+      rootOfTask=true task=Task{b299af5 #9593 type=standard A=10209:com.google.android.youtube}
+      taskAffinity=10209:com.google.android.youtube
+      mActivityComponent=com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.MainActivity
+      baseDir=/data/app/~~Z2NJI_my4zj9SfltmvjNrA==/com.google.android.youtube-WgO7edAAxtFzqZqsyBjRsg==/base.apk
+      dataDir=/data/user/0/com.google.android.youtube
+      splitDir=[/data/app/~~Z2NJI_my4zj9SfltmvjNrA==/com.google.android.youtube-WgO7edAAxtFzqZqsyBjRsg==/split_config.arm64_v8a.apk, /data/app/~~Z2NJI_my4zj9SfltmvjNrA==/com.google.android.youtube-WgO7edAAxtFzqZqsyBjRsg==/split_config.en.apk, /data/app/~~Z2NJI_my4zj9SfltmvjNrA==/com.google.android.youtube-WgO7edAAxtFzqZqsyBjRsg==/split_config.fr.apk, /data/app/~~Z2NJI_my4zj9SfltmvjNrA==/com.google.android.youtube-WgO7edAAxtFzqZqsyBjRsg==/split_config.xxxhdpi.apk]
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={560dpi} theme=0x7f150919
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.41001 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.21 fontWeightAdjustment=0}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1440, 3120), taskFragmentBounds=Rect(0, 0 - 1440, 3120)}
+      CurrentConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.24 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?round ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff0f0f0f
+        backgroundColor=ff303030 statusBarColor=ff181818 navigationBarColor=ff0f0f0f
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=0 lastLaunchTime=-2h15m15s531ms
+      launchCookie=android.os.BinderProxy@1b4c75a
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=31152]
+      state=STOPPED finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true mNoDisplay=false immersive=false launchMode=1
+      mActivityType=standard
+      windows=[Window{d141c3 u0 com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_USER_PORTRAIT
+      requestedOrientation=SCREEN_ORIENTATION_USER_PORTRAIT
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=2 mNumDrawnWindows=2 allDrawn=false)
+      nowVisible=false lastVisibleTime=-26m0s123ms
+      resizeMode=RESIZE_MODE_RESIZEABLE
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsPictureInPicture=true supportsEnterPipOnTaskSwitch=false autoEnteringPip=true mPauseSchedulePendingForPip=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x5ffb
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+      mRecreateConfigMask=0
+
+  * Task{939e053 #2 name=Bubbles type=undefined U=0 visible=false visibleRequested=false mode=multi-window translucent=true sz=1}
+    fullscreenRequestAllowMode=NONE
+    mCreatedByOrganizer=true
+    mDisablePip=true
+    * Task{28f7075 #0 name=Bubbles-visibility-barrier type=undefined U=0 rootTaskId=2 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+      fullscreenRequestAllowMode=NONE
+      mCreatedByOrganizer=true
+      isSleeping=false
+
+  * Task{8e07d69 #3 name=SplitRoot type=undefined U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+    fullscreenRequestAllowMode=ENTER
+    mCreatedByOrganizer=true
+    * Task{fc60433 #5 name=side type=undefined U=0 rootTaskId=3 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+      mBounds=Rect(0, 3120 - 1440, 4680)
+      fullscreenRequestAllowMode=ENTER
+      mCreatedByOrganizer=true
+      mDisallowOverrideBoundsForChildren=true
+      isSleeping=false
+    * Task{60193ee #4 name=main type=undefined U=0 rootTaskId=3 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+      fullscreenRequestAllowMode=ENTER
+      mCreatedByOrganizer=true
+      mDisallowOverrideBoundsForChildren=true
+      isSleeping=false
+
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+
+  ResumedActivity: ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+
+ActivityTaskSupervisor state:
+  topDisplayFocusedRootTask=Task{c70e03c #9615 type=standard A=10430:com.gaspardkirira.ovirix}
+  Display: mDisplayId=0 (organized)
+    init=1440x3120 560dpi mMinSizeOfResizeableTaskDp=220 cur=3120x1440 app=3120x1440 rng=1440x1440-3120x3120
+    isRemovalRequested=false mLayoutNeeded=false
+  mLastOrientationSource=WindowedMagnification:0:31@253773160
+  deepestLastOrientationSource=ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+  overrideConfig={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+  mHasSetIgnoreOrientationRequest=false ignoreOrientationRequest=false
+  mSleeping=false mAllSleepTokens=[]
+  mLayoutSeq=394121
+  mImeWindow=Window{e98019a u0 InputMethod}
+  mImeLayeringTarget=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  mImeInputTarget=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  mImeControlTarget=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  ImeContainer
+    mNeedsLayer=false
+    mImeWindowToken=null
+  mImeParent=ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+  mRemoteInsetsControlTarget=RemoteInsetsControlTarget{8cbcca5 displayId=0 requestedVisibleTypes=503 animatingTypes=0}
+  mCurrentFocus=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  mFocusedApp=ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+  mFixedRotationLaunchingApp=null
+
+  mHoldScreenWindow=null
+  mObscuringWindow=null
+  mLastWakeLockHoldingWindow=null
+  mLastWakeLockObscuringWindow=Window{856ca96 u0 com.android.systemui.wallpapers.ImageWallpaper}
+
+  mIsHardwareRendererOutputDisabled=false
+  mAreClientRenderingLimitationsEnabled=false
+
+  displayId=0
+  mWallpaperTarget=null
+  mLastWallpaperZoomOut=0.0
+  token WallpaperWindowToken{db920ac showWhenLocked=true}:
+    mWallpaperX=0.4
+    mWallpaperY=0.5
+    mWallpaperXStep=0.2
+    mWallpaperYStep=1.0
+    mWallpaperDisplayOffsetX=NA
+    mWallpaperDisplayOffsetY=NA
+
+  mSystemGestureExclusion=SkRegion()
+
+  Display areas in top down Z order:
+    * Leaf:36:36
+    * HideDisplayCutout:32:35
+      * OneHanded:34:35
+        * Leaf:34:35
+      * Leaf:33:33
+      * OneHanded:32:32
+        * Leaf:32:32
+    * WindowedMagnification:0:31 (organized)
+      * HideDisplayCutout:26:31
+        * OneHanded:26:31
+          * Leaf:26:31
+      * Leaf:24:25
+      * HideDisplayCutout:18:23
+        * OneHanded:18:23
+          * Leaf:23:23
+          * AppZoomOut:20:22 (organized)
+            * Leaf:20:22
+          * Leaf:18:19
+      * OneHanded:17:17
+        * Leaf:17:17
+      * HideDisplayCutout:16:16
+        * OneHanded:16:16
+          * AppZoomOut:16:16 (organized)
+            * Leaf:16:16
+      * OneHanded:15:15
+        * Leaf:15:15
+      * HideDisplayCutout:0:14
+        * OneHanded:0:14
+          * AppZoomOut:2:14 (organized)
+            * ImePlaceholder:13:14
+              * ImeContainer
+            * Leaf:3:12
+            * DefaultTaskDisplayArea (organized)
+          * Leaf:1:1
+          * AppZoomOut:0:0 (organized)
+            * Leaf:0:0
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?round ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      mPreferredTopFocusableRootTask=Task{c70e03c #9615 type=standard A=10430:com.gaspardkirira.ovirix}
+      mLastFocusedRootTask=Task{c70e03c #9615 type=standard A=10430:com.gaspardkirira.ovirix}
+      Application tokens in top down Z order:
+      * Task{c70e03c #9615 type=standard A=10430:com.gaspardkirira.ovirix U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+        bounds=[0,0][3120,1440]
+        * ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+      * Task{ec45780 #1 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][3120,1440]
+        * Task{7c0ac03 #6 type=home I=com.google.android.apps.nexuslauncher/.NexusLauncherActivity U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+          bounds=[0,0][3120,1440]
+          * ActivityRecord{26035378 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+          * TaskFragment{77d8211 mode=multi-window organizerUid=10245 organizerProc=com.google.android.apps.nexuslauncher}
+            bounds=[0,0][3120,1440]
+      * Task{a85849d #9611 type=standard A=10427:com.zhiliaoapp.musically U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][3120,1440]
+        * ActivityRecord{209458017 u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity t9611}
+      * Task{b299af5 #9593 type=standard A=10209:com.google.android.youtube U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][3120,1440]
+        * ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593}
+      * Task{939e053 #2 name=Bubbles type=undefined U=0 visible=false visibleRequested=false mode=multi-window translucent=true sz=1}
+        bounds=[0,0][3120,1440]
+        * Task{28f7075 #0 name=Bubbles-visibility-barrier type=undefined U=0 rootTaskId=2 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+          bounds=[0,0][3120,1440]
+      * Task{8e07d69 #3 name=SplitRoot type=undefined U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+        bounds=[0,0][3120,1440]
+        * Task{fc60433 #5 name=side type=undefined U=0 rootTaskId=3 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+          bounds=[0,3120][1440,4680]
+        * Task{60193ee #4 name=main type=undefined U=0 rootTaskId=3 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+          bounds=[0,0][3120,1440]
+
+  rootHomeTask=Task=1
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=3120 h=1440 r=1
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=true mWindowManagerDrawComplete=true
+    mHdmiPlugged=false
+    mLastBehavior=SHOW_TRANSIENT_BARS_BY_SWIPE
+    mShowingDream=false mDreamingLockscreen=false
+    mStatusBar=Window{99fa578 u0 StatusBar}
+    mExpandedPanel=Window{3368c12 u0 NotificationShade}
+    isKeyguardShowing=false
+    mNavigationBar=Window{4938796 u0 Taskbar}
+    mNavBarOpacityMode=2
+    mNavigationBarCanMove=false
+    mHasBottomNavigationBar=true
+    mLeftGestureHost=Window{4938796 u0 Taskbar}
+    mTopGestureHost=Window{99fa578 u0 StatusBar}
+    mRightGestureHost=Window{4938796 u0 Taskbar}
+    mBottomGestureHost=Window{4938796 u0 Taskbar}
+    mFocusedWindow=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mTopFullscreenOpaqueWindowState=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mSystemUiControllingWindow=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mSystemBarColorApps={ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}}
+    mNavBarColorWindowCandidate=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mNavBarBackgroundWindowCandidate=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mLastStatusBarAppearanceRegions=
+      AppearanceRegion{ bounds=[0,0][3120,1440]}
+    mLastLetterboxDetails=
+    mStatusBarBackgroundWindows=
+      Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+    mImeInsetsConsumed=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mAllowsSystemBarRemoteInsetsController=false
+    mDecorInsetsInfo:
+      ROTATION_0={overrideNonDecorInsets=[0,145][0,84], overrideConfigInsets=[0,145][0,84], overrideNonDecorFrame=[0,145][1440,3036], overrideConfigFrame=[0,145][1440,3036]}
+      ROTATION_90={overrideNonDecorInsets=[145,0][0,84], overrideConfigInsets=[145,98][0,84], overrideNonDecorFrame=[145,0][3120,1356], overrideConfigFrame=[145,98][3120,1356]}
+      ROTATION_180={overrideNonDecorInsets=[0,0][0,145], overrideConfigInsets=[0,98][0,145], overrideNonDecorFrame=[0,0][1440,2975], overrideConfigFrame=[0,98][1440,2975]}
+      ROTATION_270={overrideNonDecorInsets=[0,0][145,84], overrideConfigInsets=[0,98][145,84], overrideNonDecorFrame=[0,0][2975,1356], overrideConfigFrame=[0,98][2975,1356]}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=42
+      mSwipeStartThreshold=Rect(187, 84 - 84, 84)
+      mSwipeDistanceThreshold=84
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_LANDSCAPE
+    mLastOrientation=0
+    mRotation=1 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_90 mSeascapeRotation=ROTATION_270
+    mPortraitRotation=ROTATION_0 mUpsideDownRotation=ROTATION_180
+    mSupportAutoRotation=true
+    WindowOrientationListener
+      mEnabled=true
+      mCurrentRotation=ROTATION_90
+      mSensorType=null
+      mSensor={Sensor name="Device Orientation", vendor="Google", version=1, type=27, maxRange=3.0, resolution=1.0, power=0.001, minDelay=0}
+      mRate=2
+      OrientationSensorJudge
+        mDesiredRotation=ROTATION_0
+        mProposedRotation=ROTATION_0
+        mTouching=false
+        mTouchEndedTimestampNanos=707194759393293
+        mLastRotationResolution=0
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_LOCKED mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=false
+    mDemoHdmiRotation=ROTATION_90 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=false
+
+    RotationHistory
+      12-29 12:17:19.415 ROTATION_90 to ROTATION_0
+        source=ActivityRecord{170291693 u0 com.netflix.mediaclient/o.mSv t9589} SCREEN_ORIENTATION_PORTRAIT
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_0
+      12-29 12:17:30.813 ROTATION_0 to ROTATION_90
+        source=ActivityRecord{160712855 u0 com.netflix.mediaclient/.ui.player.PlayerActivity t9589} SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_0
+      12-29 12:17:34.855 ROTATION_90 to ROTATION_0
+        source=ActivityRecord{170291693 u0 com.netflix.mediaclient/o.mSv t9589} SCREEN_ORIENTATION_PORTRAIT
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_0
+      12-29 12:20:01.409 ROTATION_0 to ROTATION_90
+        source=ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593} SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_0
+      12-29 12:21:20.112 ROTATION_90 to ROTATION_0
+        source=ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593} SCREEN_ORIENTATION_USER_PORTRAIT
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_90
+      12-29 14:35:53.180 ROTATION_0 to ROTATION_90
+        source=ActivityRecord{194730023 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9612} SCREEN_ORIENTATION_LANDSCAPE
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_0
+      12-29 14:36:41.234 ROTATION_90 to ROTATION_0
+        source=ActivityRecord{18031279 u0 com.android.systemui/com.android.wm.shell.packageupdate.PackageUpdateActivity t9613} SCREEN_ORIENTATION_UNSPECIFIED
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_0
+      12-29 14:36:54.459 ROTATION_0 to ROTATION_90
+        source=ActivityRecord{613536 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9614} SCREEN_ORIENTATION_LANDSCAPE
+        mode=USER_ROTATION_LOCKED user=ROTATION_0 sensor=ROTATION_0
+
+        RotationLockHistory
+          12-29 14:35:14.489: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+          12-29 14:35:17.850: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+          12-29 14:35:44.931: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+          12-29 14:35:48.303: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+          12-29 14:35:51.633: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+          12-29 14:36:46.263: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+          12-29 14:36:49.566: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+          12-29 14:36:52.936: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+
+  InputConsumers:
+    name=recents_animation_input_consumer pid=16293 user=UserHandle{0}
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 3120, 1440)
+      mDisplayCutout=DisplayCutout{insets=Rect(145, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 657 - 145, 787), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1440 displayHeight=3120 physicalDisplayWidth=1440 physicalDisplayHeight=3120 density={3.5} cutoutSpec={M 677,72 a 42,42 0 1 0 84,0 a 42,42 0 1 0 -84,0 Z @left} rotation={1} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=67, center=Point(67, 67)}, RoundedCorner{position=TopRight, radius=66, center=Point(3054, 66)}, RoundedCorner{position=BottomRight, radius=66, center=Point(3054, 1374)}, RoundedCorner{position=BottomLeft, radius=67, center=Point(67, 1373)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(2784, 0 - 3071, 98) rotation=1}
+      mDisplayShape=DisplayShape{type=2, displayWidth=1440, displayHeight=3120, physicalPixelDisplaySizeRatio=1.0, rotation=1, offsetX=0, offsetY=0, scale=1.0}
+        InsetsSource id=8d1f0001 type=navigationBars frame=[0,1356][3120,1440] visible=true flags=SUPPRESS_SCRIM|ANIMATE_RESIZING sideHint=BOTTOM
+        InsetsSource id=8d1f0004 type=systemGestures frame=[0,0][105,1440] visible=true flags= sideHint=LEFT
+        InsetsSource id=8d1f0005 type=mandatorySystemGestures frame=[0,1328][3120,1440] visible=true flags= sideHint=BOTTOM
+        InsetsSource id=8d1f0006 type=tappableElement frame=[0,0][0,0] visible=true flags= sideHint=NONE
+        InsetsSource id=8d1f0024 type=systemGestures frame=[3015,0][3120,1440] visible=true flags= sideHint=RIGHT
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visibleFrame=[0,2952][1440,3120] visible=false flags=INVALID sideHint=NONE
+        InsetsSource id=7 type=displayCutout frame=[0,0][145,1440] visible=true flags= sideHint=LEFT
+        InsetsSource id=209e0000 type=statusBars frame=[0,0][3120,98] visible=false flags= sideHint=TOP
+        InsetsSource id=209e0005 type=mandatorySystemGestures frame=[0,0][3120,98] visible=true flags= sideHint=TOP
+        InsetsSource id=209e0006 type=tappableElement frame=[0,0][3120,98] visible=true flags= sideHint=TOP
+    Control map:
+      Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}:
+        InsetsSourceControl: {3 mType=ime mSurfacePosition=Point(0, 145) mInsetsHint=Insets{left=0, top=0, right=0, bottom=1176} mLeash=null}
+        InsetsSourceControl: {8d1f0001 mType=navigationBars initiallyVisible mSurfacePosition=Point(0, 1356) mInsetsHint=Insets{left=0, top=0, right=0, bottom=84} mLeash=Surface(name=Surface(name=4938796 Taskbar#236359)/@0xf232ced - animation-leash of insets_animation#258524)/@0x5cfe71d}
+        InsetsSourceControl: {209e0000 mType=statusBars mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=98, right=0, bottom=0} mLeash=Surface(name=Surface(name=99fa578 StatusBar#92)/@0x1405d74 - animation-leash of insets_animation#258523)/@0xf5e6d92}
+    InsetsSourceProviders:
+      InsetsSourceProvider
+        mSource=InsetsSource id=209e0006 type=tappableElement frame=[0,0][3120,98] visible=true flags= sideHint=TOP
+        mSourceFrame=Rect(0, 0 - 3120, 98)
+        mIsLeashInitialized=false mHasPendingPosition=false
+        mWin=Window{99fa578 u0 StatusBar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=209e0005 type=mandatorySystemGestures frame=[0,0][3120,98] visible=true flags= sideHint=TOP
+        mSourceFrame=Rect(0, 0 - 3120, 98)
+        mIsLeashInitialized=false mHasPendingPosition=false
+        mWin=Window{99fa578 u0 StatusBar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=209e0000 type=statusBars frame=[0,0][3120,98] visible=false flags= sideHint=TOP
+        mSourceFrame=Rect(0, 0 - 3120, 98)
+        mControl=InsetsSourceControl mId=209e0000 mType=statusBars mLeash=Surface(name=Surface(name=99fa578 StatusBar#92)/@0x1405d74 - animation-leash of insets_animation#258523)/@0xf5e6d92 mInitiallyVisible=false mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=98, right=0, bottom=0} mSkipAnimationOnce=false mImeStatsToken=null
+        mInsetsHint=Insets{left=0, top=98, right=0, bottom=0}
+        mIsLeashInitialized=true mHasPendingPosition=false
+        mWin=Window{99fa578 u0 StatusBar}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=99fa578 StatusBar#92)/@0x1405d74 - animation-leash of insets_animation#258523)/@0xf5e6d92
+        mControlTarget=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+      ImeInsetsSourceProvider
+        mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visibleFrame=[0,2952][1440,3120] visible=false flags=INVALID sideHint=NONE
+        mSourceFrame=Rect(0, 2952 - 1440, 3120)
+        mControl=InsetsSourceControl mId=3 mType=ime mLeash=Surface(name=Surface(name=e98019a InputMethod#135)/@0x89f62a8 - animation-leash of insets_animation#258527)/@0x1835363 mInitiallyVisible=false mSurfacePosition=Point(0, 145) mInsetsHint=Insets{left=0, top=0, right=0, bottom=1176} mSkipAnimationOnce=false mImeStatsToken=null
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=1176} stale
+        mIsLeashInitialized=true mHasPendingPosition=false
+        mWin=Window{e98019a u0 InputMethod}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=e98019a InputMethod#135)/@0x89f62a8 - animation-leash of insets_animation#258527)/@0x1835363
+        mControlTarget=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+        mImeShowing=false mLastDrawn=false
+      InsetsSourceProvider
+        mSource=InsetsSource id=8d1f0024 type=systemGestures frame=[3015,0][3120,1440] visible=true flags= sideHint=RIGHT
+        mSourceFrame=Rect(3015, 0 - 3120, 1440)
+        mIsLeashInitialized=false mHasPendingPosition=false
+        mWin=Window{4938796 u0 Taskbar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=8d1f0006 type=tappableElement frame=[0,0][0,0] visible=true flags= sideHint=NONE
+        mSourceFrame=Rect(0, 0 - 0, 0)
+        mIsLeashInitialized=false mHasPendingPosition=false
+        mWin=Window{4938796 u0 Taskbar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=8d1f0005 type=mandatorySystemGestures frame=[0,1328][3120,1440] visible=true flags= sideHint=BOTTOM
+        mSourceFrame=Rect(0, 1328 - 3120, 1440)
+        mIsLeashInitialized=false mHasPendingPosition=false
+        mWin=Window{4938796 u0 Taskbar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=8d1f0004 type=systemGestures frame=[0,0][105,1440] visible=true flags= sideHint=LEFT
+        mSourceFrame=Rect(0, 0 - 105, 1440)
+        mIsLeashInitialized=false mHasPendingPosition=false
+        mWin=Window{4938796 u0 Taskbar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=8d1f0001 type=navigationBars frame=[0,1356][3120,1440] visible=true flags=SUPPRESS_SCRIM|ANIMATE_RESIZING sideHint=BOTTOM
+        mSourceFrame=Rect(0, 1356 - 3120, 1440)
+        mControl=InsetsSourceControl mId=8d1f0001 mType=navigationBars mLeash=Surface(name=Surface(name=4938796 Taskbar#236359)/@0xf232ced - animation-leash of insets_animation#258524)/@0x5cfe71d mInitiallyVisible=true mSurfacePosition=Point(0, 1356) mInsetsHint=Insets{left=0, top=0, right=0, bottom=84} mSkipAnimationOnce=false mImeStatsToken=null
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=84}
+        mIsLeashInitialized=true mHasPendingPosition=false
+        mWin=Window{4938796 u0 Taskbar}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=4938796 Taskbar#236359)/@0xf232ced - animation-leash of insets_animation#258524)/@0x5cfe71d
+        mControlTarget=Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}
+  InsetsPolicy
+    status: WINDOW_STATE_HIDDEN
+    nav: WINDOW_STATE_SHOWING
+
+  DisplayWindowSettingsProvider
+    SettingsEntry{mWindowingMode=0, mUserRotationMode=null, mUserRotation=null, mForcedWidth=0, mForcedHeight=0, mForcedDensity=0, mForcedDensityRatio=0.0, mForcedScalingMode=null, mRemoveContentMode=0, mShouldShowWithInsecureKeyguard=null, mShouldShowSystemDecors=null, mIsHomeSupported=null, mShouldShowIme=null, mFixedToUserRotation=null, mIgnoreOrientationRequest=null, mIgnoreDisplayCutout=null, mDontMoveToTop=null, mForceAppsUniversalResizable=null, mCanStealTopFocus=null}
+
+  KeyguardController:
+    mKeyguardShowing=false
+    mAodShowing=false
+    mKeyguardGoingAway=false
+   KeyguardShowing=false AodShowing=false KeyguardGoingAway=false DismissalRequested=false  Occluded=false DismissingKeyguardActivity=null TurnScreenOnActivity=null at display=0
+    mDismissalRequested=false
+
+  LockTaskController:
+    mLockTaskModeState=NONE
+    mLockTaskModeTasks=
+    mLockTaskPackages (userId:packages)=
+
+  mCurTaskIdForUser={0=9615}
+  mUserRootTaskInFront={}
+  mVisibilityTransactionDepth=0
+  isHomeRecentsComponent=true
+  mNoHistoryActivities=[]
+
+  TaskOrganizerController:
+      android.window.ITaskOrganizer$Stub$Proxy@e472fe3 uid=10242 (active):
+        (fullscreen) Task{ec45780 #1 type=home}
+        (multi-window) Task{939e053 #2 name=Bubbles type=undefined}
+        (fullscreen) Task{8e07d69 #3 name=SplitRoot type=undefined}
+        (multi-window) Task{60193ee #4 name=main type=undefined}
+        (multi-window) Task{fc60433 #5 name=side type=undefined}
+        (multi-window) Task{28f7075 #0 name=Bubbles-visibility-barrier type=undefined}
+        (fullscreen) Task{b299af5 #9593 type=standard A=10209:com.google.android.youtube}
+        (fullscreen) Task{a85849d #9611 type=standard A=10427:com.zhiliaoapp.musically}
+        (fullscreen) Task{c70e03c #9615 type=standard A=10430:com.gaspardkirira.ovirix}
+
+  VisibleActivityProcess:[ ProcessRecord{292a915 8770:com.gaspardkirira.ovirix/u0a430}]
+  NumNonAppVisibleWindowUidMap:[ 10245:1 10242:3]
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys window windows com.gaspardkirira.ovirix'
+WINDOW MANAGER WINDOWS (dumpsys window windows)
+  Window #0 Window{4caa6af u0 ScreenDecorOverlayBottom}:
+    mDisplayId=0 mSession=Session{404f54e 2806:u0a10242} mClient=android.os.BinderProxy@bb9590
+    mOwnerUid=10242 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(wrapxfill) gr=RIGHT CENTER_HORIZONTAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE NOT_TOUCH_MODAL LAYOUT_IN_SCREEN FLAG_SLIPPERY
+      pfl=SHOW_FOR_ALL_USERS NO_MOVE_ANIMATION IS_ROUNDED_CORNERS_OVERLAY COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
+      rh=DISABLE_IPC_RENDERING
+      vsysui=LAYOUT_STABLE
+      bhv=DEFAULT
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=176 h=1440 mLayoutSeq=394121
+    mBaseLayer=251000 mSubLayer=0    mToken=WindowToken{4d0be89 type=2024 android.os.BinderProxy@bb9590}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion()
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    Frames: parent=[0,0][3120,1440] display=[0,0][3120,1440] frame=[2944,0][3120,1440] last=[2944,0][3120,1440] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{4cdc2bf ScreenDecorOverlayBottom}:
+      mSurface=Surface(name=VRI-ScreenDecorOverlayBottom#75)/@0x3949e74
+      Surface: shown=true      mDrawState=HAS_DRAWN       mLastHidden=false
+      mEnterAnimationPending=false
+    isOnScreen=true
+    isVisible=true
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=482
+  Window #1 Window{2ba5460 u0 ScreenDecorOverlay}:
+    mDisplayId=0 mSession=Session{404f54e 2806:u0a10242} mClient=android.os.BinderProxy@2041c1d
+    mOwnerUid=10242 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(wrapxfill) gr=LEFT CENTER_HORIZONTAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE NOT_TOUCH_MODAL LAYOUT_IN_SCREEN FLAG_SLIPPERY
+      pfl=SHOW_FOR_ALL_USERS NO_MOVE_ANIMATION IS_ROUNDED_CORNERS_OVERLAY COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
+      rh=DISABLE_IPC_RENDERING
+      vsysui=LAYOUT_STABLE
+      bhv=DEFAULT
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=176 h=1440 mLayoutSeq=394121
+    mBaseLayer=251000 mSubLayer=0    mToken=WindowToken{4cf1063 type=2024 android.os.BinderProxy@2041c1d}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion()
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    Frames: parent=[0,0][3120,1440] display=[0,0][3120,1440] frame=[0,0][176,1440] last=[0,0][176,1440] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{bac4d8c ScreenDecorOverlay}:
+      mSurface=Surface(name=VRI-ScreenDecorOverlay#73)/@0xb5abeb5
+      Surface: shown=true      mDrawState=HAS_DRAWN       mLastHidden=false
+      mEnterAnimationPending=false
+    isOnScreen=true
+    isVisible=true
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=476
+  Window #2 Window{7898eb6 u0 DisplayBackGestureHandler 0}:
+    mDisplayId=0 mSession=Session{404f54e 2806:u0a10242} mClient=android.os.BinderProxy@2997dea
+    mOwnerUid=10242 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,1032)(368x938) gr=TOP LEFT CENTER sim={adjust=pan} ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN HARDWARE_ACCELERATED
+      pfl=SHOW_FOR_ALL_USERS EXCLUDE_FROM_SCREEN_MAGNIFICATION FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
+      bhv=DEFAULT
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=368 h=938 mLayoutSeq=393713
+    mBaseLayer=251000 mSubLayer=0    mToken=WindowToken{ca37f78 type=2024 android.os.BinderProxy@2997dea}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.40823 fontWeightAdjustment=0}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][1440,3120] display=[0,145][1440,3120] frame=[0,1032][368,1970] last=[0,1032][368,1970] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{e45dcd5 DisplayBackGestureHandler 0}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+  Window #3 Window{4938796 u0 Taskbar}:
+    mDisplayId=0 mSession=Session{dacac35 16293:u0a10245} mClient=android.os.BinderProxy@788d6b1
+    mOwnerUid=10245 showForAllUsers=true package=com.google.android.apps.nexuslauncher appop=NONE
+    mAttrs={(0,0)(fillx84) gr=BOTTOM CENTER_VERTICAL sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT receive insets ignoring z-order
+      fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH FLAG_SLIPPERY
+      pfl=NO_MOVE_ANIMATION
+      bhv=DEFAULT
+      providedInsets:
+        InsetsFrameProvider: {id=#8d1f0001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+        InsetsFrameProvider: {id=#8d1f0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#8d1f0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=112}}
+        InsetsFrameProvider: {id=#8d1f0004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=105, top=0, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#8d1f0024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=105, bottom=0}}
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true
+      paramsForRotation:
+        ROTATION_0={(0,0)(fillx84) gr=BOTTOM CENTER_VERTICAL sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT receive insets ignoring z-order
+          fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH FLAG_SLIPPERY
+          pfl=NO_MOVE_ANIMATION
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#241e0001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM|ANIMATE_RESIZING], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+            InsetsFrameProvider: {id=#241e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=112}}
+            InsetsFrameProvider: {id=#241e0004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=105, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=105, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}
+        ROTATION_90={(0,0)(fillx84) gr=BOTTOM CENTER_VERTICAL sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT receive insets ignoring z-order
+          fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH FLAG_SLIPPERY
+          pfl=NO_MOVE_ANIMATION
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#241e0001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM|ANIMATE_RESIZING], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+            InsetsFrameProvider: {id=#241e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=112}}
+            InsetsFrameProvider: {id=#241e0004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=105, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=105, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}
+        ROTATION_180={(0,0)(fillx84) gr=BOTTOM CENTER_VERTICAL sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT receive insets ignoring z-order
+          fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH FLAG_SLIPPERY
+          pfl=NO_MOVE_ANIMATION
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#241e0001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM|ANIMATE_RESIZING], insetsSize=Insets{left=0, top=0, right=0, bottom=145}}
+            InsetsFrameProvider: {id=#241e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=145}}
+            InsetsFrameProvider: {id=#241e0004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=105, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=105, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}
+        ROTATION_270={(0,0)(fillx84) gr=BOTTOM CENTER_VERTICAL sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT receive insets ignoring z-order
+          fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH FLAG_SLIPPERY
+          pfl=NO_MOVE_ANIMATION
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#241e0001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM|ANIMATE_RESIZING], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+            InsetsFrameProvider: {id=#241e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=112}}
+            InsetsFrameProvider: {id=#241e0004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=105, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#241e0024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=105, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}}
+    Requested w=3120 h=84 mLayoutSeq=394121
+    mBaseLayer=241000 mSubLayer=0    mToken=WindowToken{cdaef04 type=2019 android.os.BinderProxy@f4907ad}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion()
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    Frames: parent=[0,0][3120,1440] display=[0,0][3120,1440] frame=[0,1356][3120,1440] last=[0,1356][3120,1440] insetsChanged=false
+     surface=[0,0][0,0]
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=4938796 Taskbar#236359)/@0xf232ced - animation-leash of insets_animation#258524)/@0x5cfe71d mAnimationType=insets_animation
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@ec61cea
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=4938796 Taskbar#236359)/@0xf232ced - animation-leash of insets_animation#258524)/@0x5cfe71d
+    WindowStateAnimator{e25cbdb Taskbar}:
+      mSurface=Surface(name=VRI-Taskbar#236361)/@0x2465a0f
+      Surface: shown=true      mDrawState=HAS_DRAWN       mLastHidden=false
+      mEnterAnimationPending=false
+    isOnScreen=true
+    isVisible=true
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=34
+  Window #4 Window{3368c12 u0 NotificationShade}:
+    mDisplayId=0 mSession=Session{404f54e 2806:u0a10242} mClient=android.os.BinderProxy@48cce74
+    mOwnerUid=10242 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(3120x1440) gr=TOP CENTER_VERTICAL sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=NOTIFICATION_SHADE fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE TOUCHABLE_WHEN_WAKING WATCH_OUTSIDE_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=OPTIMIZE_MEASURE FIT_INSETS_CONTROLLED
+      bhv=SHOW_TRANSIENT_BARS_BY_SWIPE
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=3120 h=1440 mLayoutSeq=394059
+    mBaseLayer=171000 mSubLayer=0    mToken=WindowToken{3c6899 type=2040 android.os.BinderProxy@35d9647}
+    mViewVisibility=0x4 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion((0,0,1440,145))
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.40823 fontWeightAdjustment=0}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][3120,1440] display=[0,0][3120,1440] frame=[0,0][3120,1440] last=[0,0][3120,1440] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{96b678 NotificationShade}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+  Window #5 Window{99fa578 u0 StatusBar}:
+    mDisplayId=0 mSession=Session{404f54e 2806:u0a10242} mClient=android.os.BinderProxy@65f6fd5
+    mOwnerUid=10242 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(fillx98) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
+      rh=LOW_PRIORITY
+      bhv=DEFAULT
+      providedInsets:
+        InsetsFrameProvider: {id=#209e0000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=145, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#209e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=145, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#209e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=42, right=0, bottom=0}}
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true
+      paramsForRotation:
+        ROTATION_0={(0,0)(fillx145) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+          fl=NOT_FOCUSABLE DRAWS_SYSTEM_BAR_BACKGROUNDS
+          pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
+          rh=LOW_PRIORITY
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#209e0000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=145, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=145, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=145, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=42, right=0, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}
+        ROTATION_90={(0,0)(fillx98) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+          fl=NOT_FOCUSABLE DRAWS_SYSTEM_BAR_BACKGROUNDS
+          pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
+          rh=LOW_PRIORITY
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#209e0000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=42, right=0, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}
+        ROTATION_180={(0,0)(fillx98) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+          fl=NOT_FOCUSABLE DRAWS_SYSTEM_BAR_BACKGROUNDS
+          pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
+          rh=LOW_PRIORITY
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#209e0000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=42, right=0, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}
+        ROTATION_270={(0,0)(fillx98) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+          fl=NOT_FOCUSABLE DRAWS_SYSTEM_BAR_BACKGROUNDS
+          pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
+          rh=LOW_PRIORITY
+          bhv=DEFAULT
+          providedInsets:
+            InsetsFrameProvider: {id=#209e0000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#209e0005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=98, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=42, right=0, bottom=0}}
+          frameRateBoostOnTouch=true
+          dvrrWindowFrameRateHint=true}}
+    Requested w=3120 h=98 mLayoutSeq=394121
+    mBaseLayer=151000 mSubLayer=0    mToken=WindowToken{e73b3ea type=2000 android.os.BinderProxy@2b44c8c}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion((0,0,3120,98))
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mHasSurface=true isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][3120,1440] display=[0,0][3120,1440] frame=[0,0][3120,98] last=[0,0][3120,98] insetsChanged=false
+     surface=[0,0][0,0]
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=99fa578 StatusBar#92)/@0x1405d74 - animation-leash of insets_animation#258523)/@0xf5e6d92 mAnimationType=insets_animation
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@4947151
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=99fa578 StatusBar#92)/@0x1405d74 - animation-leash of insets_animation#258523)/@0xf5e6d92
+    WindowStateAnimator{3611db6 StatusBar}:
+      mSurface=Surface(name=VRI-StatusBar#93)/@0x405f26e
+      Surface: shown=true      mDrawState=HAS_DRAWN       mLastHidden=false
+      mEnterAnimationPending=false
+    isOnScreen=true
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+  Window #6 Window{898219f u0 ShellDropTarget}:
+    mDisplayId=0 mSession=Session{404f54e 2806:u0a10242} mClient=android.os.BinderProxy@31986b5
+    mOwnerUid=10242 showForAllUsers=true package=com.android.systemui appop=SYSTEM_ALERT_WINDOW
+    mAttrs={(0,0)(fillxfill) sim={adjust=pan} layoutInDisplayCutoutMode=always ty=APPLICATION_OVERLAY fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE HARDWARE_ACCELERATED
+      pfl=SHOW_FOR_ALL_USERS NO_MOVE_ANIMATION FIT_INSETS_CONTROLLED INTERCEPT_GLOBAL_DRAG_AND_DROP
+      bhv=DEFAULT
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=1440 h=3120 mLayoutSeq=7
+    mBaseLayer=111000 mSubLayer=0    mToken=WindowToken{de7b14a type=2038 android.os.BinderProxy@5beffb7}
+    mViewVisibility=0x4 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?round ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][1440,3120] display=[0,0][1440,3120] frame=[0,0][1440,3120] last=[0,0][1440,3120] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{82b4ab7 ShellDropTarget}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+  Window #7 Window{e98019a u0 InputMethod}:
+    mDisplayId=0 mSession=Session{cfe987e 4625:u0a10210} mClient=android.os.BinderProxy@c32a645
+    mOwnerUid=10210 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=BOTTOM CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=INPUT_METHOD fmt=TRANSPARENT wanim=0x1030056 receive insets ignoring z-order
+      fl=NOT_FOCUSABLE LAYOUT_IN_SCREEN SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+      vsysui=LAYOUT_FULLSCREEN
+      bhv=DEFAULT
+      fitTypes=statusBars navigationBars
+      fitSides=LEFT TOP RIGHT
+      dvrrWindowFrameRateHint=true}
+    Requested w=1440 h=2975 mLayoutSeq=393706
+    mIsImWindow=true mIsWallpaper=false mIsFloatingLayer=true
+    mBaseLayer=131000 mSubLayer=0    mToken=WindowToken{841f3d4 type=2011 android.os.Binder@5847527}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,2807][0,0] mGivenVisibleInsets=[0,2807][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion((0,2952,1440,3120))
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.40823 fontWeightAdjustment=0}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,145][1440,3120] display=[0,145][1440,3120] frame=[0,145][1440,3120] last=[0,145][1440,3120] insetsChanged=false
+     surface=[0,0][0,0]
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=e98019a InputMethod#135)/@0x89f62a8 - animation-leash of insets_animation#258527)/@0x1835363 mAnimationType=insets_animation
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@bbcc224
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=e98019a InputMethod#135)/@0x89f62a8 - animation-leash of insets_animation#258527)/@0x1835363
+    WindowStateAnimator{e5dd18d InputMethod}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=295
+  Window #8 Window{d33d8e8 u0 com.gaspardkirira.ovirix/android.app.NativeActivity}:
+    mDisplayId=0 taskId=9615 mSession=Session{d64cf3a 8770:u0a10430} mClient=android.os.BinderProxy@9b1320b
+    mOwnerUid=10430 showForAllUsers=false package=com.gaspardkirira.ovirix appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=resize forwardNavigation} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION fmt=RGB_565 wanim=0x103030d
+      fl=LAYOUT_IN_SCREEN FULLSCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+      rh=FORCE_DRAW_BAR_BACKGROUNDS
+      bhv=SHOW_TRANSIENT_BARS_BY_SWIPE
+      fitSides=
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=3120 h=1440 mLayoutSeq=394121
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+    mActivityRecord=ActivityRecord{195891149 u0 com.gaspardkirira.ovirix/android.app.NativeActivity t9615}
+    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.2 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.2 fontWeightAdjustment=0}
+    mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 3120, 1440), taskFragmentBounds=Rect(0, 0 - 3120, 1440)}
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    Frames: parent=[0,0][3120,1440] display=[0,0][3120,1440] frame=[0,0][3120,1440] last=[0,0][3120,1440] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{3d95f42 com.gaspardkirira.ovirix/android.app.NativeActivity}:
+      mSurface=Surface(name=VRI-com.gaspardkirira.ovirix/android.app.NativeActivity#258520)/@0xbd783
+      Surface: shown=true      mDrawState=HAS_DRAWN       mLastHidden=false
+      mEnterAnimationPending=false
+    isOnScreen=true
+    isVisible=true
+    keepClearAreas: restricted=[], unrestricted=[]
+    Requested non-default-visibility types: statusBars captionBar
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+  Window #9 Window{799fb69 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+    mDisplayId=0 taskId=6 mSession=Session{dacac35 16293:u0a10245} mClient=android.os.BinderProxy@2e239f0
+    mOwnerUid=10245 showForAllUsers=false package=com.google.android.apps.nexuslauncher appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION fmt=TRANSPARENT wanim=0x1030301
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SHOW_WALLPAPER SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=NO_MOVE_ANIMATION OPTIMIZE_MEASURE EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+      rh=FORCE_DRAW_BAR_BACKGROUNDS
+      vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN
+      bhv=DEFAULT
+      fitSides=
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=1440 h=3120 mLayoutSeq=394099
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{26035378 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+    mActivityRecord=ActivityRecord{26035378 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.981 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.980 fontWeightAdjustment=0}
+    mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1440, 3120), taskFragmentBounds=Rect(0, 0 - 1440, 3120)}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][1440,3120] display=[0,0][1440,3120] frame=[0,0][1440,3120] last=[0,0][1440,3120] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{d9fdb53 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false
+    mWallpaperX=0.4 mWallpaperY=0.5
+    mWallpaperXStep=0.2 mWallpaperYStep=1.0
+    mWallpaperZoomOut=0.0
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+  Window #10 Window{8c7edfc u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity}:
+    mDisplayId=0 taskId=9611 mSession=Session{a760c93 2125:u0a10427} mClient=android.os.BinderProxy@deadeef
+    mOwnerUid=10427 showForAllUsers=false package=com.zhiliaoapp.musically appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION fmt=TRANSLUCENT wanim=0x103030d
+      fl=KEEP_SCREEN_ON LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+      rh=FORCE_DRAW_BAR_BACKGROUNDS
+      vsysui=LAYOUT_FULLSCREEN
+      bhv=DEFAULT
+      fitSides=
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=1440 h=3120 mLayoutSeq=393929
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{209458017 u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity t9611}
+    mActivityRecord=ActivityRecord{209458017 u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity t9611}
+    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.5 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.2 fontWeightAdjustment=0}
+    mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1440, 3120), taskFragmentBounds=Rect(0, 0 - 1440, 3120)}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][1440,3120] display=[0,0][1440,3120] frame=[0,0][1440,3120] last=[0,0][1440,3120] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{715dc90 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+  Window #11 Window{d141c3 u0 com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}:
+    mDisplayId=0 taskId=9593 mSession=Session{fb714e6 29322:u0a10209} mClient=android.os.BinderProxy@64f9972
+    mOwnerUid=10209 showForAllUsers=false package=com.google.android.youtube appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=resize} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION fmt=TRANSLUCENT wanim=0x103030d sysuil=true
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+      rh=FORCE_DRAW_BAR_BACKGROUNDS
+      vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN IMMERSIVE_STICKY
+      bhv=SHOW_TRANSIENT_BARS_BY_SWIPE
+      fitSides=
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=1440 h=3120 mLayoutSeq=393646
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593}
+    mActivityRecord=ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593}
+    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.24 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.21 fontWeightAdjustment=0}
+    mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1440, 3120), taskFragmentBounds=Rect(0, 0 - 1440, 3120)}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][1440,3120] display=[0,0][1440,3120] frame=[0,0][1440,3120] last=[0,0][1440,3120] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{4e2f989 com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=14
+  Window #12 Window{856ca96 u0 com.android.systemui.wallpapers.ImageWallpaper}:
+    mDisplayId=0 mSession=Session{404f54e 2806:u0a10242} mClient=android.os.BinderProxy@d1345b1
+    mOwnerUid=10242 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(1942x3120) gr=TOP START CENTER layoutInDisplayCutoutMode=always ty=WALLPAPER fmt=RGBX_8888 wanim=0x103031d
+      fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN LAYOUT_NO_LIMITS SCALED LAYOUT_INSET_DECOR
+      pfl=WANTS_OFFSET_NOTIFICATIONS SHOW_FOR_ALL_USERS
+      bhv=DEFAULT
+      frameRateBoostOnTouch=true
+      dvrrWindowFrameRateHint=true}
+    Requested w=1439 h=2312 mLayoutSeq=394108
+    mIsImWindow=false mIsWallpaper=true mIsFloatingLayer=true
+    mBaseLayer=11000 mSubLayer=0    mToken=WallpaperWindowToken{db920ac showWhenLocked=true}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w411dp h891dp 560dpi nrml long compactNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1440, 3120) mAppBounds=Rect(0, 0 - 1440, 3120) mMaxBounds=Rect(0, 0 - 1440, 3120) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.41349 fontWeightAdjustment=0}
+    mHasSurface=true isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: parent=[0,0][1440,3120] display=[-100000,-100000][100000,100000] frame=[0,0][1942,3120] last=[0,0][1942,3120] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{5a22d8e com.android.systemui.wallpapers.ImageWallpaper}:
+      mSurface=Surface(name=WallpaperService-com.android.systemui#66)/@0xd217091
+      Surface: shown=false      mDrawState=HAS_DRAWN       mLastHidden=true
+      mEnterAnimationPending=false
+    mXOffset=-350 mYOffset=0
+    mHScale=1.3495483 mVScale=1.349481
+    mWallpaperX=0.4 mWallpaperY=0.5
+    mWallpaperXStep=0.2 mWallpaperYStep=1.0
+    mWallpaperZoomOut=0.0
+    isOnScreen=false
+    isVisible=false
+    keepClearAreas: restricted=[], unrestricted=[]
+    mPrepareSyncSeqId=0
+    mBufferSeqId=0
+
+  mGlobalConfiguration={1.0 641mcc10mnc [en_US,fr_FR] ldltr sw411dp w891dp h411dp 560dpi nrml long compactNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 3120, 1440) mAppBounds=Rect(0, 0 - 3120, 1440) mMaxBounds=Rect(0, 0 - 3120, 1440) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.41349 fontWeightAdjustment=0}
+  mHasPermanentDpad=false
+  mTopFocusedDisplayId=0
+  Minimum task size of display#0 220
+  mBlurEnabled=true
+  mDisableSecureWindows=false
+  mHighResSnapshotScale=0.8
+  mSnapshotEnabled=true
+  SnapshotCache Task
+    Entry token=9611
+      topApp=ActivityRecord{209458017 u0 com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity t9611}
+      snapshot=TaskSnapshot{ mId=1798544055730 mCaptureTime=707031660571721 mTopActivityComponent=com.zhiliaoapp.musically/com.ss.android.ugc.aweme.main.MainActivity mSnapshot=android.hardware.HardwareBuffer@9c2d9af (720x1560) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1440, 3120) mContentInsets=[0,145][0,84] mLetterboxInsets=[0,0][0,0] mIsLowResolution=true mIsRealSnapshot=true mWindowingMode=1 mAppearance=0 mIsTranslucent=true mHasImeSurface=false mInternalReferences=2 mWriteToParcelCount=0 mUiMode=21 mDensityDpi=560
+    Entry token=9593
+      topApp=ActivityRecord{103657516 u0 com.google.android.youtube/.app.honeycomb.Shell$HomeActivity t9593}
+      snapshot=TaskSnapshot{ mId=1798543145166 mCaptureTime=706121096936633 mTopActivityComponent=com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.MainActivity mSnapshot=android.hardware.HardwareBuffer@2a431bc (720x1560) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1440, 3120) mContentInsets=[0,145][0,84] mLetterboxInsets=[0,0][0,0] mIsLowResolution=true mIsRealSnapshot=true mWindowingMode=1 mAppearance=0 mIsTranslucent=true mHasImeSurface=false mInternalReferences=2 mWriteToParcelCount=0 mUiMode=21 mDensityDpi=560
+  SnapshotCache Defer High-res
+  mHighResSnapshotScale=0.6
+  mSnapshotEnabled=true
+  SnapshotCache Activity
+    UserSavedFile userId=0
+  mInputMethodWindow=Window{e98019a u0 InputMethod}
+  mTraversalScheduled=false
+  mSystemBooted=true mDisplayEnabled=true
+  mTransactionSequence=515997
+  mRotation=1
+  mLastOrientation=0
+  mWaitingForConfig=false
+  mWindowsInsetsChanged=0
+  mDisplayRotationWatchers: [ 10245->0 10242->0]
+  Animation settings: disabled=false window=1.0 transition=1.0 animator=1.0
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+8770
+
+[exit=0]
+PASS: application process active: 8770
+PASS: process remains alive after observation
+PASS: all four native lifecycle messages captured
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB logcat -b crash -d -v threadtime -T '12-29 14:36:54.000' --pid=8770
+
+[exit=0]
+PASS: no native crash or fatal exception in tested process crash buffers
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys activity exit-info com.gaspardkirira.ovirix'
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-29 14:33:32.657
+  package: com.gaspardkirira.ovirix
+    Historical Process Exit for uid=10430
+        ApplicationExitInfo #0:
+          timestamp=2026-12-29 14:36:40.968 pid=8276 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+
+[exit=0]
+PASS: no crash or ANR in recorded application exit history

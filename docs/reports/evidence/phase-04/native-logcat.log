@@ -1,0 +1,163 @@
+--------- beginning of main
+12-29 15:21:19.786 19940 19940 I Ovirix  : Native application started
+12-29 15:21:19.786 19940 19940 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-29 15:21:19.795 19940 19940 I Ovirix  : Native application resumed
+12-29 15:21:19.815 19940 19940 I Ovirix  : Native window created: 3120x1440
+12-29 15:21:19.817 19940 19940 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:21:19.821 19940 19940 I Ovirix  : GL_VENDOR: ARM
+12-29 15:21:19.821 19940 19940 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:21:19.821 19940 19940 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:21:19.821 19940 19940 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:21:19.821 19940 19940 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:21:19.821 19940 19940 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:21:19.821 19940 19940 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:21:19.823 19940 19940 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:21:19.823 19940 19940 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:21:19.859 19940 19940 I Ovirix  : Voxel renderer ready: chunks=9 blocks=11594 faces=5682 naive=69564 reduction=91.83%; indexed; depth; CCW culling; six original textures
+12-29 15:21:19.865 19940 19940 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-29 15:21:19.865 19940 19940 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:21:19.874 19940 19940 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-29 15:21:19.874 19940 19940 I Ovirix  : Native window resized: 3120x1440
+12-29 15:21:19.879 19940 19940 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-29 15:21:19.884 19940 19940 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-29 15:21:19.889 19940 19940 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-29 15:21:19.903 19940 19940 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-29 15:21:19.920 19940 19940 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-29 15:21:19.954 19940 19940 I Ovirix  : Physics event: jumps=0 landings=1 y=5.002 vy=0.000 grounded=1
+12-29 15:21:19.987 19940 19940 I Ovirix  : Physics event: jumps=0 landings=2 y=5.000 vy=0.000 grounded=1
+12-29 15:21:20.301 19940 19940 I Ovirix  : Frame presented: generation=1; frame=18; 3120x1440; reason=window redraw
+12-29 15:21:20.920 19940 19940 I Ovirix  : Player: pos=0.500,5.000,1.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=120 move=0.00,0.00 run=0
+12-29 15:21:20.920 19940 19940 I Ovirix  : Target: block=0,6,-4 face=0,0,1 distance=4.50
+12-29 15:21:21.691 19940 19940 I Ovirix  : Frame presented: generation=1; frame=60; 3120x1440; reason=tick
+12-29 15:21:21.920 19940 19940 I Ovirix  : Player: pos=0.500,5.000,1.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=240 move=0.00,0.00 run=0
+12-29 15:21:21.920 19940 19940 I Ovirix  : Target: block=0,6,-4 face=0,0,1 distance=4.50
+12-29 15:21:22.326 19940 19940 I Ovirix  : Touch down: id=0 pointers=1 x=436.8 y=1094.4
+12-29 15:21:22.920 19940 19940 I Ovirix  : Player: pos=0.500,5.000,-0.420 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=360 move=-0.00,1.00 run=0
+12-29 15:21:22.921 19940 19940 I Ovirix  : Target: block=0,6,-4 face=0,0,1 distance=2.58
+12-29 15:21:23.698 19940 19940 I Ovirix  : Frame presented: generation=1; frame=120; 3120x1440; reason=tick
+12-29 15:21:23.954 19940 19940 I Ovirix  : Player: pos=0.500,5.000,-2.687 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=39 steps=484 move=-0.00,1.00 run=0
+12-29 15:21:23.954 19940 19940 I Ovirix  : Target: block=0,6,-4 face=0,0,1 distance=0.31
+12-29 15:21:24.954 19940 19940 I Ovirix  : Player: pos=0.500,5.000,-2.687 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=159 steps=604 move=-0.00,1.00 run=0
+12-29 15:21:24.954 19940 19940 I Ovirix  : Target: block=0,6,-4 face=0,0,1 distance=0.31
+12-29 15:21:25.699 19940 19940 I Ovirix  : Frame presented: generation=1; frame=180; 3120x1440; reason=tick
+12-29 15:21:25.954 19940 19940 I Ovirix  : Player: pos=0.500,5.000,-2.687 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=227 steps=724 move=0.00,0.00 run=0
+12-29 15:21:25.954 19940 19940 I Ovirix  : Target: block=0,6,-4 face=0,0,1 distance=0.31
+12-29 15:21:26.987 19940 19940 I Ovirix  : Player: pos=0.500,5.000,-2.687 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=227 steps=848 move=0.00,0.00 run=0
+12-29 15:21:26.987 19940 19940 I Ovirix  : Target: block=0,6,-4 face=0,0,1 distance=0.31
+12-29 15:21:27.699 19940 19940 I Ovirix  : Frame presented: generation=1; frame=240; 3120x1440; reason=tick
+12-29 15:21:27.749 19940 19940 I Ovirix  : Touch down: id=0 pointers=1 x=436.8 y=1094.4
+12-29 15:21:27.757 19940 19940 I Ovirix  : Touch down: id=1 pointers=2 x=1996.8 y=576.0
+12-29 15:21:27.757 19940 19940 I Ovirix  : Touch down: id=2 pointers=3 x=2464.8 y=1195.2
+12-29 15:21:28.020 19940 19940 I Ovirix  : Player: pos=1.640,5.000,-2.687 yaw=0.035 pitch=-0.004 ground=1 jumps=0 landings=2 walls=259 steps=972 move=0.70,0.70 run=1
+12-29 15:21:28.020 19940 19940 I Ovirix  : Target: block=1,6,-4 face=0,0,1 distance=0.31
+12-29 15:21:28.440 19940 19940 I Ovirix  : Touch down: id=3 pointers=4 x=2808.0 y=1108.8
+12-29 15:21:28.454 19940 19940 I Ovirix  : Physics event: jumps=1 landings=2 y=5.220 vy=6.333 grounded=0
+12-29 15:21:29.021 19940 19940 I Ovirix  : Player: pos=6.265,5.550,-4.160 yaw=0.177 pitch=-0.020 ground=0 jumps=1 landings=2 walls=329 steps=1092 move=0.70,0.70 run=1
+12-29 15:21:29.120 19940 19940 I Ovirix  : Physics event: jumps=1 landings=3 y=5.000 vy=0.000 grounded=1
+12-29 15:21:29.698 19940 19940 I Ovirix  : Frame presented: generation=1; frame=300; 3120x1440; reason=tick
+12-29 15:21:30.021 19940 19940 I Ovirix  : Player: pos=11.384,5.000,-7.160 yaw=0.329 pitch=-0.038 ground=1 jumps=1 landings=3 walls=329 steps=1212 move=0.70,0.70 run=1
+12-29 15:21:31.054 19940 19940 I Ovirix  : Player: pos=15.770,5.000,-8.981 yaw=0.450 pitch=-0.052 ground=1 jumps=1 landings=3 walls=329 steps=1336 move=0.00,0.00 run=0
+12-29 15:21:31.695 19940 19940 I Ovirix  : Frame presented: generation=1; frame=360; 3120x1440; reason=tick
+12-29 15:21:32.087 19940 19940 I Ovirix  : Player: pos=15.770,5.000,-8.981 yaw=0.450 pitch=-0.052 ground=1 jumps=1 landings=3 walls=329 steps=1460 move=0.00,0.00 run=0
+12-29 15:21:33.087 19940 19940 I Ovirix  : Player: pos=15.770,5.000,-8.981 yaw=0.450 pitch=-0.052 ground=1 jumps=1 landings=3 walls=329 steps=1580 move=0.00,0.00 run=0
+12-29 15:21:33.660 19940 19940 I Ovirix  : Touch down: id=0 pointers=1 x=2808.0 y=1108.8
+12-29 15:21:33.687 19940 19940 I Ovirix  : Physics event: jumps=2 landings=3 y=5.220 vy=6.333 grounded=0
+12-29 15:21:33.694 19940 19940 I Ovirix  : Frame presented: generation=1; frame=420; 3120x1440; reason=tick
+12-29 15:21:34.087 19940 19940 I Ovirix  : Player: pos=15.770,6.120,-8.981 yaw=0.450 pitch=-0.052 ground=0 jumps=2 landings=3 walls=329 steps=1700 move=0.00,0.00 run=0
+12-29 15:21:34.354 19940 19940 I Ovirix  : Physics event: jumps=2 landings=4 y=5.000 vy=0.000 grounded=1
+12-29 15:21:35.121 19940 19940 I Ovirix  : Player: pos=15.770,5.000,-8.981 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=1824 move=0.00,0.00 run=0
+12-29 15:21:35.700 19940 19940 I Ovirix  : Frame presented: generation=1; frame=480; 3120x1440; reason=tick
+12-29 15:21:36.154 19940 19940 I Ovirix  : Player: pos=15.770,5.000,-8.981 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=1948 move=0.00,0.00 run=0
+12-29 15:21:37.187 19940 19940 I Ovirix  : Player: pos=15.770,5.000,-8.981 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=2072 move=0.00,0.00 run=0
+12-29 15:21:37.194 19940 19940 I Ovirix  : Touch down: id=0 pointers=1 x=436.8 y=1094.4
+12-29 15:21:37.205 19940 19940 I Ovirix  : Touch down: id=1 pointers=2 x=2028.0 y=576.0
+12-29 15:21:37.508 19940 19940 I Ovirix  : Touch cancelled
+12-29 15:21:37.699 19940 19940 I Ovirix  : Frame presented: generation=1; frame=540; 3120x1440; reason=tick
+12-29 15:21:38.220 19940 19940 I Ovirix  : Player: pos=16.677,5.000,-9.297 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=2196 move=0.00,0.00 run=0
+12-29 15:21:39.221 19940 19940 I Ovirix  : Player: pos=16.677,5.000,-9.297 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=2316 move=0.00,0.00 run=0
+12-29 15:21:39.701 19940 19940 I Ovirix  : Frame presented: generation=1; frame=600; 3120x1440; reason=tick
+12-29 15:21:40.221 19940 19940 I Ovirix  : Player: pos=16.677,5.000,-9.297 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=2436 move=0.00,0.00 run=0
+12-29 15:21:41.254 19940 19940 I Ovirix  : Player: pos=16.677,5.000,-9.297 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=2560 move=0.00,0.00 run=0
+12-29 15:21:41.273 19940 19940 I Ovirix  : Native application paused
+12-29 15:21:41.274 19940 19940 I Ovirix  : Voxel GL resources released: meshes=9 current=1
+12-29 15:21:41.276 19940 19940 I Ovirix  : EGL resources released: generation=1; frames=647
+12-29 15:21:41.276 19940 19940 I Ovirix  : Graphics suspended: frames=647
+12-29 15:21:41.308 19940 19940 I Ovirix  : Input reset on focus loss
+12-29 15:21:41.679 19940 19940 I Ovirix  : Native window destroyed
+12-29 15:21:42.939 19940 19940 I Ovirix  : Native application resumed
+12-29 15:21:42.959 19940 19940 I Ovirix  : Native window created: 3120x1440
+12-29 15:21:42.959 19940 19940 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:21:42.963 19940 19940 I Ovirix  : GL_VENDOR: ARM
+12-29 15:21:42.963 19940 19940 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:21:42.963 19940 19940 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:21:42.963 19940 19940 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:21:42.963 19940 19940 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:21:42.963 19940 19940 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:21:42.963 19940 19940 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:21:42.964 19940 19940 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:21:42.964 19940 19940 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:21:43.004 19940 19940 I Ovirix  : Voxel renderer ready: chunks=9 blocks=11594 faces=5682 naive=69564 reduction=91.83%; indexed; depth; CCW culling; six original textures
+12-29 15:21:43.005 19940 19940 I Ovirix  : EGL context/surface created: generation=2; client_version=3
+12-29 15:21:43.005 19940 19940 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:21:43.007 19940 19940 I Ovirix  : Frame presented: generation=2; frame=648; 3120x1440; reason=window created
+12-29 15:21:43.007 19940 19940 I Ovirix  : Native window resized: 3120x1440
+12-29 15:21:43.011 19940 19940 I Ovirix  : Frame presented: generation=2; frame=649; 3120x1440; reason=window resized
+12-29 15:21:43.014 19940 19940 I Ovirix  : Frame presented: generation=2; frame=650; 3120x1440; reason=window redraw
+12-29 15:21:43.021 19940 19940 I Ovirix  : Frame presented: generation=2; frame=651; 3120x1440; reason=window redraw
+12-29 15:21:43.056 19940 19940 I Ovirix  : Frame presented: generation=2; frame=652; 3120x1440; reason=focus gained
+12-29 15:21:43.269 19940 19940 I Ovirix  : Native application paused
+12-29 15:21:43.269 19940 19940 I Ovirix  : Voxel GL resources released: meshes=9 current=1
+12-29 15:21:43.273 19940 19940 I Ovirix  : EGL resources released: generation=2; frames=658
+12-29 15:21:43.273 19940 19940 I Ovirix  : Graphics suspended: frames=658
+12-29 15:21:43.302 19940 19940 I Ovirix  : Input reset on focus loss
+12-29 15:21:43.660 19940 19940 I Ovirix  : Native window destroyed
+12-29 15:21:44.932 19940 19940 I Ovirix  : Native application resumed
+12-29 15:21:44.948 19940 19940 I Ovirix  : Native window created: 3120x1440
+12-29 15:21:44.949 19940 19940 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:21:44.952 19940 19940 I Ovirix  : GL_VENDOR: ARM
+12-29 15:21:44.952 19940 19940 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:21:44.952 19940 19940 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:21:44.952 19940 19940 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:21:44.952 19940 19940 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:21:44.952 19940 19940 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:21:44.952 19940 19940 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:21:44.952 19940 19940 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:21:44.952 19940 19940 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:21:44.996 19940 19940 I Ovirix  : Voxel renderer ready: chunks=9 blocks=11594 faces=5682 naive=69564 reduction=91.83%; indexed; depth; CCW culling; six original textures
+12-29 15:21:44.997 19940 19940 I Ovirix  : EGL context/surface created: generation=3; client_version=3
+12-29 15:21:44.997 19940 19940 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:21:45.000 19940 19940 I Ovirix  : Frame presented: generation=3; frame=659; 3120x1440; reason=window created
+12-29 15:21:45.000 19940 19940 I Ovirix  : Native window resized: 3120x1440
+12-29 15:21:45.004 19940 19940 I Ovirix  : Frame presented: generation=3; frame=660; 3120x1440; reason=window resized
+12-29 15:21:45.008 19940 19940 I Ovirix  : Frame presented: generation=3; frame=661; 3120x1440; reason=window redraw
+12-29 15:21:45.021 19940 19940 I Ovirix  : Frame presented: generation=3; frame=662; 3120x1440; reason=window redraw
+12-29 15:21:45.038 19940 19940 I Ovirix  : Frame presented: generation=3; frame=663; 3120x1440; reason=focus gained
+12-29 15:21:45.232 19940 19940 I Ovirix  : Native application paused
+12-29 15:21:45.232 19940 19940 I Ovirix  : Voxel GL resources released: meshes=9 current=1
+12-29 15:21:45.235 19940 19940 I Ovirix  : EGL resources released: generation=3; frames=668
+12-29 15:21:45.235 19940 19940 I Ovirix  : Graphics suspended: frames=668
+12-29 15:21:45.260 19940 19940 I Ovirix  : Input reset on focus loss
+12-29 15:21:45.641 19940 19940 I Ovirix  : Native window destroyed
+12-29 15:21:46.998 19940 19940 I Ovirix  : Native application resumed
+12-29 15:21:47.005 19940 19940 I Ovirix  : Native window created: 3120x1440
+12-29 15:21:47.005 19940 19940 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-29 15:21:47.009 19940 19940 I Ovirix  : GL_VENDOR: ARM
+12-29 15:21:47.009 19940 19940 I Ovirix  : GL_RENDERER: Mali-G78
+12-29 15:21:47.009 19940 19940 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-29 15:21:47.009 19940 19940 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-29 15:21:47.009 19940 19940 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-29 15:21:47.009 19940 19940 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-29 15:21:47.009 19940 19940 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-29 15:21:47.009 19940 19940 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-29 15:21:47.009 19940 19940 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-29 15:21:47.051 19940 19940 I Ovirix  : Voxel renderer ready: chunks=9 blocks=11594 faces=5682 naive=69564 reduction=91.83%; indexed; depth; CCW culling; six original textures
+12-29 15:21:47.052 19940 19940 I Ovirix  : EGL context/surface created: generation=4; client_version=3
+12-29 15:21:47.052 19940 19940 I Ovirix  : Render surface dimensions: 3120x1440
+12-29 15:21:47.055 19940 19940 I Ovirix  : Frame presented: generation=4; frame=669; 3120x1440; reason=window created
+12-29 15:21:47.055 19940 19940 I Ovirix  : Native window resized: 3120x1440
+12-29 15:21:47.058 19940 19940 I Ovirix  : Frame presented: generation=4; frame=670; 3120x1440; reason=window resized
+12-29 15:21:47.060 19940 19940 I Ovirix  : Frame presented: generation=4; frame=671; 3120x1440; reason=window redraw
+12-29 15:21:47.067 19940 19940 I Ovirix  : Frame presented: generation=4; frame=672; 3120x1440; reason=window redraw
+12-29 15:21:47.095 19940 19940 I Ovirix  : Frame presented: generation=4; frame=673; 3120x1440; reason=focus gained
+12-29 15:21:47.335 19940 19940 I Ovirix  : Frame presented: generation=4; frame=680; 3120x1440; reason=window redraw
+12-29 15:21:48.096 19940 19940 I Ovirix  : Player: pos=16.677,5.000,-9.297 yaw=0.450 pitch=-0.052 ground=1 jumps=2 landings=4 walls=329 steps=2724 move=0.00,0.00 run=0

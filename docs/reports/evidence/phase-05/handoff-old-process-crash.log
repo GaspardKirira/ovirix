@@ -1,0 +1,3 @@
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB logcat -b crash -d --pid=14784
+
+[exit=0]

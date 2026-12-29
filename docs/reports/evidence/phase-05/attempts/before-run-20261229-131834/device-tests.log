@@ -1,0 +1,234 @@
+Phase 5 device qualification
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: ADB authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm dismiss-keyguard'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 16:13:41.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W --es ovirix.seed 424242 --es ovirix.distance 2 --es ovirix.diagnostics 1 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 267
+WaitTime: 269
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+6198
+
+[exit=0]
+PASS: native process active: 6198
+PASS: C++20 retained
+PASS: bootstrap matches acquired CPU reference
+PASS: PNG captured: procedural-world.png
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-05/procedural-world.png
+PASS: separate input instrumentation APK built
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/input-tests/build/outputs/apk/debug/input-tests-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: input instrumentation installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e seed 424242 -e distance 2 -e duration 180000 -e warmup 6000 -e postwait 20000 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+6419
+
+[exit=0]
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: Ovirix foreground required before touch injection
+PASS: instrumented world process identified
+PASS: PNG captured: exploration-final.png
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-05/exploration-final.png
+PASS: Ovirix foreground required before touch injection
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: cycle 1: no suspended frames
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 85
+WaitTime: 86
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+6419
+
+[exit=0]
+PASS: cycle 1: process retained
+PASS: Ovirix foreground required before touch injection
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: cycle 2: no suspended frames
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 79
+WaitTime: 80
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+6419
+
+[exit=0]
+PASS: cycle 2: process retained
+PASS: Ovirix foreground required before touch injection
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_HOME'
+
+[exit=0]
+PASS: cycle 3: no suspended frames
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 76
+WaitTime: 77
+Complete
+
+[exit=0]
+PASS: am start successful

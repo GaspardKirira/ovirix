@@ -1,0 +1,10 @@
+EGL version: 1.5 (1.5 Android META-EGL)
+GL_VENDOR: ARM
+GL_RENDERER: Mali-G78
+GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+GL_MAX_TEXTURE_SIZE: 16383
+GL_MAX_VERTEX_ATTRIBS: 32
+OpenGL ES context active: 3.2 (requested ES 3.0)
+Render surface dimensions: 3120x1440
+Render surface dimensions: 2340x1080

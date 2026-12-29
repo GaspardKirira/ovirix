@@ -1,0 +1,4 @@
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell pidof com.gaspardkirira.ovirix
+32247
+
+[exit=0]

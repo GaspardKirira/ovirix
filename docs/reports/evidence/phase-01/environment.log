@@ -1,0 +1,177 @@
+$ /usr/lib/jvm/java-21-openjdk-amd64/bin/java -version
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)
+
+[exit=0]
+
+$ /usr/lib/jvm/java-21-openjdk-amd64/bin/javac -version
+javac 21.0.13.1
+
+[exit=0]
+
+$ ./gradlew --version
+
+------------------------------------------------------------
+Gradle 9.5.0
+------------------------------------------------------------
+
+Build time:    2026-04-28 12:05:30 UTC
+Revision:      3fe117d68f3907790f3809f121aa36303a9151f8
+
+Kotlin:        2.3.20
+Groovy:        4.0.29
+Ant:           Apache Ant(TM) version 1.10.15 compiled on August 25 2024
+Launcher JVM:  21.0.13.1 (Ubuntu 21.0.13.1+2-1-24.04.1-Ubuntu)
+Daemon JVM:    /usr/lib/jvm/java-21-openjdk-amd64 (no Daemon JVM specified, using current Java home)
+OS:            Linux 7.0.0-44-generic amd64
+
+
+[exit=0]
+
+$ /usr/bin/cmake --version
+cmake version 3.28.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+[exit=0]
+
+$ /usr/bin/ninja --version
+1.11.1
+
+[exit=0]
+
+$ /home/softadastra/.local/bin/vix --version
+vix 3.0.2
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb version
+Android Debug Bridge version 1.0.41
+Version 37.0.3-16887417
+Installed as /home/softadastra/Android/Sdk/platform-tools/adb
+Running on Linux 7.0.0-44-generic (x86_64)
+
+[exit=0]
+
+$ /usr/bin/adb version
+Android Debug Bridge version 1.0.41
+Version 34.0.4-debian
+Installed as /usr/lib/android-sdk/platform-tools/adb
+Running on Linux 7.0.0-44-generic (x86_64)
+
+[exit=0]
+
+$ /snap/bin/gradle --version
+
+Welcome to Gradle 8.14.8!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14.8/release-notes.html
+
+
+------------------------------------------------------------
+Gradle 8.14.8
+------------------------------------------------------------
+
+Build time:    2026-11-19 17:40:40 UTC
+Revision:      cae48f4cf1f3842a710dd1d62b51cca6c283f996
+
+Kotlin:        2.0.21
+Groovy:        3.0.25
+Ant:           Apache Ant(TM) version 1.10.15 compiled on August 25 2024
+Launcher JVM:  21.0.13.1 (Ubuntu 21.0.13.1+2-1-24.04.1-Ubuntu)
+Daemon JVM:    /usr/lib/jvm/java-21-openjdk-amd64 (no JDK specified, using current Java home)
+OS:            Linux 7.0.0-44-generic amd64
+
+
+[exit=0]
+
+$ /home/softadastra/gk/gkvix/experiments/android-ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --version
+Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /home/softadastra/gk/gkvix/experiments/android-ndk/android-ndk-r27c/toolchains/llvm/prebuilt/linux-x86_64/bin
+
+[exit=0]
+
+$ python3 --version
+Python 3.9.9
+
+[exit=0]
+
+/home/softadastra/gk/gkvix/experiments/android-ndk/android-ndk-r27c/source.properties
+Pkg.Desc = Android NDK
+Pkg.Revision = 27.2.12479018
+Pkg.BaseRevision = 27.2.12479018
+Pkg.ReleaseName = r27c
+
+
+/home/softadastra/Android/Sdk/platforms/android-36/source.properties
+Pkg.Desc=Android SDK Platform 16
+Pkg.UserSrc=false
+Platform.Version=16
+Platform.CodeName=
+Pkg.Revision=2
+AndroidVersion.ApiLevel=36
+AndroidVersion.ExtensionLevel=17
+AndroidVersion.IsBaseSdk=true
+Layoutlib.Api=15
+Layoutlib.Revision=1
+Platform.MinToolsRev=22
+
+
+/home/softadastra/Android/Sdk/platforms/android-37.0/source.properties
+Pkg.Desc=Android SDK Platform 17
+Pkg.UserSrc=false
+Platform.Version=17
+Platform.CodeName=
+Pkg.Revision=2
+AndroidVersion.ApiLevel=37.0
+AndroidVersion.CodeName=
+AndroidVersion.ExtensionLevel=22
+AndroidVersion.IsBaseSdk=true
+AndroidVersion.PreviewSdkInt=0
+AndroidVersion.BetaVersion=
+Layoutlib.Api=15
+Layoutlib.Revision=1
+Platform.MinToolsRev=22
+
+
+/home/softadastra/Android/Sdk/platforms/android-35/source.properties
+Pkg.Desc=Android SDK Platform 15
+Pkg.UserSrc=false
+Platform.Version=15
+Platform.CodeName=
+Pkg.Revision=2
+AndroidVersion.ApiLevel=35
+AndroidVersion.ExtensionLevel=13
+AndroidVersion.IsBaseSdk=true
+Layoutlib.Api=15
+Layoutlib.Revision=1
+Platform.MinToolsRev=22
+
+
+/home/softadastra/Android/Sdk/build-tools/35.0.1/source.properties
+Pkg.UserSrc=false
+Pkg.UserSrc=false
+Pkg.Revision=35.0.1
+#Pkg.Revision=35.0.0 rc4
+
+
+/home/softadastra/Android/Sdk/build-tools/36.0.0/source.properties
+Pkg.UserSrc=false
+Pkg.Revision=36.0.0
+#Pkg.Revision=36.0.0 rc5
+
+/home/softadastra/Android/Sdk/build-tools/35.0.0/source.properties
+Pkg.UserSrc=false
+Pkg.Revision=35.0.0
+#Pkg.Revision=35.0.0 rc4
+
+

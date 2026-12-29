@@ -1,0 +1,50 @@
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/softadastra/gk/ovirix/build/host-sanitized
+[1/9] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/touch_controls.cpp.o
+[2/9] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/world_generator.cpp.o
+[3/9] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/chunk_mesh.cpp.o
+[4/9] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/player.cpp.o
+[5/9] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/voxel_world.cpp.o
+[6/9] Building CXX object CMakeFiles/core_tests.dir/tests/core_tests.cpp.o
+[7/9] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/world_stream.cpp.o
+[8/9] Linking CXX static library libovirix_core.a
+[9/9] Linking CXX executable core_tests
+Internal ctest changing into directory: /home/softadastra/gk/ovirix/build/host-sanitized
+UpdateCTestConfiguration  from :/home/softadastra/gk/ovirix/build/host-sanitized/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/softadastra/gk/ovirix/build/host-sanitized/DartConfiguration.tcl
+Test project /home/softadastra/gk/ovirix/build/host-sanitized
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: core_tests
+
+1: Test command: /home/softadastra/gk/ovirix/build/host-sanitized/core_tests
+1: Working Directory: /home/softadastra/gk/ovirix/build/host-sanitized
+1: Test timeout computed to be: 10000000
+1: ==75==LeakSanitizer has encountered a fatal error.
+1: ==75==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+1: ==75==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+1/1 Test #1: core_tests .......................***Failed    0.64 sec
+==75==LeakSanitizer has encountered a fatal error.
+==75==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==75==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.64 sec
+
+The following tests FAILED:
+	  1 - core_tests (Failed)
+Errors while running CTest

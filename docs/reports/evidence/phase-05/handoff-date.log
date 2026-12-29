@@ -1,0 +1,4 @@
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell date
+Tue Dec 29 17:54:42 EAT 2026
+
+[exit=0]

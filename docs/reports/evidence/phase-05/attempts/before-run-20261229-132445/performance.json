@@ -1,0 +1,102 @@
+{
+  "duration_seconds": 180,
+  "seed": 424242,
+  "generator": 1,
+  "route": "MotionEvent -> NativeActivity private InputQueue -> AInputQueue -> TouchControls",
+  "benchmark_pid": "8903",
+  "fps_windows": 178,
+  "fps_mean": 58.39691011235955,
+  "fps_median": 60.0,
+  "fps_min": 47.99,
+  "fps_p05": 50.17,
+  "fps_max": 60.98,
+  "all_windows_at_least_30": true,
+  "centers": [
+    "0,-1",
+    "0,-2",
+    "0,-3",
+    "0,-4",
+    "0,-5",
+    "1,-10",
+    "1,-11",
+    "1,-5",
+    "1,-6",
+    "1,-7",
+    "1,-8",
+    "1,-9",
+    "2,-11",
+    "2,-12",
+    "2,-13",
+    "2,-14",
+    "3,-14",
+    "3,-15",
+    "3,-16",
+    "3,-17",
+    "3,-18",
+    "3,-19",
+    "3,-20",
+    "4,-21",
+    "4,-22",
+    "4,-23",
+    "5,-23",
+    "5,-24",
+    "5,-25",
+    "5,-26",
+    "5,-27"
+  ],
+  "path_length_sampled_m": 436.73,
+  "unloaded_max": 954,
+  "resident_max": 150,
+  "gpu_max": 150,
+  "memory": [
+    {
+      "elapsed": 0.14,
+      "pss_kib": 123865
+    },
+    {
+      "elapsed": 16.71,
+      "pss_kib": 125508
+    },
+    {
+      "elapsed": 33.25,
+      "pss_kib": 125653
+    },
+    {
+      "elapsed": 49.77,
+      "pss_kib": 126053
+    },
+    {
+      "elapsed": 66.28,
+      "pss_kib": 126165
+    },
+    {
+      "elapsed": 82.79,
+      "pss_kib": 126113
+    },
+    {
+      "elapsed": 99.42,
+      "pss_kib": 126409
+    },
+    {
+      "elapsed": 115.94,
+      "pss_kib": 126565
+    },
+    {
+      "elapsed": 132.45,
+      "pss_kib": 126613
+    },
+    {
+      "elapsed": 148.99,
+      "pss_kib": 126621
+    },
+    {
+      "elapsed": 165.51,
+      "pss_kib": 126617
+    }
+  ],
+  "gen_ms_max_sampled": 5.694,
+  "mesh_ms_max_sampled": 24.065,
+  "upload_ms_max_sampled": 0.118,
+  "tick_interval_max_ms": 84.281,
+  "tick_p95_max_ms": 39.242
+}
