@@ -1,0 +1,20 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "scenes": [
+    {
+      "name": "highland",
+      "seed": "20261229",
+      "requested_position": null,
+      "requested_views": "-0.43:0.5,1.0:0.15",
+      "actual_views": [
+        "index=1; pos=1089.5,184.0,831.5; yaw=-0.43; pitch=0.492",
+        "index=2; pos=1089.5,184.0,831.5; yaw=0.987; pitch=0.15"
+      ],
+      "pictures": [
+        "lod-final-views-02-highland-1.png",
+        "lod-final-views-02-highland-2.png"
+      ]
+    }
+  ]
+}

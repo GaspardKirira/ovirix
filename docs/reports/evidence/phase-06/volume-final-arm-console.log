@@ -1,0 +1,7 @@
+PASS: ADB authorized for ARM CPU tests
+PASS: No critical thermal condition before CPU tests
+PASS: ARM CPU suite completed: core_tests
+PASS: ARM CPU suite completed: terrain_tests
+PASS: All expected host reference fingerprints present
+PASS: All terrain, LOD and texture reference fingerprints match Linux and ARM64
+PASS: ARM64 CPU suites and cross-platform reference fingerprints

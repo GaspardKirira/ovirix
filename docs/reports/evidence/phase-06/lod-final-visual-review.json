@@ -1,0 +1,83 @@
+{
+  "status": "FAIL: canyon pinholes require correction and new qualification; no phase6 milestone",
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "owner_artistic_and_touch_review": "NOT TESTED",
+  "images": [
+    {
+      "picture": "lod-final-views-01-plain-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Original grass/dirt/bark pixels, metre ledges and preserved simple trees visible; layered distant ridges and haze; no apparent open terrain seam in this view."
+    },
+    {
+      "picture": "lod-final-views-01-plain-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Open plain in foreground with a large massif, multiple ridges and distant atmospheric layers; near voxel detail and far heightfield meet without an apparent hole. Trees remain the phase-5 minimum."
+    },
+    {
+      "picture": "lod-final-views-01-cliff-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Viewed upwards from the wooded valley: monumental wall, original limestone/blue-grey slate strata and voxel ledges. Dark slate contrasts with the bright sky; no apparent open seam."
+    },
+    {
+      "picture": "lod-final-views-01-cliff-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Second valley orientation: connected grass terraces, metre blocks and continuous layered cliff; simple trees preserved. Distant surface is simplified as specified by LOD."
+    },
+    {
+      "picture": "lod-final-views-01-summit-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Summit foreground contains original humus/rock texels; multiple massifs, broad valleys and atmospheric separation extend to the horizon without an apparent hole."
+    },
+    {
+      "picture": "lod-final-views-01-summit-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Across the summit ridge: deep valley, steep rock wall and multiple geological bands; near/far terrain transition is progressive in this actual view."
+    },
+    {
+      "picture": "lod-final-views-01-snow-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Snow-covered ridges and exposed rock/grass visible across a deep valley. Compared with the rejected c09 image, the sharply bounded lighting patch is removed; metre ledges blend into the lit far palette. No apparent open seam in this view."
+    },
+    {
+      "picture": "lod-final-views-01-snow-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Original close snow texels and distinct snowy side faces over rock, a narrow summit ridge, and multiple distant mountain layers. Near voxel scale and atmospheric depth remain readable."
+    },
+    {
+      "picture": "lod-final-views-01-ice-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Original static cyan ice and crack pixels distinct from slate; rock visible through the transparent surface, with connected metre ledges."
+    },
+    {
+      "picture": "lod-final-views-01-ice-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Second ice orientation confirms transparent solid ice around exposed rock, slope and distant relief; no apparent terrain gap in this view."
+    },
+    {
+      "picture": "lod-final-views-01-beach-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Broad natural sandy basin under high rock walls; original sand texels and metre terraces visible; phase6 has no liquid water."
+    },
+    {
+      "picture": "lod-final-views-01-beach-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Second beach view shows continuous sand/grass/rock transition and solid cliff, without an apparent open boundary."
+    },
+    {
+      "picture": "lod-final-views-01-canyon-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Deep limestone canyon, metre steps and preserved trees visible. No apparent open seam in this first view."
+    },
+    {
+      "picture": "lod-final-views-01-canyon-2.png",
+      "technical_visual_check": "failed",
+      "notes": "Small blue pinholes inside the opaque wall. Five CPU ray probes hit solid limestone at46\u201373m; inspect common raster coordinates/T-junctions before qualification. No natural cave opening at those probes."
+    }
+  ],
+  "texture_catalogue_review": {
+    "figure": "texture-catalogue.png",
+    "original_material_face_variants_examined": 54,
+    "technical_check": "passed: distinct authored pixel motifs, grass/snow face bands, rock strata/grains, static translucent ice; existing minimal wood/leaves preserved",
+    "owner_artistic_review": "NOT TESTED"
+  }
+}

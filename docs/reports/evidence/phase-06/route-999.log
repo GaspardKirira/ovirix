@@ -1,0 +1,10 @@
+SEED 999 GENERATOR 2 SPAWN 0.5,116.01,0.5
+SITE plain 0,116.01,0 distance=0
+SITE peak 1504,544.01,-96 distance=1507.06071543
+SITE snow 2240,754.01,-640 distance=2329.63516457
+SITE ice 3840,567.01,-1600 distance=4160
+SITE cliff 288,120.01,-288 distance=407.293505963
+SITE beach -64,68.01,-192 distance=202.385770251
+SITE canyon 704,123.01,-416 distance=817.723669708
+ROUTE START 0,0 GOAL 1504,-96
+ROUTE points=384 horizontal_length=1560.16652224 rise=428 visited=20237 file=docs/reports/evidence/phase-06/route-999.csv

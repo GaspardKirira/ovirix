@@ -1,0 +1,8 @@
+{
+  "action": "read-only status and own APK archive, no input or restart",
+  "installed_sha256": "deedb1d8ef2670ab6fc3fa6ed0a60310ae8b59d30a0fd93abde4ce183686586b",
+  "pid_at_check": "823",
+  "archive": "build/artifacts/ovirix-phase06-early-depth-diagnostic.apk",
+  "candidate_installed": false,
+  "availability_question": "pending; camera gestures and ScreenshotUI interrupted reproducibility"
+}

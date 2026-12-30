@@ -9,7 +9,7 @@ import zipfile
 parser = argparse.ArgumentParser(description='Verify the Ovirix debug APK and native build.')
 parser.add_argument('--sdk', required=True, type=Path)
 parser.add_argument('--ndk', required=True, type=Path)
-parser.add_argument('--phase', type=int, choices=(1, 2, 3, 4, 5), default=3)
+parser.add_argument('--phase', type=int, choices=(1, 2, 3, 4, 5, 6), default=3)
 args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
 apk = root / 'app/build/outputs/apk/debug/app-debug.apk'
@@ -63,8 +63,10 @@ with (evidence / 'apk-inspection.log').open('w') as log:
     manifest = run(tools / 'aapt', 'dump', 'xmltree', apk, 'AndroidManifest.xml')
     assert 'screenOrientation' in manifest
     configs = list((root / 'app/.cxx/Debug').glob('*/arm64-v8a/compile_commands.json'))
-    assert len(configs) == 1, configs
-    commands = json.loads(configs[0].read_text())
+    assert configs, 'Missing native compile database'
+    config = max(configs, key=lambda path: path.stat().st_mtime)
+    log.write('Most recently configured native compile database: ' + str(config) + '\n')
+    commands = json.loads(config.read_text())
     log.write('Compile commands:\n' + json.dumps(commands, indent=2) + '\n')
     assert all('-std=c++20' in entry['command'] for entry in commands)
     assert all('aarch64-none-linux-android21' in entry['command'] for entry in commands)

@@ -1,0 +1,10 @@
+SEED 999 GENERATOR 2 SPAWN 0.5,116.01,0.5
+SITE plain 640,179.01,0 distance=869.316973261
+SITE peak 2688,905.01,-1216 distance=1629.80244202
+SITE snow 2240,754.01,-640 distance=915.222377349
+SITE ice 3840,567.01,-1600 distance=2778.29300111
+SITE cliff 1472,428.01,-128 distance=45.2548339959
+SITE beach 224,69.01,-288 distance=1294.31989863
+SITE canyon 1504,432.01,-160 distance=64
+ROUTE START 1504,-96 GOAL -64,-192
+ROUTE points=1581 horizontal_length=1662.84271247 rise=-476 visited=320202 file=docs/reports/evidence/phase-06/descent-beach-999.csv

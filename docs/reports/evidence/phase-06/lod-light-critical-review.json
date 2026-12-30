@@ -1,0 +1,15 @@
+{
+  "status": "critical snow view improvement observed; extended qualification pending",
+  "images": [
+    {
+      "picture": "lod-light-01-snow-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Both original snow views inspected. Progressive filtered color AND heightfield lighting remove the sharply bounded contrast patch; near snow texels and voxel scale preserved. Owner artistic approval pending."
+    },
+    {
+      "picture": "lod-light-01-snow-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Both original snow views inspected. Progressive filtered color AND heightfield lighting remove the sharply bounded contrast patch; near snow texels and voxel scale preserved. Owner artistic approval pending."
+    }
+  ]
+}

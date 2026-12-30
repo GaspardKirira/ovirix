@@ -1,0 +1,13 @@
+{
+  "stage": "phase06 bounded 3D target candidate",
+  "bytes": 301429,
+  "sha256": "c09c8047a551e10b3d72e5f409977d70f222ff2f87fb2bf1e0708f26407d6082",
+  "presentation_target_hz": 40,
+  "physics_hz": 120,
+  "render_target_max": [
+    1920,
+    1080
+  ],
+  "hud": "native resolution",
+  "device_validation": "pending"
+}

@@ -1,0 +1,180 @@
+Phase 6 device qualification
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: ADB authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'wm dismiss-keyguard'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 22:55:55.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W --es ovirix.seed 999 --es ovirix.diagnostics 1 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 460
+WaitTime: 466
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+16482
+
+[exit=0]
+PASS: native process active: 16482
+PASS: C++20 retained
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/input-tests/build/outputs/apk/debug/input-tests-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: Input-only test APK installed
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell am instrument -w --no-hidden-api-checks -e mode curved -e seed 20261229 -e warmup 60000 -e duration 250000 -e postwait 15000 -e checkpoint_wait 0 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+16661
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/explore-20261229-01-end.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: explore-20261229-01-end.png
+PASS: Instrumentation reports completed exploration
+PASS: Completed real-input exploration marker retained
+PASS: No application/graphics errors during route
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys activity exit-info com.gaspardkirira.ovirix'
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-29 22:44:59.890
+  package: com.gaspardkirira.ovirix
+    Historical Process Exit for uid=10430
+        ApplicationExitInfo #0:
+          timestamp=2026-12-29 23:01:50.278 pid=16661 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-29 22:56:22.847 pid=16482 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=154MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-29 22:55:48.847 pid=14123 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-29 22:50:21.453 pid=14007 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-29 22:50:11.592 pid=4239 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0.00 rss=676MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-29 22:34:42.661 pid=4013 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #6:
+          timestamp=2026-12-29 22:34:41.113 pid=3795 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 3956
+          anrInfo=null
+        ApplicationExitInfo #7:
+          timestamp=2026-12-29 22:34:38.792 pid=1718 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #8:
+          timestamp=2026-12-29 22:30:49.067 pid=31190 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 719
+          anrInfo=null
+        ApplicationExitInfo #9:
+          timestamp=2026-12-29 22:28:17.921 pid=31033 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #10:
+          timestamp=2026-12-29 22:26:37.323 pid=28276 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 30293
+          anrInfo=null
+        ApplicationExitInfo #11:
+          timestamp=2026-12-29 22:22:50.526 pid=28040 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #12:
+          timestamp=2026-12-29 22:20:44.647 pid=25271 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to from pid 27270
+          anrInfo=null
+        ApplicationExitInfo #13:
+          timestamp=2026-12-29 22:18:28.862 pid=25041 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #14:
+          timestamp=2026-12-29 22:18:25.044 pid=20665 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=400 pss=0.00 rss=146MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to killDueToPackageUpdate
+          anrInfo=null
+        ApplicationExitInfo #15:
+          timestamp=2026-12-29 22:00:26.667 pid=16686 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+
+[exit=0]
+PASS: No crash/ANR in exit history

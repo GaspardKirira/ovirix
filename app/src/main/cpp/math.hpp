@@ -5,14 +5,14 @@
 namespace ovirix {
 struct Vec2 { float x=0, y=0; };
 struct Vec3 {
-    float x=0, y=0, z=0;
+    double x=0, y=0, z=0;
     Vec3 operator+(Vec3 b) const { return {x+b.x,y+b.y,z+b.z}; }
     Vec3 operator-(Vec3 b) const { return {x-b.x,y-b.y,z-b.z}; }
-    Vec3 operator*(float s) const { return {x*s,y*s,z*s}; }
+    Vec3 operator*(double s) const { return {x*s,y*s,z*s}; }
 };
-inline float dot(Vec3 a, Vec3 b) { return a.x*b.x+a.y*b.y+a.z*b.z; }
+inline double dot(Vec3 a, Vec3 b) { return a.x*b.x+a.y*b.y+a.z*b.z; }
 inline Vec3 cross(Vec3 a,Vec3 b) { return {a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x}; }
-inline Vec3 normalized(Vec3 v) { float n=std::sqrt(dot(v,v)); return n>1e-7F ? v*(1/n) : Vec3{}; }
+inline Vec3 normalized(Vec3 v) { double n=std::sqrt(dot(v,v)); return n>1e-7F ? v*(1/n) : Vec3{}; }
 struct Mat4 {
     std::array<float,16> v{}; // Column-major, column vectors, right-handed.
     static Mat4 identity() { Mat4 m; m.v[0]=m.v[5]=m.v[10]=m.v[15]=1; return m; }

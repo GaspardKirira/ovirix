@@ -1,0 +1,23 @@
+seed=424242 min=18 max=962 survey=3369299385397408787 bootstrap=5844892356974558757 safe_spawn=-575.5,190.01,-831.5 bounded vertical streaming and order/sample seams PASS
+seed=999 min=18 max=957 survey=14623128168133054208 bootstrap=7499355091650377831 safe_spawn=0.5,116.01,0.5 bounded vertical streaming and order/sample seams PASS
+seed=20261229 min=18 max=940 survey=13702213229202197156 bootstrap=8254874196294424936 safe_spawn=1089.5,184.01,831.5 bounded vertical streaming and order/sample seams PASS
+deep cave samples=911 PASS
+PASS v2/v3 terrain solidity, caves and existing tree identity preserved; exposed-soil refinement only
+PASS natural stream distance=1 limit=81 positive/negative/high-altitude eviction and exact return fingerprint
+PASS natural stream distance=3 limit=441 positive/negative/high-altitude eviction and exact return fingerprint
+PASS exact boundary geometry/AO unchanged across neighbour load and eviction; redundant transfers avoided
+PASS safe spawn and grounded settle, seed=0 position=449.5,172.01,1023.5
+PASS safe spawn and grounded settle, seed=18446744073709551615 position=0.5,93.01,0.5
+PASS safe spawn and grounded settle, seed=1234567890123456789 position=0.5,88.01,0.5
+PASS safe spawn and grounded settle, seed=569098877928066776 position=0.5,149.01,0.5
+LOD plan position=0.5,0.5 nodes=2733 bound=4096 PASS
+LOD plan position=4095,-1 nodes=2733 bound=4096 PASS
+LOD plan position=-1e+06,1e+06 nodes=2737 bound=4096 PASS
+LOD fingerprint key=-1,-1,0 value=9301593156987785675
+LOD fingerprint key=0,0,1 value=11805130135925111911
+LOD fingerprint key=-1,1,4 value=17486460656610192252
+LOD fingerprint key=0,0,8 value=18297349576707501284
+PASS conservative terrain horizon: hidden low tile rejected; distant summit and lateral view retained
+PASS LOD shared edge heights and packed normals, east/west and north/south, levels2..8, negative/positive tiles; outward skirt winding
+Original texture pixel fingerprint=17738599072251752477 bytes=221184
+PASS phase6 CPU: terrain diversity, 54 original 32px textures, LOD budgets, million-metre position precision, legacy-independent physics

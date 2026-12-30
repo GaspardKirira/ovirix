@@ -1,0 +1,41 @@
+{
+  "seed_argument": "424242",
+  "route": "curved-rebased",
+  "apk_sha256": "6dac2226bc7f73c38a2b32c054b8c0b425dc4b55ad254af440971fcdfe10d9d7",
+  "wall_seconds": 183.3692241989993,
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.011,
+      "pss_kib": 128798,
+      "thermal_status": 1
+    },
+    {
+      "elapsed_s": 32.864,
+      "pss_kib": 327199,
+      "thermal_status": 1
+    },
+    {
+      "elapsed_s": 63.742,
+      "pss_kib": 369642,
+      "thermal_status": 1
+    },
+    {
+      "elapsed_s": 94.721,
+      "pss_kib": 400804,
+      "thermal_status": 1
+    },
+    {
+      "elapsed_s": 125.694,
+      "pss_kib": 393820,
+      "thermal_status": 1
+    },
+    {
+      "elapsed_s": 162.941,
+      "pss_kib": 206546,
+      "thermal_status": 1
+    }
+  ],
+  "lifecycle_completed": true,
+  "captured": true,
+  "checkpoints": []
+}

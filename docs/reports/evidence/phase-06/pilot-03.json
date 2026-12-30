@@ -1,0 +1,39 @@
+{
+  "scenario": "stationary diagnostic, not prolonged exploration",
+  "seed": "999",
+  "position": null,
+  "look": "0.85,0.1",
+  "duration": 90,
+  "pid": "10716",
+  "apk_sha256": "8b6a7db92405046cc450f9f089c741f2aa3c10d73a57ccbb212b0ab77d2a7496",
+  "memory": [
+    {
+      "elapsed": 15.47,
+      "pss_kib": 223384
+    },
+    {
+      "elapsed": 30.73,
+      "pss_kib": 351540
+    },
+    {
+      "elapsed": 46.01,
+      "pss_kib": 509250
+    },
+    {
+      "elapsed": 61.31,
+      "pss_kib": 509194
+    },
+    {
+      "elapsed": 76.58,
+      "pss_kib": 509194
+    },
+    {
+      "elapsed": 90.25,
+      "pss_kib": 437497
+    }
+  ],
+  "fps_windows": 91,
+  "fps_mean": 59.924065934065936,
+  "fps_min": 54.1,
+  "fps_min_last_30_windows": 59.95
+}

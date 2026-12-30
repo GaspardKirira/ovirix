@@ -37,6 +37,22 @@ class Device:
     def require_foreground(self):
         self.check(self.foreground(),'Ovirix foreground required before touch injection')
 
+    def require_available_test_window(self):
+        # A new case must not take the phone away from an unrelated app.
+        # Force-stopping our previous case legitimately returns to Home.
+        for _ in range(3):
+            activities=self.run('shell','dumpsys','activity','activities',record=False)
+            top='\n'.join(line for line in activities.splitlines() if 'topResumedActivity=' in line)
+            home=self.run('shell','cmd','package','resolve-activity','--brief','-a',
+                          'android.intent.action.MAIN','-c','android.intent.category.HOME',record=False)
+            home_components=[line.strip() for line in home.splitlines() if '/' in line and ' ' not in line.strip()]
+            launcher=home_components[-1].split('/',1)[0]+'/' if home_components else None
+            if COMPONENT in top or (launcher and launcher in top):
+                self.check(True,'Prelaunch window is Ovirix or the idle launcher')
+                return
+            time.sleep(2)
+        raise RuntimeError('Phone unavailable for a new Ovirix case; no launch or external gestures sent')
+
     def run(self,*parts,record=True,timeout=60):
         forwarded=['shell',shlex.join(parts[1:])] if parts[0]=='shell' else list(parts)
         command=self.base+forwarded
@@ -62,13 +78,17 @@ class Device:
         raise RuntimeError('Missing log: '+message)
 
     def launch(self,*flags):
+        self.require_available_test_window()
         result=self.run('shell','am','start','-W',*flags,'-n',COMPONENT)
         self.check('Status: ok' in result and 'Error:' not in result,'am start successful')
 
     def install(self,*launch_flags):
         self.check(self.run('get-state').strip()=='device','ADB authorized')
         self.check(self.run('shell','getprop','ro.product.model').strip()=='Pixel 6 Pro','Pixel 6 Pro selected')
-        self.run('shell','input','keyevent','KEYCODE_WAKEUP');self.run('shell','wm','dismiss-keyguard')
+        self.require_available_test_window()
+        self.run('shell','input','keyevent','KEYCODE_WAKEUP')
+        # Do not dismiss a lock screen. The owner configured Stay Awake;
+        # a secure lock must be resolved by the owner, never bypassed here.
         self.check('Success' in self.run('install','-r',str(ROOT/'app/build/outputs/apk/debug/app-debug.apk')),'APK installed')
         time.sleep(2)
         self.run('shell','am','force-stop',PACKAGE)

@@ -1,0 +1,9 @@
+{
+  "bytes": 320734,
+  "sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "apk_path": "app/build/outputs/apk/debug/app-debug.apk",
+  "archive_path": "build/artifacts/ovirix-phase06-pacing32-candidate.apk",
+  "device_validation": "NOT TESTED; new32Hz presentation candidate after thermal failure at40Hz",
+  "presentation_target_hz": 32,
+  "physics_hz": 120
+}

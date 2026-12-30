@@ -1,0 +1,70 @@
+--------- beginning of main
+12-30 00:45:34.214  5775  5775 I Ovirix  : Player: pos=2240.500,356.000,-639.500 yaw=-1.467 pitch=0.080 ground=1 jumps=0 landings=1 walls=0 steps=11124 move=0.00,0.00 run=0
+12-30 00:45:35.034  6138  6138 I Ovirix  : World bootstrap: chunks=27 fingerprint=8254874196294424936
+12-30 00:45:35.034  6138  6138 I Ovirix  : World: generator=3 seed=20261229 distance=2 resident_limit=225 spawn=1089.500,184.010,831.500
+12-30 00:45:35.034  6138  6138 I Ovirix  : Native application started
+12-30 00:45:35.034  6138  6138 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-30 00:45:35.042  6138  6138 I Ovirix  : Native application resumed
+12-30 00:45:35.061  6138  6138 I Ovirix  : Native window created: 3120x1440
+12-30 00:45:35.063  6138  6138 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-30 00:45:35.067  6138  6138 I Ovirix  : GL_VENDOR: ARM
+12-30 00:45:35.067  6138  6138 I Ovirix  : GL_RENDERER: Mali-G78
+12-30 00:45:35.067  6138  6138 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-30 00:45:35.067  6138  6138 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-30 00:45:35.067  6138  6138 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-30 00:45:35.067  6138  6138 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-30 00:45:35.067  6138  6138 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-30 00:45:35.068  6138  6138 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-30 00:45:35.068  6138  6138 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 00:45:35.069  6138  6138 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-30 00:45:35.069  6138  6138 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 00:45:35.069  6138  6138 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 00:45:35.069  6138  6138 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 00:45:35.076  6138  6138 I Ovirix  : GPU elapsed query supported: 1 (asynchronous, disjoint samples discarded)
+12-30 00:45:35.076  6138  6138 I Ovirix  : Terrain renderer ready: CPU=27; original 32x32 textures=54; mipmaps; sunlight; AO; atmosphere; LOD cap=4096
+12-30 00:45:35.076  6138  6138 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-30 00:45:35.076  6138  6138 I Ovirix  : Render surface dimensions: 3120x1440
+12-30 00:45:35.082  6138  6138 I Ovirix  : Terrain resolution: 1920x886; native controls: 3120x1440; presentation target=40Hz
+12-30 00:45:35.092  6138  6138 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-30 00:45:35.092  6138  6138 I Ovirix  : Native window resized: 3120x1440
+12-30 00:45:35.099  6138  6138 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-30 00:45:35.107  6138  6138 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-30 00:45:35.114  6138  6138 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-30 00:45:35.125  6138  6138 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-30 00:45:35.153  6138  6138 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-30 00:45:35.178  6138  6138 I Ovirix  : Player: pos=1089.500,184.002,831.500 yaw=0.000 pitch=0.000 ground=0 jumps=0 landings=0 walls=0 steps=3 move=0.00,0.00 run=0
+12-30 00:45:35.203  6138  6138 I Ovirix  : Physics event: jumps=0 landings=1 y=184.000 vy=0.000 grounded=1
+12-30 00:45:35.347  6138  6138 I Ovirix  : Frame presented: generation=1; frame=14; 3120x1440; reason=window redraw
+12-30 00:45:35.381  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=27 move=0.00,0.00 run=0
+12-30 00:45:35.603  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=54 move=0.00,0.00 run=0
+12-30 00:45:35.805  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=78 move=0.00,0.00 run=0
+12-30 00:45:36.005  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=102 move=0.00,0.00 run=0
+12-30 00:45:36.156  6138  6138 I Ovirix  : Perf: fps=40.00 frame_ms=25.006 tick_p95_ms=25.231 tick_max_ms=25.473 gen_ms=3.045 mesh_ms=0.012 upload_ms=0.050 resident=67 limit=225 gpu=66 drawn=15 generated=67 unloaded=0 center=68,51 uploads_total=112 presented_total=46 lod_nodes=46 lod_pending=1412 lod_drawn=14 lod_ms=10.677 gpu_bytes=19542048 cpu_pending=63 lod_occluded=0 render_ms=14.082 gpu_ms=2.720 swap_ms=0.642 lod_masked=1 lod_near_level=5
+12-30 00:45:36.206  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=126 move=0.00,0.00 run=0
+12-30 00:45:36.429  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=153 move=0.00,0.00 run=0
+12-30 00:45:36.492  6138  6138 I Ovirix  : Frame presented: generation=1; frame=60; 3120x1440; reason=tick
+12-30 00:45:36.654  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=180 move=0.00,0.00 run=0
+12-30 00:45:36.881  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=207 move=0.00,0.00 run=0
+12-30 00:45:37.089  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=231 move=0.00,0.00 run=0
+12-30 00:45:37.156  6138  6138 I Ovirix  : Perf: fps=40.00 frame_ms=25.021 tick_p95_ms=25.580 tick_max_ms=32.587 gen_ms=2.945 mesh_ms=0.013 upload_ms=0.053 resident=107 limit=225 gpu=106 drawn=25 generated=107 unloaded=0 center=68,51 uploads_total=192 presented_total=86 lod_nodes=86 lod_pending=1372 lod_drawn=24 lod_ms=4.472 gpu_bytes=26925184 cpu_pending=23 lod_occluded=0 render_ms=8.811 gpu_ms=2.999 swap_ms=0.732 lod_masked=8 lod_near_level=0
+12-30 00:45:37.308  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=258 move=0.00,0.00 run=0
+12-30 00:45:37.532  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=285 move=0.00,0.00 run=0
+12-30 00:45:37.730  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=309 move=0.00,0.00 run=0
+12-30 00:45:37.953  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=336 move=0.00,0.00 run=0
+12-30 00:45:37.993  6138  6138 I Ovirix  : Frame presented: generation=1; frame=120; 3120x1440; reason=tick
+12-30 00:45:38.153  6138  6138 I Ovirix  : Perf: fps=40.00 frame_ms=25.026 tick_p95_ms=25.299 tick_max_ms=35.784 gen_ms=2.113 mesh_ms=7.201 upload_ms=0.080 resident=130 limit=225 gpu=130 drawn=30 generated=130 unloaded=0 center=68,51 uploads_total=256 presented_total=126 lod_nodes=126 lod_pending=1332 lod_drawn=36 lod_ms=8.249 gpu_bytes=31245632 cpu_pending=0 lod_occluded=0 render_ms=15.519 gpu_ms=3.442 swap_ms=1.218 lod_masked=14 lod_near_level=0
+12-30 00:45:38.153  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=360 move=0.00,0.00 run=0
+12-30 00:45:38.378  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=387 move=0.00,0.00 run=0
+12-30 00:45:38.603  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=414 move=0.00,0.00 run=0
+12-30 00:45:38.828  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=441 move=0.00,0.00 run=0
+12-30 00:45:39.028  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=465 move=0.00,0.00 run=0
+12-30 00:45:39.166  6138  6138 I Ovirix  : Perf: fps=39.49 frame_ms=37.870 tick_p95_ms=27.187 tick_max_ms=37.870 gen_ms=2.113 mesh_ms=7.201 upload_ms=0.080 resident=130 limit=225 gpu=130 drawn=30 generated=130 unloaded=0 center=68,51 uploads_total=296 presented_total=166 lod_nodes=166 lod_pending=1292 lod_drawn=43 lod_ms=31.430 gpu_bytes=35814848 cpu_pending=0 lod_occluded=0 render_ms=36.991 gpu_ms=3.086 swap_ms=0.793 lod_masked=14 lod_near_level=0
+12-30 00:45:39.228  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=489 move=0.00,0.00 run=0
+12-30 00:45:39.428  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=513 move=0.00,0.00 run=0
+12-30 00:45:39.493  6138  6138 I Ovirix  : Frame presented: generation=1; frame=180; 3120x1440; reason=tick
+12-30 00:45:39.628  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=537 move=0.00,0.00 run=0
+12-30 00:45:39.853  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=564 move=0.00,0.00 run=0
+12-30 00:45:40.053  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=588 move=0.00,0.00 run=0
+12-30 00:45:40.178  6138  6138 I Ovirix  : Perf: fps=40.51 frame_ms=24.983 tick_p95_ms=25.066 tick_max_ms=31.811 gen_ms=2.113 mesh_ms=7.201 upload_ms=0.080 resident=130 limit=225 gpu=130 drawn=30 generated=130 unloaded=0 center=68,51 uploads_total=337 presented_total=207 lod_nodes=207 lod_pending=1251 lod_drawn=43 lod_ms=6.806 gpu_bytes=41191072 cpu_pending=0 lod_occluded=0 render_ms=13.237 gpu_ms=2.954 swap_ms=1.134 lod_masked=14 lod_near_level=0
+12-30 00:45:40.263  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=613 move=0.00,0.00 run=0
+12-30 00:45:40.478  6138  6138 I Ovirix  : Player: pos=1089.500,184.000,831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=639 move=0.00,0.00 run=0

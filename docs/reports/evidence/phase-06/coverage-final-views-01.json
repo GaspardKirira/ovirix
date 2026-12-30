@@ -1,0 +1,295 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "scenes": [
+    {
+      "name": "plain",
+      "seed": "999",
+      "requested_position": null,
+      "requested_views": "1.50:0.07,-1.5:-0.04",
+      "actual_views": [
+        "index=1; pos=0.5,116.0,0.5; yaw=1.454; pitch=0.07",
+        "index=2; pos=0.5,116.0,0.5; yaw=-1.488; pitch=-0.04"
+      ],
+      "pictures": [
+        "coverage-final-views-01-plain-1.png",
+        "coverage-final-views-01-plain-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 40.0,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 11.998,
+          "sample_windows": 6
+        },
+        {
+          "view": 2,
+          "fps_min": 40.0,
+          "fps_mean": 40.00142857142857,
+          "gpu_ms_max": 14.321,
+          "sample_windows": 7
+        }
+      ]
+    },
+    {
+      "name": "cliff",
+      "seed": "424242",
+      "requested_position": null,
+      "requested_views": "0.51:0.50,1.2:0.25",
+      "actual_views": [
+        "index=1; pos=-575.5,190.0,-831.5; yaw=0.524; pitch=0.492",
+        "index=2; pos=-575.5,190.0,-831.5; yaw=1.191; pitch=0.25"
+      ],
+      "pictures": [
+        "coverage-final-views-01-cliff-1.png",
+        "coverage-final-views-01-cliff-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 39.99,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 20.873,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 39.99,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 18.428,
+          "sample_windows": 7
+        }
+      ]
+    },
+    {
+      "name": "summit",
+      "seed": "999",
+      "requested_position": "1504.5,544.01,-95.5",
+      "requested_views": "-1.6:-0.1,0.70:0.03",
+      "actual_views": [
+        "index=1; pos=1504.5,544.0,-95.5; yaw=-1.499; pitch=-0.1",
+        "index=2; pos=1504.5,544.0,-95.5; yaw=0.692; pitch=0.03"
+      ],
+      "pictures": [
+        "coverage-final-views-01-summit-1.png",
+        "coverage-final-views-01-summit-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 40.0,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 11.08,
+          "sample_windows": 6
+        },
+        {
+          "view": 2,
+          "fps_min": 39.99,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 12.951,
+          "sample_windows": 7
+        }
+      ]
+    },
+    {
+      "name": "snow",
+      "seed": "999",
+      "requested_position": "2240.5,754.01,-639.5",
+      "requested_views": "0.66:0.02,-1.8:-0.15",
+      "actual_views": [
+        "index=1; pos=2240.5,754.0,-639.5; yaw=0.652; pitch=0.02",
+        "index=2; pos=2240.5,754.0,-639.5; yaw=-1.793; pitch=-0.15"
+      ],
+      "pictures": [
+        "coverage-final-views-01-snow-1.png",
+        "coverage-final-views-01-snow-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 39.99,
+          "fps_mean": 39.99714285714286,
+          "gpu_ms_max": 11.691,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 39.99,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 12.446,
+          "sample_windows": 7
+        }
+      ]
+    },
+    {
+      "name": "ice",
+      "seed": "999",
+      "requested_position": "3840.5,567.01,-1599.5",
+      "requested_views": "-0.7:-0.2,1.1:-0.12",
+      "actual_views": [
+        "index=1; pos=3840.5,567.0,-1599.5; yaw=-0.689; pitch=-0.2",
+        "index=2; pos=3840.5,567.0,-1599.5; yaw=1.087; pitch=-0.12"
+      ],
+      "pictures": [
+        "coverage-final-views-01-ice-1.png",
+        "coverage-final-views-01-ice-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 39.99,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 17.636,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 40.0,
+          "fps_mean": 40.00142857142857,
+          "gpu_ms_max": 16.772,
+          "sample_windows": 7
+        }
+      ]
+    },
+    {
+      "name": "beach",
+      "seed": "999",
+      "requested_position": "-63.5,68.01,-191.5",
+      "requested_views": "1.5:0.08,0.2:-0.1",
+      "actual_views": [
+        "index=1; pos=-63.5,68.0,-191.5; yaw=1.49; pitch=0.08",
+        "index=2; pos=-63.5,68.0,-191.5; yaw=0.136; pitch=-0.1"
+      ],
+      "pictures": [
+        "coverage-final-views-01-beach-1.png",
+        "coverage-final-views-01-beach-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 40.0,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 9.995,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 40.0,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 7.395,
+          "sample_windows": 7
+        }
+      ]
+    },
+    {
+      "name": "canyon",
+      "seed": "999",
+      "requested_position": "704.5,123.01,-415.5",
+      "requested_views": "0.8:0.2,-0.8:0.2",
+      "actual_views": [
+        "index=1; pos=704.5,123.0,-415.5; yaw=0.787; pitch=0.2",
+        "index=2; pos=704.5,123.0,-415.5; yaw=-0.702; pitch=0.2"
+      ],
+      "pictures": [
+        "coverage-final-views-01-canyon-1.png",
+        "coverage-final-views-01-canyon-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 39.98,
+          "fps_mean": 39.99857142857143,
+          "gpu_ms_max": 11.873,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 39.99,
+          "fps_mean": 40.001666666666665,
+          "gpu_ms_max": 6.114,
+          "sample_windows": 6
+        }
+      ]
+    },
+    {
+      "name": "cave",
+      "seed": "999",
+      "requested_position": "2240.5,356.01,-639.5",
+      "requested_views": "0:0.12,1.57:0.05,-1.57:0.08,0:0.7",
+      "actual_views": [
+        "index=1; pos=2240.5,356.0,-639.5; yaw=0.0; pitch=0.109",
+        "index=2; pos=2240.5,356.0,-639.5; yaw=1.484; pitch=0.05",
+        "index=3; pos=2240.5,356.0,-639.5; yaw=-1.467; pitch=0.08",
+        "index=4; pos=2240.5,356.0,-639.5; yaw=-0.007; pitch=0.7"
+      ],
+      "pictures": [
+        "coverage-final-views-01-cave-1.png",
+        "coverage-final-views-01-cave-2.png",
+        "coverage-final-views-01-cave-3.png",
+        "coverage-final-views-01-cave-4.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 40.0,
+          "fps_mean": 40.00142857142857,
+          "gpu_ms_max": 17.025,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 39.99,
+          "fps_mean": 40.00142857142857,
+          "gpu_ms_max": 15.533,
+          "sample_windows": 7
+        },
+        {
+          "view": 3,
+          "fps_min": 39.93,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 17.257,
+          "sample_windows": 7
+        },
+        {
+          "view": 4,
+          "fps_min": 40.0,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 20.368,
+          "sample_windows": 7
+        }
+      ]
+    },
+    {
+      "name": "highland",
+      "seed": "20261229",
+      "requested_position": null,
+      "requested_views": "-0.43:0.5,1.0:0.15",
+      "actual_views": [
+        "index=1; pos=1089.5,184.0,831.5; yaw=-0.43; pitch=0.492",
+        "index=2; pos=1089.5,184.0,831.5; yaw=0.988; pitch=0.15"
+      ],
+      "pictures": [
+        "coverage-final-views-01-highland-1.png",
+        "coverage-final-views-01-highland-2.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 39.98,
+          "fps_mean": 39.99571428571428,
+          "gpu_ms_max": 17.274,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 39.99,
+          "fps_mean": 39.99857142857143,
+          "gpu_ms_max": 12.694,
+          "sample_windows": 7
+        }
+      ]
+    }
+  ],
+  "all_settled_views_at_least_30_fps": true
+}

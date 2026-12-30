@@ -9,6 +9,7 @@ if (localFile.exists()) {
 }
 def existingNdk = providers.environmentVariable('ANDROID_NDK_HOME').orNull ?:
         localConfig.getProperty('ovirix.ndk.dir')
+def nativeJobs = providers.environmentVariable('CMAKE_BUILD_PARALLEL_LEVEL').orElse('2').get()
 
 android {
     // This module contains C++ only; do not add Kotlin tasks or stdlib to the APK.
@@ -33,7 +34,8 @@ android {
         externalNativeBuild {
             cmake {
                 arguments '-DANDROID_STL=c++_static',
-                        '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON'
+                        '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON',
+                        "-DOVIRIX_BUILD_JOBS=${nativeJobs}"
                 targets 'ovirix'
             }
         }

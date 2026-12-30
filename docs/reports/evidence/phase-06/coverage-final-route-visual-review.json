@@ -1,0 +1,16 @@
+{
+  "scope": "Actual route screenshots opened; technical review, owner artistic/touch approval NOT TESTED",
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "images": [
+    {
+      "picture": "coverage-final-cavern-walk-02-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Sol et marches basaltiques détaillés, plafond et galerie volumétrique présents, pas de ciel parasite observé."
+    },
+    {
+      "picture": "coverage-final-cavern-walk-02-resumed.png",
+      "technical_visual_check": "passed",
+      "observations": "Même cadrage après trois reprises : couverture opaque continue pendant raffinement progressif du cache GPU ; détails lointains encore simplifiés au moment de cette capture, pas de trou observé."
+    }
+  ]
+}

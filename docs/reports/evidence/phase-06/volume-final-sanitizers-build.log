@@ -1,0 +1,25 @@
+[0/1] Re-running CMake...
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/softadastra/gk/ovirix/build/host-sanitized
+[1/18] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/world_generator.cpp.o
+[2/18] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/voxel_world.cpp.o
+[3/18] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/natural_terrain.cpp.o
+[4/18] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/terrain_lod.cpp.o
+[5/18] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/terrain_volume.cpp.o
+[6/18] Building CXX object CMakeFiles/core_tests.dir/tests/core_tests.cpp.o
+[7/18] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/world_stream.cpp.o
+[8/18] Linking CXX static library libovirix_core.a
+[9/18] Linking CXX executable core_tests
+[10/18] Building CXX object CMakeFiles/simulate_terrain_route.dir/tools/simulate_terrain_route.cpp.o
+[11/18] Building CXX object CMakeFiles/terrain_tests.dir/tests/terrain_tests.cpp.o
+[12/18] Building CXX object CMakeFiles/check_terrain_trace.dir/tools/check_terrain_trace.cpp.o
+[13/18] Linking CXX executable export_terrain_textures
+[14/18] Linking CXX executable terrain_tests
+[15/18] Linking CXX executable simulate_terrain_route
+[16/18] Linking CXX executable check_terrain_trace
+[17/18] Building CXX object CMakeFiles/terrain_qualifier.dir/tools/terrain_qualifier.cpp.o
+[18/18] Linking CXX executable terrain_qualifier

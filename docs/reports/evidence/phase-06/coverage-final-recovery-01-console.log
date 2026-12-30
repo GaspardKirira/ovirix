@@ -1,0 +1,16 @@
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 3 waiting
+coverage-final-recovery-01 thermal_status 2 waiting
+coverage-final-recovery-01 thermal_status 2 waiting
+coverage-final-recovery-01 thermal_status 2 waiting
+coverage-final-recovery-01 thermal_status 2 waiting
+Traceback (most recent call last):
+  File "/home/softadastra/gk/ovirix/scripts/wait_device_cooldown.py", line 53, in <module>
+    result['status'] = 'ready' if consecutive >= 2 else 'waiting'
+KeyboardInterrupt

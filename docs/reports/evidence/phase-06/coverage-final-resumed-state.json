@@ -1,0 +1,10 @@
+{
+  "pid": 97388,
+  "status": "failed_or_interrupted",
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "completed_cases": [],
+  "started_epoch": 1798587015.3513496,
+  "thermal_policy": "Start <=1 on two samples 60s apart; stop route at >=3, preserve raw failures.",
+  "error": "KeyboardInterrupt: ",
+  "finished_epoch": 1798587653.1787477
+}

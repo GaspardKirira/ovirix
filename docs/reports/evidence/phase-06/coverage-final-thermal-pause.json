@@ -1,0 +1,7 @@
+{
+  "epoch": 1798586866.829362,
+  "reason": "Thermal status 3; current VIRTUAL-SKIN 45.570957 C. Pause Ovirix load for cooling, no phone protection/settings changed.",
+  "owned_driver_pid": 93597,
+  "owned_job_pid": 95445,
+  "qualification_not_claimed": true
+}

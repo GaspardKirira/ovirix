@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "pid": 102092,
+  "cwd": "/home/softadastra/gk/ovirix",
+  "command": [
+    "python3",
+    "scripts/qualify_terrain_walk.py",
+    "--adb",
+    "/home/softadastra/Android/Sdk/platform-tools/adb",
+    "--serial",
+    "21251FDEE003KB",
+    "--label",
+    "coverage-final-cavern-walk-02",
+    "--seed",
+    "999",
+    "--seconds",
+    "150",
+    "--postwait",
+    "90",
+    "--position",
+    "2240.5,356.01,-639.5",
+    "--look",
+    "1.484,0.05",
+    "--lifecycle"
+  ],
+  "timeout_seconds": 700,
+  "started_epoch": 1798587744.32003,
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "owned_child_process_group": 102093,
+  "exit_code": 0,
+  "finished_epoch": 1798588050.537208
+}

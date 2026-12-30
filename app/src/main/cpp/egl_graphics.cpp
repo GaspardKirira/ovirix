@@ -2,6 +2,7 @@
 
 #include <android/log.h>
 #include <string_view>
+#include <chrono>
 
 namespace ovirix {
 
@@ -145,11 +146,13 @@ DrawResult EglGraphics::draw(const char* reason,const World& world,const Player&
         if(renderer_.context_lost()){context_lost_=true;return DrawResult::context_lost;}
         return DrawResult::failed;
     }
+    const auto swap_start=std::chrono::steady_clock::now();
     if (eglSwapBuffers(display_, surface_) != EGL_TRUE) {
         const EGLint error = report_egl("eglSwapBuffers");
         return error == EGL_CONTEXT_LOST ? DrawResult::context_lost :
                 error == EGL_BAD_SURFACE || error == EGL_BAD_NATIVE_WINDOW ? DrawResult::surface_lost : DrawResult::failed;
     }
+    swap_ms_=std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-swap_start).count();
     ++frames_;
     if(frames_%60==0 || std::string_view(reason)!="tick") __android_log_print(ANDROID_LOG_INFO, "Ovirix", "Frame presented: generation=%u; frame=%u; %dx%d; reason=%s",
             generation_, frames_, width, height, reason);

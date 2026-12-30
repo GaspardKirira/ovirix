@@ -1,0 +1,38 @@
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: Prelaunch window is Ovirix or the idle launcher
+PASS: APK installed
+PASS: Prelaunch window is Ovirix or the idle launcher
+PASS: am start successful
+PASS: native process active: 4958
+PASS: C++20 retained
+PASS: Input-only test APK installed
+logfix-regression-01 {'elapsed_s': 2.011, 'pss_kib': 128798, 'thermal_status': 1} 12-30 04:59:16.496  5141  5141 I Ovirix  : Perf: fps=30.98 frame_ms=31.706 tick_p95_ms=31.706 tick_max_ms=31.760 gen_ms=0.545 mesh_ms=2.253 upload_ms=0.075 resident=59 limit=225 gpu=58 drawn=11 generated=59 unloaded=0 center=-36,-52 uploads_total=95 presented_total=37 lod_nodes=37 lod_pending=1405 lod_drawn=16 lod_ms=9.680 gpu_bytes=20058160 cpu_pending=77 lod_occluded=0 render_ms=14.896 gpu_ms=2.061 swap_ms=0.513 lod_masked=1 lod_near_level=7 draw_calls=30 volume_active=0 volume_gen_ms=0.000 volume_upload_ms=0.000 12-30 04:59:16.622  5141  5141 I Ovirix  : Player: pos=-575.500,190.000,-831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=135 move=0.00,0.00 run=0
+logfix-regression-01 {'elapsed_s': 32.864, 'pss_kib': 327199, 'thermal_status': 1} 12-30 04:59:47.026  5141  5141 I Ovirix  : Perf: fps=32.00 frame_ms=31.226 tick_p95_ms=31.466 tick_max_ms=31.735 gen_ms=1.034 mesh_ms=4.003 upload_ms=0.087 resident=136 limit=225 gpu=136 drawn=26 generated=136 unloaded=0 center=-36,-52 uploads_total=1150 presented_total=1014 lod_nodes=1014 lod_pending=428 lod_drawn=183 lod_ms=10.044 gpu_bytes=193388472 cpu_pending=0 lod_occluded=86 render_ms=16.402 gpu_ms=7.654 swap_ms=0.557 lod_masked=11 lod_near_level=0 draw_calls=212 volume_active=0 volume_gen_ms=0.000 volume_upload_ms=0.000 12-30 04:59:47.464  5141  5141 I Ovirix  : Player: pos=-575.500,190.000,-831.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=1 walls=0 steps=3836 move=0.00,0.00 run=0
+logfix-regression-01 {'elapsed_s': 63.742, 'pss_kib': 369642, 'thermal_status': 1} 12-30 05:00:17.620  5141  5141 I Ovirix  : Perf: fps=32.00 frame_ms=31.293 tick_p95_ms=31.341 tick_max_ms=31.480 gen_ms=0.616 mesh_ms=4.545 upload_ms=0.112 resident=135 limit=225 gpu=135 drawn=33 generated=166 unloaded=31 center=-36,-53 uploads_total=1615 presented_total=1993 lod_nodes=1441 lod_pending=0 lod_drawn=183 lod_ms=3.638 gpu_bytes=226735376 cpu_pending=0 lod_occluded=168 render_ms=14.065 gpu_ms=9.509 swap_ms=1.880 lod_masked=12 lod_near_level=0 draw_calls=219 volume_active=0 volume_gen_ms=0.000 volume_upload_ms=0.000 12-30 05:00:18.308  5141  5141 I Ovirix  : Player: pos=-574.541,187.369,-844.343 yaw=0.168 pitch=0.000 ground=0 jumps=3 landings=3 walls=43 steps=7537 move=-0.00,1.00 run=1
+logfix-regression-01 {'elapsed_s': 94.721, 'pss_kib': 400804, 'thermal_status': 1} 12-30 05:00:49.276  5141  5141 I Ovirix  : Perf: fps=32.00 frame_ms=31.281 tick_p95_ms=31.445 tick_max_ms=31.560 gen_ms=1.365 mesh_ms=3.159 upload_ms=0.152 resident=151 limit=225 gpu=151 drawn=22 generated=397 unloaded=246 center=-32,-56 uploads_total=2062 presented_total=3006 lod_nodes=1493 lod_pending=0 lod_drawn=164 lod_ms=8.587 gpu_bytes=234714144 cpu_pending=0 lod_occluded=174 render_ms=11.864 gpu_ms=7.610 swap_ms=1.281 lod_masked=9 lod_near_level=0 draw_calls=189 volume_active=0 volume_gen_ms=0.000 volume_upload_ms=0.000 12-30 05:00:49.370  5141  5141 I Ovirix  : Player: pos=-497.310,200.029,-888.734 yaw=1.947 pitch=0.000 ground=0 jumps=30 landings=30 walls=1986 steps=11265 move=-0.00,1.00 run=1
+logfix-regression-01 {'elapsed_s': 125.694, 'pss_kib': 393820, 'thermal_status': 1} 12-30 05:01:19.776  5141  5141 I Ovirix  : Perf: fps=32.02 frame_ms=31.254 tick_p95_ms=31.518 tick_max_ms=31.757 gen_ms=2.777 mesh_ms=3.034 upload_ms=0.061 resident=165 limit=225 gpu=165 drawn=23 generated=530 unloaded=365 center=-32,-55 uploads_total=2247 presented_total=3982 lod_nodes=1497 lod_pending=0 lod_drawn=169 lod_ms=7.991 gpu_bytes=236228584 cpu_pending=0 lod_occluded=174 render_ms=13.867 gpu_ms=12.868 swap_ms=1.701 lod_masked=9 lod_near_level=0 draw_calls=195 volume_active=0 volume_gen_ms=0.000 volume_upload_ms=0.000 12-30 05:01:20.214  5141  5141 I Ovirix  : Player: pos=-503.671,212.000,-865.786 yaw=-2.527 pitch=0.000 ground=1 jumps=55 landings=61 walls=8222 steps=14966 move=-0.00,1.00 run=1
+PASS: PNG captured: logfix-regression-01-end.png
+PASS: Ovirix foreground required before touch injection
+PASS: cycle 1: no suspended frames
+PASS: Prelaunch window is Ovirix or the idle launcher
+PASS: am start successful
+PASS: cycle 1: process retained
+PASS: Ovirix foreground required before touch injection
+PASS: cycle 2: no suspended frames
+PASS: Prelaunch window is Ovirix or the idle launcher
+PASS: am start successful
+PASS: cycle 2: process retained
+PASS: Ovirix foreground required before touch injection
+PASS: cycle 3: no suspended frames
+PASS: Prelaunch window is Ovirix or the idle launcher
+PASS: am start successful
+PASS: cycle 3: process retained
+PASS: PNG captured: logfix-regression-01-resumed.png
+logfix-regression-01 {'elapsed_s': 162.941, 'pss_kib': 206546, 'thermal_status': 1} 12-30 05:01:57.100  5141  5141 I Ovirix  : Perf: fps=32.02 frame_ms=31.239 tick_p95_ms=31.458 tick_max_ms=31.777 gen_ms=1.346 mesh_ms=5.254 upload_ms=0.082 resident=140 limit=225 gpu=128 drawn=20 generated=812 unloaded=672 center=-37,-52 uploads_total=3054 presented_total=4997 lod_nodes=70 lod_pending=1404 lod_drawn=21 lod_ms=12.284 gpu_bytes=30106848 cpu_pending=0 lod_occluded=7 render_ms=24.444 gpu_ms=2.095 swap_ms=0.935 lod_masked=4 lod_near_level=1 draw_calls=44 volume_active=0 volume_gen_ms=0.000 volume_upload_ms=0.000 12-30 05:01:57.506  5141  5141 I Ovirix  : Player: pos=-591.692,196.000,-830.697 yaw=-1.347 pitch=0.000 ground=1 jumps=70 landings=91 walls=9611 steps=18703 move=0.00,0.00 run=0
+PASS: Instrumentation reports completed exploration
+PASS: Completed real-input exploration marker retained
+PASS: No application/graphics errors during route
+PASS: No crash/ANR in exit history
+PASS: route evidence collected; analyze actual motion and FPS intervals separately
+Ovirix qualification job: completed exit: 0

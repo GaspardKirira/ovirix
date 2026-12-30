@@ -1,0 +1,104 @@
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: APK installed
+PASS: am start successful
+PASS: native process active: 13596
+PASS: C++20 retained
+PASS: Panorama test APK installed
+Scene plain thermal_status 1
+Scene plain thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-plain-1.png
+Captured volume-final-views-01-plain 1
+Scene plain thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-plain-2.png
+Captured volume-final-views-01-plain 2
+PASS: Panorama completed: plain
+PASS: All requested viewpoints captured: plain
+PASS: No application/graphics/pose error: plain
+PASS: No fatal crash: plain
+Scene cliff thermal_status 1
+Scene cliff thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-cliff-1.png
+Captured volume-final-views-01-cliff 1
+Scene cliff thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-cliff-2.png
+Captured volume-final-views-01-cliff 2
+PASS: Panorama completed: cliff
+PASS: All requested viewpoints captured: cliff
+PASS: No application/graphics/pose error: cliff
+PASS: No fatal crash: cliff
+Scene summit thermal_status 1
+Scene summit thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-summit-1.png
+Captured volume-final-views-01-summit 1
+Scene summit thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-summit-2.png
+Captured volume-final-views-01-summit 2
+PASS: Panorama completed: summit
+PASS: All requested viewpoints captured: summit
+PASS: No application/graphics/pose error: summit
+PASS: No fatal crash: summit
+Scene snow thermal_status 1
+Scene snow thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-snow-1.png
+Captured volume-final-views-01-snow 1
+Scene snow thermal_status 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-snow-2.png
+Captured volume-final-views-01-snow 2
+PASS: Panorama completed: snow
+PASS: All requested viewpoints captured: snow
+PASS: No application/graphics/pose error: snow
+PASS: No fatal crash: snow
+Scene ice thermal_status 2
+Scene ice thermal_status 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-ice-1.png
+Captured volume-final-views-01-ice 1
+Scene ice thermal_status 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-ice-2.png
+Captured volume-final-views-01-ice 2
+PASS: Panorama completed: ice
+PASS: All requested viewpoints captured: ice
+PASS: No application/graphics/pose error: ice
+PASS: No fatal crash: ice
+Scene beach thermal_status 2
+Scene beach thermal_status 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-beach-1.png
+Captured volume-final-views-01-beach 1
+Scene beach thermal_status 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-beach-2.png
+Captured volume-final-views-01-beach 2
+PASS: Panorama completed: beach
+PASS: All requested viewpoints captured: beach
+PASS: No application/graphics/pose error: beach
+PASS: No fatal crash: beach
+Scene canyon thermal_status 2
+Scene canyon thermal_status 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-canyon-1.png
+Captured volume-final-views-01-canyon 1
+Scene canyon thermal_status 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-canyon-2.png
+Captured volume-final-views-01-canyon 2
+PASS: Panorama completed: canyon
+PASS: All requested viewpoints captured: canyon
+PASS: No application/graphics/pose error: canyon
+PASS: No fatal crash: canyon
+Scene cave thermal_status 2
+Scene cave thermal_status 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: volume-final-views-01-cave-1.png
+Captured volume-final-views-01-cave 1
+Scene cave thermal_status 2

@@ -1,0 +1,44 @@
+{
+  "stage": "technical checks passed; owner visual review pending",
+  "apk_sha256": "6dac2226bc7f73c38a2b32c054b8c0b425dc4b55ad254af440971fcdfe10d9d7",
+  "thermal_checkpoints": [
+    {
+      "name": "initial",
+      "status": 1
+    },
+    {
+      "name": "after-offline",
+      "status": 1
+    },
+    {
+      "name": "after-destruction",
+      "status": 1
+    },
+    {
+      "name": "ready",
+      "status": 1
+    }
+  ],
+  "owner_preferences_initial": {
+    "stay_on_while_plugged_in": "15",
+    "screen_brightness_mode": "0",
+    "screen_brightness": "20"
+  },
+  "airplane_initial": "0",
+  "airplane_restore_required": false,
+  "offline_completed": true,
+  "airplane_restored": true,
+  "normal_destruction_completed": true,
+  "normal_random_seed": "107238363176937397",
+  "final_pid": "9852",
+  "launcher": "com.gaspardkirira.ovirix/android.app.NativeActivity",
+  "final_airplane_state": "0",
+  "diagnostics_enabled": false,
+  "ready_screenshot": "logfix-handoff-01-ready.png",
+  "owner_preferences_final": {
+    "stay_on_while_plugged_in": "15",
+    "screen_brightness_mode": "0",
+    "screen_brightness": "20"
+  },
+  "owner_preferences_preserved": true
+}

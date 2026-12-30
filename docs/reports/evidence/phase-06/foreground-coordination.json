@@ -1,0 +1,7 @@
+{
+  "read_only": true,
+  "foreground_classification": "other-window",
+  "wakefulness": "Dozing",
+  "other_application_identity_redacted": true,
+  "no_input_sent": true
+}

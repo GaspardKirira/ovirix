@@ -1,0 +1,18 @@
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: APK installed
+PASS: am start successful
+PASS: native process active: 1718
+PASS: C++20 retained
+raster-critical-01 {'elapsed': 15.35, 'pss_kib': 238559} 12-29 22:33:21.153  1718  1718 I Ovirix  : Perf: fps=40.00 frame_ms=25.013 tick_p95_ms=25.106 tick_max_ms=25.205 gen_ms=2.210 mesh_ms=3.372 upload_ms=0.254 resident=158 limit=225 gpu=158 drawn=22 generated=158 unloaded=0 center=92,-6 uploads_total=773 presented_total=615 lod_nodes=615 lod_pending=855 lod_drawn=125 lod_ms=11.308 gpu_bytes=104238280 cpu_pending=0 lod_occluded=0 render_ms=16.278 gpu_ms=5.256 swap_ms=0.891 lod_masked=17 lod_near_level=0
+raster-critical-01 {'elapsed': 30.65, 'pss_kib': 382107} 12-29 22:33:36.303  1718  1718 I Ovirix  : Perf: fps=40.00 frame_ms=25.017 tick_p95_ms=25.518 tick_max_ms=25.836 gen_ms=2.210 mesh_ms=3.372 upload_ms=0.254 resident=158 limit=225 gpu=158 drawn=22 generated=158 unloaded=0 center=92,-6 uploads_total=1379 presented_total=1221 lod_nodes=1221 lod_pending=249 lod_drawn=329 lod_ms=8.803 gpu_bytes=166788560 cpu_pending=0 lod_occluded=4 render_ms=15.767 gpu_ms=14.187 swap_ms=0.550 lod_masked=17 lod_near_level=0
+raster-critical-01 {'elapsed': 45.9, 'pss_kib': 411024} 12-29 22:33:51.503  1718  1718 I Ovirix  : Perf: fps=40.00 frame_ms=24.970 tick_p95_ms=25.279 tick_max_ms=25.318 gen_ms=2.210 mesh_ms=3.372 upload_ms=0.254 resident=158 limit=225 gpu=158 drawn=22 generated=158 unloaded=0 center=92,-6 uploads_total=1627 presented_total=1829 lod_nodes=1469 lod_pending=0 lod_drawn=348 lod_ms=7.473 gpu_bytes=186350800 cpu_pending=0 lod_occluded=29 render_ms=14.190 gpu_ms=14.463 swap_ms=1.110 lod_masked=17 lod_near_level=0
+raster-critical-01 {'elapsed': 61.2, 'pss_kib': 411036} 12-29 22:34:06.678  1718  1718 I Ovirix  : Perf: fps=40.00 frame_ms=25.008 tick_p95_ms=25.290 tick_max_ms=25.481 gen_ms=2.210 mesh_ms=3.372 upload_ms=0.254 resident=158 limit=225 gpu=158 drawn=22 generated=158 unloaded=0 center=92,-6 uploads_total=1627 presented_total=2436 lod_nodes=1469 lod_pending=0 lod_drawn=348 lod_ms=7.473 gpu_bytes=186350800 cpu_pending=0 lod_occluded=29 render_ms=15.231 gpu_ms=17.235 swap_ms=1.244 lod_masked=17 lod_near_level=0
+raster-critical-01 {'elapsed': 76.54, 'pss_kib': 376218} 12-29 22:34:21.903  1718  1718 I Ovirix  : Perf: fps=40.00 frame_ms=24.963 tick_p95_ms=25.433 tick_max_ms=25.507 gen_ms=2.210 mesh_ms=3.372 upload_ms=0.254 resident=158 limit=225 gpu=158 drawn=22 generated=158 unloaded=0 center=92,-6 uploads_total=1627 presented_total=3045 lod_nodes=1469 lod_pending=0 lod_drawn=348 lod_ms=7.473 gpu_bytes=186350800 cpu_pending=0 lod_occluded=29 render_ms=12.212 gpu_ms=15.108 swap_ms=0.937 lod_masked=17 lod_near_level=0
+raster-critical-01 {'elapsed': 90.28, 'pss_kib': 411066} 12-29 22:34:36.028  1718  1718 I Ovirix  : Perf: fps=40.00 frame_ms=24.975 tick_p95_ms=25.361 tick_max_ms=25.469 gen_ms=2.210 mesh_ms=3.372 upload_ms=0.254 resident=158 limit=225 gpu=158 drawn=22 generated=158 unloaded=0 center=92,-6 uploads_total=1627 presented_total=3610 lod_nodes=1469 lod_pending=0 lod_drawn=348 lod_ms=7.473 gpu_bytes=186350800 cpu_pending=0 lod_occluded=29 render_ms=9.557 gpu_ms=10.908 swap_ms=0.858 lod_masked=17 lod_near_level=0
+PASS: PNG captured: raster-critical-01.png
+PASS: no application or graphics errors
+PASS: no native/fatal crash
+PASS: no crash/ANR in exit history
+PASS: final process active
+PASS: installed APK identity matches

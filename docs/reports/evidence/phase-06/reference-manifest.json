@@ -1,0 +1,60 @@
+{
+  "references": [
+    {
+      "path": "/home/softadastra/Downloads/OVIRIX-0.1.0-GLOBAL-CHECKLIST.md",
+      "bytes": 32348,
+      "sha256": "3be99dbe449dbe18d1e10ac4837f4711a90d5a124a6255854e109ac45350c4ff"
+    },
+    {
+      "path": "/home/softadastra/Downloads/OVIRIX-PHASE-06-MAQUETTE-VISUELLE.pdf",
+      "bytes": 4625350,
+      "sha256": "654d0444d91bf807771d38be93544e1593ad5170589b8c417b56a27945259ad8"
+    },
+    {
+      "path": "/home/softadastra/Downloads/OVIRIX-BLOCK-DESIGN-ART-DIRECTION.pdf",
+      "bytes": 6204854,
+      "sha256": "ed514428748124c86859c3b745029f9ec19ef6eaedbcf014102e6f6065095b0e"
+    },
+    {
+      "path": "/home/softadastra/Downloads/game/Cul-minecraft-MCE_MAG_Cover_01.webp",
+      "bytes": 430324,
+      "sha256": "2531d109c06d40e0d5effd88e3d14f5878abc5a96e0f71d772cfddc13b92501e"
+    },
+    {
+      "path": "/home/softadastra/Downloads/game/FUOATUBI3VHGJ9W.webp",
+      "bytes": 154536,
+      "sha256": "1fb957bd803230df0d7d50195be994f45a641dfd36912952e0d481728218d11f"
+    },
+    {
+      "path": "/home/softadastra/Downloads/game/News_header_image_1920px_MC_Smallhouses_2e57234caa.webp",
+      "bytes": 207290,
+      "sha256": "884d5ad56f8df6d87da873521cc028301599712e3a37ba0b7f73ed8735132e34"
+    },
+    {
+      "path": "/home/softadastra/Downloads/game/b1s8g64s5w2g1.jpeg",
+      "bytes": 197346,
+      "sha256": "1c82fb6bb3a48e71db6541c652fc79168e7340881c4fa0ab6500351a48c9ca94"
+    },
+    {
+      "path": "/home/softadastra/Downloads/game/just-finished-big-mountain-house-build-inspiration-from-v0-6dmueieomea31.webp",
+      "bytes": 220768,
+      "sha256": "da5b91b50412ac2a0d4743990ae99a08a9b03c9a9d668e97875e4567cc9505a6"
+    },
+    {
+      "path": "/home/softadastra/Downloads/game/treehouse-with-leafy-roof.webp",
+      "bytes": 130120,
+      "sha256": "bdac1bcad48ad7052d22fca20b2b79656f7680b0ded3db097e11bed532531711"
+    },
+    {
+      "path": "/home/softadastra/Downloads/game/xxeavyzywd1f1.png",
+      "bytes": 1910885,
+      "sha256": "e5cbfb2eb56b66548a3e457eb348bd48febcc7d5eb019cbe165b28027750dfe3"
+    }
+  ],
+  "pdf_pages_visually_examined": {
+    "maquette": 5,
+    "art_direction": 16
+  },
+  "game_images_examined": 7,
+  "foreign_assets_imported": false
+}

@@ -1,0 +1,19 @@
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: APK installed
+PASS: am start successful
+PASS: native process active: 7758
+PASS: C++20 retained
+PASS: Panorama test APK installed
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: conforming-01-canyon-1.png
+Captured conforming-01-canyon 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: conforming-01-canyon-2.png
+Captured conforming-01-canyon 2
+PASS: Panorama completed: canyon
+PASS: All requested viewpoints captured: canyon
+PASS: No application/graphics/pose error: canyon
+PASS: No fatal crash: canyon
+PASS: No crash/ANR in own application history
+Technical scene capture complete; inspect the actual images before checking visual criteria.

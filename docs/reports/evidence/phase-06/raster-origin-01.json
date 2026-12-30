@@ -1,0 +1,20 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "3de3e18a1b0742646fb2402924bde9428266481fc86f44934c867d83b1bbc9f8",
+  "scenes": [
+    {
+      "name": "canyon",
+      "seed": "999",
+      "requested_position": "704.5,123.01,-415.5",
+      "requested_views": "0.8:0.2,-0.8:0.2",
+      "actual_views": [
+        "index=1; pos=704.5,123.0,-415.5; yaw=0.787; pitch=0.2",
+        "index=2; pos=704.5,123.0,-415.5; yaw=-0.793; pitch=0.2"
+      ],
+      "pictures": [
+        "raster-origin-01-canyon-1.png",
+        "raster-origin-01-canyon-2.png"
+      ]
+    }
+  ]
+}

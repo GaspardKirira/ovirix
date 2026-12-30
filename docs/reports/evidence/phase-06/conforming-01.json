@@ -1,0 +1,20 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "a4a4c696034c3afab4a71f76d392d4a050fdc9e234afb6c82ad25846c5a9b429",
+  "scenes": [
+    {
+      "name": "canyon",
+      "seed": "999",
+      "requested_position": "704.5,123.01,-415.5",
+      "requested_views": "0.8:0.2,-0.8:0.2",
+      "actual_views": [
+        "index=1; pos=704.5,123.0,-415.5; yaw=0.787; pitch=0.2",
+        "index=2; pos=704.5,123.0,-415.5; yaw=-0.793; pitch=0.2"
+      ],
+      "pictures": [
+        "conforming-01-canyon-1.png",
+        "conforming-01-canyon-2.png"
+      ]
+    }
+  ]
+}

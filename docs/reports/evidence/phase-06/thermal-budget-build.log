@@ -1,0 +1,8 @@
+[1/8] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/terrain_lod.cpp.o
+[2/8] Linking CXX static library libovirix_core.a
+[3/8] Linking CXX executable export_terrain_textures
+[4/8] Linking CXX executable check_terrain_trace
+[5/8] Linking CXX executable terrain_qualifier
+[6/8] Linking CXX executable core_tests
+[7/8] Linking CXX executable simulate_terrain_route
+[8/8] Linking CXX executable terrain_tests

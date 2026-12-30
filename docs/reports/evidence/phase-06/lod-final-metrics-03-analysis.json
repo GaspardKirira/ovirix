@@ -1,0 +1,41 @@
+{
+  "source": "SurfaceFlinger actualPresentTime, second latency column",
+  "clock_for_intervals": "device monotonic nanoseconds",
+  "scope": "observed presentations in completed active exploration windows",
+  "boundary_margin_seconds": 2,
+  "phone_minus_host_wall_offset_seconds_estimate": 1.6509929895401,
+  "phone_minus_host_wall_offset_seconds_bounds": [
+    1.1375501155853271,
+    2.164435863494873
+  ],
+  "wall_anchor_uncertainty": "host receipt minus last ring presentation; transport/display latency not calibrated",
+  "coverage_claim": "Observed frames only. A timestamp ring is not an exhaustive GPU/CPU trace.",
+  "collector_receipt_gaps_over_2_5_seconds": [],
+  "late_records_recovered_below_previous_maximum": 0,
+  "collector_version": 3,
+  "legacy_sampling_limitation": null,
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "walks": {
+    "lod-final-random-02": {
+      "observed_intervals": 9841,
+      "observed_interval_seconds": 246.02359651500038,
+      "mean_ms": 24.999857383904075,
+      "p50_ms": 24.956625,
+      "p95_ms": 33.289917,
+      "p99_ms": 33.420939,
+      "max_ms": 49.935425,
+      "intervals_over_33_333_ms": 158,
+      "first_approximate_wall_epoch": 1798579795.3027756,
+      "last_approximate_wall_epoch": 1798580041.314486,
+      "requested_window_seconds_after_margin": 246.05500030517578,
+      "presentation_full_second_windows": 246,
+      "presentation_min_count_per_full_second": 39,
+      "presentation_mean_count_per_full_second": 40,
+      "raw_snapshot_continuity": {
+        "snapshots": 820,
+        "minimum_overlap": 15,
+        "non_overlapping_pairs": 0
+      }
+    }
+  }
+}

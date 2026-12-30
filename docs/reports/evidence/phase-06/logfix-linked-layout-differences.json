@@ -1,0 +1,29 @@
+{
+  "status": "strict linked-byte equivalence not established",
+  "differences": {
+    ".note.gnu.build-id": {
+      "old_size": 36,
+      "new_size": 36,
+      "different_bytes": 20,
+      "header_identical": true
+    },
+    ".rela.dyn": {
+      "old_size": 44568,
+      "new_size": 44568,
+      "different_bytes": 44,
+      "header_identical": true
+    },
+    ".rodata": {
+      "old_size": 31916,
+      "new_size": 31916,
+      "different_bytes": 10411,
+      "header_identical": true
+    },
+    ".text": {
+      "old_size": 428376,
+      "new_size": 428376,
+      "different_bytes": 1423,
+      "header_identical": true
+    }
+  }
+}

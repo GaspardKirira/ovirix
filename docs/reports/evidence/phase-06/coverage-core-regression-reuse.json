@@ -1,0 +1,18 @@
+{
+  "unchanged_cpu_core": true,
+  "application_sources_changed_since_cpu_qualification": [
+    "app/src/main/cpp/native_activity.cpp",
+    "app/src/main/cpp/voxel_renderer.cpp",
+    "app/src/main/cpp/voxel_renderer.hpp"
+  ],
+  "cpu_evidence_reused": [
+    "volume-final-host.log",
+    "volume-final-release.log",
+    "volume-final-sanitizers.log",
+    "volume-final-tsan.log",
+    "android-final-core_tests.log",
+    "android-final-terrain_tests.log",
+    "cross-platform-final.json"
+  ],
+  "basis": "All other application build source hashes, including CMake, world generation, physics, streaming and terrain_volume, equal the volume-final source manifest. Renderer diagnostics and coverage copy require fresh Android qualification."
+}

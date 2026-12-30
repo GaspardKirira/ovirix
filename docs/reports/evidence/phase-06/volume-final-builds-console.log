@@ -1,0 +1,9 @@
+PASS stage: release-build
+PASS stage: release
+PASS stage: sanitizers-build
+PASS stage: sanitizers
+PASS stage: ndk-build
+PASS stage: vix-build
+PASS stage: gradle-build
+PASS stage: apk-inspection
+{'stage': 'frozen volume candidate; final qualification pending', 'bytes': 319790, 'sha256': 'd516dd57350df16316f63dcb8d3cea80e5fb7c011621cb4c463002fcdefc33cc'}

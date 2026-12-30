@@ -1,0 +1,10 @@
+{
+  "scope": "read-only observation of the older owner-controlled/static session, NOT final-candidate qualification",
+  "counts_as_exploration": false,
+  "pid": "823",
+  "captured_own_fps_windows": 0,
+  "fps_min_retained": null,
+  "pss_kib": 37283,
+  "thermal_status": 3,
+  "latest_player_record": null
+}

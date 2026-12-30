@@ -1,0 +1,8 @@
+{
+  "status": "PASS: packaging-only size correction",
+  "incremental_apk_bytes": 593378,
+  "fresh_apk_bytes": 320744,
+  "native_library_payload_identical": true,
+  "native_sha256": "2f7da6e3ae9b013b152a791b17b2a1d1ce6e933823cf14460206695cc0a7c5a7",
+  "scope": "Only generated package output and its incremental packaging state archived under ignored build/; compiled native library unchanged."
+}

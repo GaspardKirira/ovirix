@@ -1,0 +1,2 @@
+PASS Android trajectory: generator=2; 4337 recorded bodies clear; 2011 grounded samples supported; tolerance=1cm for millimetre logs
+PASS Android trajectory: generator=3; 4337 recorded bodies clear; 2011 grounded samples supported; tolerance=1cm for millimetre logs

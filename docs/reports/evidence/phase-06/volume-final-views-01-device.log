@@ -1,0 +1,195 @@
+Phase 6 device qualification
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: ADB authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:46:05.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W --es ovirix.seed 999 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 199
+WaitTime: 201
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+13596
+
+[exit=0]
+PASS: native process active: 13596
+PASS: C++20 retained
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/input-tests/build/outputs/apk/debug/input-tests-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: Panorama test APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:46:06.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 1.50:0.07,-1.5:-0.04 -e view_wait 10000 -e postwait 3000 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-plain-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-plain-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-plain-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-plain-2.png
+PASS: Panorama completed: plain
+PASS: All requested viewpoints captured: plain
+PASS: No application/graphics/pose error: plain
+PASS: No fatal crash: plain
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:47:29.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 424242 -e warmup 55000 -e views 0.51:0.50,1.2:0.25 -e view_wait 10000 -e postwait 3000 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-cliff-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-cliff-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-cliff-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-cliff-2.png
+PASS: Panorama completed: cliff
+PASS: All requested viewpoints captured: cliff
+PASS: No application/graphics/pose error: cliff
+PASS: No fatal crash: cliff
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:48:50.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views -1.6:-0.1,0.70:0.03 -e view_wait 10000 -e postwait 3000 -e position 1504.5,544.01,-95.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-summit-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-summit-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-summit-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-summit-2.png
+PASS: Panorama completed: summit
+PASS: All requested viewpoints captured: summit
+PASS: No application/graphics/pose error: summit
+PASS: No fatal crash: summit
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:50:12.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 0.66:0.02,-1.8:-0.15 -e view_wait 10000 -e postwait 3000 -e position 2240.5,754.01,-639.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-snow-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-snow-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-snow-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-snow-2.png
+PASS: Panorama completed: snow
+PASS: All requested viewpoints captured: snow
+PASS: No application/graphics/pose error: snow
+PASS: No fatal crash: snow
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:51:35.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views -0.7:-0.2,1.1:-0.12 -e view_wait 10000 -e postwait 3000 -e position 3840.5,567.01,-1599.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-ice-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-ice-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-ice-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-ice-2.png
+PASS: Panorama completed: ice
+PASS: All requested viewpoints captured: ice
+PASS: No application/graphics/pose error: ice
+PASS: No fatal crash: ice
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:52:57.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 1.5:0.08,0.2:-0.1 -e view_wait 10000 -e postwait 3000 -e position -63.5,68.01,-191.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-beach-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-beach-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-beach-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-beach-2.png
+PASS: Panorama completed: beach
+PASS: All requested viewpoints captured: beach
+PASS: No application/graphics/pose error: beach
+PASS: No fatal crash: beach
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:54:19.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 0.8:0.2,-0.8:0.2 -e view_wait 10000 -e postwait 3000 -e position 704.5,123.01,-415.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-canyon-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-canyon-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-canyon-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-canyon-2.png
+PASS: Panorama completed: canyon
+PASS: All requested viewpoints captured: canyon
+PASS: No application/graphics/pose error: canyon
+PASS: No fatal crash: canyon
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-30 01:55:40.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 0:0.12,1.57:0.05,-1.57:0.08,0:0.7 -e view_wait 10000 -e postwait 3000 -e position 2240.5,356.01,-639.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/volume-final-views-01-cave-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: volume-final-views-01-cave-1.png

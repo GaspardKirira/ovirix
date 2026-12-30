@@ -1,4 +1,5 @@
 #include "voxel_world.hpp"
+#include "world_generator.hpp"
 #include <cmath>
 
 namespace ovirix {
@@ -10,7 +11,7 @@ std::uint64_t world_fingerprint(const World& w){
 }
 BlockId World::block(BlockPos p) const {
     auto it=chunks.find(chunk_of(p));
-    return it==chunks.end()?BlockId::air:it->second.at(local_coord(p.x),local_coord(p.y),local_coord(p.z));
+    return it==chunks.end()?(generator?generator->sample(p):BlockId::air):it->second.at(local_coord(p.x),local_coord(p.y),local_coord(p.z));
 }
 void World::set(BlockPos p,BlockId id) {
     chunks[chunk_of(p)].at(local_coord(p.x),local_coord(p.y),local_coord(p.z))=id;

@@ -1,0 +1,12 @@
+{
+  "stage": "LOD texture/color transition correction",
+  "bytes": 300253,
+  "sha256": "a9c939347668bb9370c1b5387b38dd52a3ef006b8c457e1cd2893442ca0c32dc",
+  "device_validation": "pending; previous baseline preserved",
+  "render_target_max": [
+    1920,
+    1080
+  ],
+  "presentation_target_hz": 40,
+  "physics_hz": 120
+}

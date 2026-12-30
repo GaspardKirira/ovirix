@@ -1,0 +1,12 @@
+{
+  "stage": "LOD color and heightfield lighting transition",
+  "bytes": 301755,
+  "sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "device_validation": "pending",
+  "presentation_target_hz": 40,
+  "physics_hz": 120,
+  "render_target_max": [
+    1920,
+    1080
+  ]
+}

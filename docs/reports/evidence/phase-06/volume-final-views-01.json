@@ -1,0 +1,104 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "d516dd57350df16316f63dcb8d3cea80e5fb7c011621cb4c463002fcdefc33cc",
+  "scenes": [
+    {
+      "name": "plain",
+      "seed": "999",
+      "requested_position": null,
+      "requested_views": "1.50:0.07,-1.5:-0.04",
+      "actual_views": [
+        "index=1; pos=0.5,116.0,0.5; yaw=1.454; pitch=0.07",
+        "index=2; pos=0.5,116.0,0.5; yaw=-1.443; pitch=-0.04"
+      ],
+      "pictures": [
+        "volume-final-views-01-plain-1.png",
+        "volume-final-views-01-plain-2.png"
+      ]
+    },
+    {
+      "name": "cliff",
+      "seed": "424242",
+      "requested_position": null,
+      "requested_views": "0.51:0.50,1.2:0.25",
+      "actual_views": [
+        "index=1; pos=-575.5,190.0,-831.5; yaw=0.51; pitch=0.492",
+        "index=2; pos=-575.5,190.0,-831.5; yaw=1.19; pitch=0.25"
+      ],
+      "pictures": [
+        "volume-final-views-01-cliff-1.png",
+        "volume-final-views-01-cliff-2.png"
+      ]
+    },
+    {
+      "name": "summit",
+      "seed": "999",
+      "requested_position": "1504.5,544.01,-95.5",
+      "requested_views": "-1.6:-0.1,0.70:0.03",
+      "actual_views": [
+        "index=1; pos=1504.5,544.0,-95.5; yaw=-1.499; pitch=-0.1",
+        "index=2; pos=1504.5,544.0,-95.5; yaw=0.692; pitch=0.03"
+      ],
+      "pictures": [
+        "volume-final-views-01-summit-1.png",
+        "volume-final-views-01-summit-2.png"
+      ]
+    },
+    {
+      "name": "snow",
+      "seed": "999",
+      "requested_position": "2240.5,754.01,-639.5",
+      "requested_views": "0.66:0.02,-1.8:-0.15",
+      "actual_views": [
+        "index=1; pos=2240.5,754.0,-639.5; yaw=0.652; pitch=0.02",
+        "index=2; pos=2240.5,754.0,-639.5; yaw=-1.793; pitch=-0.15"
+      ],
+      "pictures": [
+        "volume-final-views-01-snow-1.png",
+        "volume-final-views-01-snow-2.png"
+      ]
+    },
+    {
+      "name": "ice",
+      "seed": "999",
+      "requested_position": "3840.5,567.01,-1599.5",
+      "requested_views": "-0.7:-0.2,1.1:-0.12",
+      "actual_views": [
+        "index=1; pos=3840.5,567.0,-1599.5; yaw=-0.689; pitch=-0.2",
+        "index=2; pos=3840.5,567.0,-1599.5; yaw=1.092; pitch=-0.12"
+      ],
+      "pictures": [
+        "volume-final-views-01-ice-1.png",
+        "volume-final-views-01-ice-2.png"
+      ]
+    },
+    {
+      "name": "beach",
+      "seed": "999",
+      "requested_position": "-63.5,68.01,-191.5",
+      "requested_views": "1.5:0.08,0.2:-0.1",
+      "actual_views": [
+        "index=1; pos=-63.5,68.0,-191.5; yaw=1.454; pitch=0.08",
+        "index=2; pos=-63.5,68.0,-191.5; yaw=0.214; pitch=-0.1"
+      ],
+      "pictures": [
+        "volume-final-views-01-beach-1.png",
+        "volume-final-views-01-beach-2.png"
+      ]
+    },
+    {
+      "name": "canyon",
+      "seed": "999",
+      "requested_position": "704.5,123.01,-415.5",
+      "requested_views": "0.8:0.2,-0.8:0.2",
+      "actual_views": [
+        "index=1; pos=704.5,123.0,-415.5; yaw=0.787; pitch=0.2",
+        "index=2; pos=704.5,123.0,-415.5; yaw=-0.702; pitch=0.2"
+      ],
+      "pictures": [
+        "volume-final-views-01-canyon-1.png",
+        "volume-final-views-01-canyon-2.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+Phase 6 device qualification
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB get-state
+device
+
+[exit=0]
+PASS: ADB authorized
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'getprop ro.product.model'
+Pixel 6 Pro
+
+[exit=0]
+PASS: Pixel 6 Pro selected
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'input keyevent KEYCODE_WAKEUP'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am force-stop com.gaspardkirira.ovirix'
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:32:48.000
+
+[exit=0]
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am start -W --es ovirix.seed 999 -n com.gaspardkirira.ovirix/android.app.NativeActivity'
+Starting: Intent { cmp=com.gaspardkirira.ovirix/android.app.NativeActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.gaspardkirira.ovirix/android.app.NativeActivity
+TotalTime: 200
+WaitTime: 201
+Complete
+
+[exit=0]
+PASS: am start successful
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'pidof com.gaspardkirira.ovirix'
+30695
+
+[exit=0]
+PASS: native process active: 30695
+PASS: C++20 retained
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB install -r /home/softadastra/gk/ovirix/input-tests/build/outputs/apk/debug/input-tests-debug.apk
+Performing Streamed Install
+Success
+
+[exit=0]
+PASS: Panorama test APK installed
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:32:49.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 1.50:0.07,-1.5:-0.04 -e view_wait 10000 -e postwait 3000 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-plain-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-plain-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-plain-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-plain-2.png
+PASS: Panorama completed: plain
+PASS: All requested viewpoints captured: plain
+PASS: No application/graphics/pose error: plain
+PASS: No fatal crash: plain
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:34:12.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 424242 -e warmup 55000 -e views 0.51:0.50,1.2:0.25 -e view_wait 10000 -e postwait 3000 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-cliff-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-cliff-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-cliff-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-cliff-2.png
+PASS: Panorama completed: cliff
+PASS: All requested viewpoints captured: cliff
+PASS: No application/graphics/pose error: cliff
+PASS: No fatal crash: cliff
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:35:34.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views -1.6:-0.1,0.70:0.03 -e view_wait 10000 -e postwait 3000 -e position 1504.5,544.01,-95.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-summit-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-summit-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-summit-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-summit-2.png
+PASS: Panorama completed: summit
+PASS: All requested viewpoints captured: summit
+PASS: No application/graphics/pose error: summit
+PASS: No fatal crash: summit
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:36:56.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 0.66:0.02,-1.8:-0.15 -e view_wait 10000 -e postwait 3000 -e position 2240.5,754.01,-639.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-snow-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-snow-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-snow-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-snow-2.png
+PASS: Panorama completed: snow
+PASS: All requested viewpoints captured: snow
+PASS: No application/graphics/pose error: snow
+PASS: No fatal crash: snow
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:38:19.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views -0.7:-0.2,1.1:-0.12 -e view_wait 10000 -e postwait 3000 -e position 3840.5,567.01,-1599.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-ice-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-ice-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-ice-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-ice-2.png
+PASS: Panorama completed: ice
+PASS: All requested viewpoints captured: ice
+PASS: No application/graphics/pose error: ice
+PASS: No fatal crash: ice
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:39:41.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 1.5:0.08,0.2:-0.1 -e view_wait 10000 -e postwait 3000 -e position -63.5,68.01,-191.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-beach-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-beach-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-beach-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-beach-2.png
+PASS: Panorama completed: beach
+PASS: All requested viewpoints captured: beach
+PASS: No application/graphics/pose error: beach
+PASS: No fatal crash: beach
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:41:03.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 0.8:0.2,-0.8:0.2 -e view_wait 10000 -e postwait 3000 -e position 704.5,123.01,-415.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-canyon-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-canyon-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-canyon-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-canyon-2.png
+PASS: Panorama completed: canyon
+PASS: All requested viewpoints captured: canyon
+PASS: No application/graphics/pose error: canyon
+PASS: No fatal crash: canyon
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:42:25.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 999 -e warmup 55000 -e views 0:0.12,1.57:0.05,-1.57:0.08 -e view_wait 10000 -e postwait 3000 -e position 2240.5,356.01,-639.5 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-cave-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-cave-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-cave-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-cave-2.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-cave-3.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-cave-3.png
+PASS: Panorama completed: cave
+PASS: All requested viewpoints captured: cave
+PASS: No application/graphics/pose error: cave
+PASS: No fatal crash: cave
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'date '"'"'+%m-%d %H:%M:%S.000'"'"''
+12-29 23:43:59.000
+
+[exit=0]
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'am instrument -w --no-hidden-api-checks -e mode panorama -e seed 20261229 -e warmup 55000 -e views -0.43:0.5,1.0:0.15 -e view_wait 10000 -e postwait 3000 com.gaspardkirira.ovirix.inputtests/org.ovirix.test.NativeInputInstrumentation'
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-highland-1.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-highland-1.png
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/views-final-02-highland-2.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: views-final-02-highland-2.png
+PASS: Panorama completed: highland
+PASS: All requested viewpoints captured: highland
+PASS: No application/graphics/pose error: highland
+PASS: No fatal crash: highland
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'dumpsys activity exit-info com.gaspardkirira.ovirix'
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-29 23:20:00.311
+  package: com.gaspardkirira.ovirix
+    Historical Process Exit for uid=10430
+        ApplicationExitInfo #0:
+          timestamp=2026-12-29 23:45:21.493 pid=32132 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-29 23:43:59.522 pid=31940 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-29 23:42:25.304 pid=31801 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-29 23:41:03.171 pid=31626 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-29 23:39:41.245 pid=31512 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-29 23:38:18.956 pid=31343 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #6:
+          timestamp=2026-12-29 23:36:56.657 pid=31186 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #7:
+          timestamp=2026-12-29 23:35:33.557 pid=31042 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #8:
+          timestamp=2026-12-29 23:34:12.279 pid=30873 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #9:
+          timestamp=2026-12-29 23:32:49.669 pid=30695 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #10:
+          timestamp=2026-12-29 23:32:43.102 pid=27982 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #11:
+          timestamp=2026-12-29 23:27:16.941 pid=27861 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #12:
+          timestamp=2026-12-29 23:13:15.983 pid=22098 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #13:
+          timestamp=2026-12-29 23:07:49.011 pid=21970 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+        ApplicationExitInfo #14:
+          timestamp=2026-12-29 23:07:39.943 pid=19729 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to finished inst
+          anrInfo=null
+        ApplicationExitInfo #15:
+          timestamp=2026-12-29 23:02:13.005 pid=19510 realUid=10430 packageUid=10430 definingUid=10430 user=0
+          process=com.gaspardkirira.ovirix reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=155MB state=empty trace=null
+          description=stop com.gaspardkirira.ovirix due to start instr
+          anrInfo=null
+
+[exit=0]
+PASS: No crash/ANR in own application history

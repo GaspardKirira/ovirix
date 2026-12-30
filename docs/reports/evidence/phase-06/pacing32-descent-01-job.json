@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "pid": 111000,
+  "cwd": "/home/softadastra/gk/ovirix",
+  "command": [
+    "python3",
+    "scripts/qualify_terrain_walk.py",
+    "--adb",
+    "/home/softadastra/Android/Sdk/platform-tools/adb",
+    "--serial",
+    "21251FDEE003KB",
+    "--label",
+    "pacing32-descent-01",
+    "--seed",
+    "999",
+    "--seconds",
+    "1800",
+    "--postwait",
+    "90",
+    "--route",
+    "docs/reports/evidence/phase-06/descent-beach-999.csv",
+    "--position",
+    "1504.5,544.01,-95.5",
+    "--look=-1.8,-0.12",
+    "--lifecycle"
+  ],
+  "timeout_seconds": 2200,
+  "started_epoch": 1798589552.4627526,
+  "apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "owned_child_process_group": 111001,
+  "exit_code": 0,
+  "finished_epoch": 1798590481.8424134
+}

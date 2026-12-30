@@ -1,0 +1,10 @@
+{
+  "pid": 93597,
+  "status": "failed_or_interrupted",
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "completed_cases": [],
+  "started_epoch": 1798586035.814532,
+  "current_case": "coverage-final-cavern-walk-01",
+  "error": "KeyboardInterrupt: ",
+  "finished_epoch": 1798586867.0795302
+}

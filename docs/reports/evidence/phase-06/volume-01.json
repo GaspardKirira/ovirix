@@ -1,0 +1,24 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "5161711b47a40d3c73362b2f42bcfa8674962d5d06d084c167a3870194797db5",
+  "scenes": [
+    {
+      "name": "cave",
+      "seed": "999",
+      "requested_position": "2240.5,356.01,-639.5",
+      "requested_views": "0:0.12,1.57:0.05,-1.57:0.08,0:0.7",
+      "actual_views": [
+        "index=1; pos=2240.5,356.0,-639.5; yaw=0.0; pitch=0.109",
+        "index=2; pos=2240.5,356.0,-639.5; yaw=1.484; pitch=0.05",
+        "index=3; pos=2240.5,356.0,-639.5; yaw=-1.467; pitch=0.08",
+        "index=4; pos=2240.5,356.0,-639.5; yaw=-0.007; pitch=0.699"
+      ],
+      "pictures": [
+        "volume-01-cave-1.png",
+        "volume-01-cave-2.png",
+        "volume-01-cave-3.png",
+        "volume-01-cave-4.png"
+      ]
+    }
+  ]
+}

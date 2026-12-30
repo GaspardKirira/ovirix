@@ -1,0 +1,35 @@
+{
+  "status": "PASS technical phase 6; owner artistic/touch review NOT TESTED",
+  "apk": {
+    "bytes": 320744,
+    "sha256": "6dac2226bc7f73c38a2b32c054b8c0b425dc4b55ad254af440971fcdfe10d9d7",
+    "apk_path": "app/build/outputs/apk/debug/app-debug.apk",
+    "archive_path": "build/artifacts/ovirix-phase06-logfix-candidate.apk",
+    "device_validation": "PASS technical: package regression/offline/destruction/normal launch; long baseline reused only after verified diagnostic-only equivalence",
+    "presentation_target_hz": 32,
+    "physics_hz": 120
+  },
+  "source_manifest": "logfix-source-manifest.json",
+  "long_exploration": {
+    "evidence": "pacing32-qualification-summary.json",
+    "measured_apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+    "active_seconds": 1967.9110000133514,
+    "sampled_horizontal_metres": 6445.490933834055,
+    "scope": "Measurements retain predecessor SHA; no new thirty-minute run claimed on the diagnostic-only successor"
+  },
+  "diagnostic_only_equivalence": "logfix-code-equivalence.json",
+  "new_package_regression": "logfix-regression-01-analysis.json",
+  "new_package_offline": "logfix-handoff-01-offline-analysis.json",
+  "new_package_handoff": "logfix-handoff-01.json",
+  "new_package_thermal_states_observed": [
+    1
+  ],
+  "new_package_normal_random_seed": "107238363176937397",
+  "baseline_presentation": "pacing32-metrics-01-analysis.json",
+  "owner_preferences_preserved": true,
+  "airplane_restored": true,
+  "involuntary_context_loss": "NOT REPRODUCED",
+  "physical_api21_and_16k_pages": "NOT TESTED",
+  "git_milestone_subject": "feat(world): implement and qualify terrain system",
+  "git_publication": "Pending separate commit and verified push; record actual hash after publication"
+}

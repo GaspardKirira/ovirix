@@ -1,0 +1,8 @@
+{
+  "path": ".vix/build/609c2e133bcd726913af8f785f3dab5b/backend/libovirix.so",
+  "bytes": 3733296,
+  "sha256": "fb10be545e54f47f75b6ce24f48c2942b06ce09944f6445b618522110d4695e8",
+  "architecture": "AArch64",
+  "updated_diagnostic_literal_verified": true,
+  "status": "PASS"
+}

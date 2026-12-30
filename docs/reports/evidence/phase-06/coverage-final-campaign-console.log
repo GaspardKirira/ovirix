@@ -1,0 +1,57 @@
+START coverage-final-cavern-walk-01
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: APK installed
+PASS: am start successful
+PASS: native process active: 19685
+PASS: C++20 retained
+PASS: Input-only test APK installed
+coverage-final-cavern-walk-01 {'elapsed_s': 2.011, 'pss_kib': 162951, 'thermal_status': 3} 12-30 02:23:36.900 19785 19785 I Ovirix  : Perf: fps=38.98 frame_ms=24.965 tick_p95_ms=25.463 tick_max_ms=26.159 gen_ms=2.539 mesh_ms=2.501 upload_ms=0.064 resident=67 limit=567 gpu=66 drawn=11 generated=67 unloaded=0 center=140,-40 uploads_total=111 presented_total=45 lod_nodes=45 lod_pending=1413 lod_drawn=19 lod_ms=7.092 gpu_bytes=28748272 cpu_pending=500 lod_occluded=0 render_ms=13.137 gpu_ms=15.476 swap_ms=0.752 lod_masked=2 lod_near_level=5 draw_calls=34 volume_active=1 volume_gen_ms=144.299 volume_upload_ms=0.258 12-30 02:23:37.224 19785 19785 I Ovirix  : Player: pos=2240.500,356.000,-639.500 yaw=1.484 pitch=0.050 ground=1 jumps=0 landings=1 walls=0 steps=159 move=0.00,0.00 run=0
+coverage-final-cavern-walk-01 {'elapsed_s': 33.905, 'pss_kib': 405632, 'thermal_status': 3} 12-30 02:24:08.372 19785 19785 I Ovirix  : Perf: fps=40.00 frame_ms=25.003 tick_p95_ms=25.166 tick_max_ms=25.490 gen_ms=2.023 mesh_ms=1.645 upload_ms=0.052 resident=567 limit=567 gpu=567 drawn=109 generated=567 unloaded=0 center=140,-40 uploads_total=1870 presented_total=1303 lod_nodes=1303 lod_pending=155 lod_drawn=187 lod_ms=7.581 gpu_bytes=243134576 cpu_pending=0 lod_occluded=160 render_ms=16.689 gpu_ms=13.291 swap_ms=0.659 lod_masked=140 lod_near_level=0 draw_calls=300 volume_active=1 volume_gen_ms=144.299 volume_upload_ms=0.258 12-30 02:24:09.122 19785 19785 I Ovirix  : Player: pos=2240.500,356.000,-639.500 yaw=1.484 pitch=0.050 ground=1 jumps=0 landings=1 walls=0 steps=3987 move=0.00,0.00 run=0
+coverage-final-cavern-walk-01 {'elapsed_s': 64.838, 'pss_kib': 448970, 'thermal_status': 3} 12-30 02:24:39.774 19785 19785 I Ovirix  : Perf: fps=39.99 frame_ms=24.611 tick_p95_ms=25.280 tick_max_ms=32.170 gen_ms=2.282 mesh_ms=3.121 upload_ms=0.054 resident=516 limit=567 gpu=515 drawn=81 generated=579 unloaded=63 center=141,-40 uploads_total=2047 presented_total=2559 lod_nodes=1453 lod_pending=25 lod_drawn=152 lod_ms=3.905 gpu_bytes=252954128 cpu_pending=51 lod_occluded=216 render_ms=17.195 gpu_ms=13.677 swap_ms=0.837 lod_masked=131 lod_near_level=0 draw_calls=237 volume_active=1 volume_gen_ms=144.299 volume_upload_ms=0.258 12-30 02:24:40.026 19785 19785 I Ovirix  : Player: pos=2259.272,357.983,-638.173 yaw=1.813 pitch=0.050 ground=0 jumps=4 landings=4 walls=57 steps=7695 move=-0.00,1.00 run=1
+coverage-final-cavern-walk-01 {'elapsed_s': 95.882, 'pss_kib': 436367, 'thermal_status': 3} 12-30 02:25:11.122 19785 19785 I Ovirix  : Perf: fps=40.01 frame_ms=25.021 tick_p95_ms=25.048 tick_max_ms=25.558 gen_ms=2.039 mesh_ms=2.721 upload_ms=0.052 resident=567 limit=567 gpu=567 drawn=45 generated=1109 unloaded=542 center=143,-38 uploads_total=2706 presented_total=3813 lod_nodes=1465 lod_pending=0 lod_drawn=142 lod_ms=8.362 gpu_bytes=241185616 cpu_pending=0 lod_occluded=200 render_ms=13.465 gpu_ms=8.719 swap_ms=0.957 lod_masked=113 lod_near_level=0 draw_calls=191 volume_active=1 volume_gen_ms=144.299 volume_upload_ms=0.258 12-30 02:25:11.122 19785 19785 I Ovirix  : Player: pos=2290.303,361.000,-592.318 yaw=-2.490 pitch=0.050 ground=1 jumps=28 landings=33 walls=3439 steps=11427 move=-0.00,1.00 run=1
+coverage-final-cavern-walk-01 {'elapsed_s': 126.843, 'pss_kib': 434355, 'thermal_status': 3} 12-30 02:25:41.549 19785 19785 I Ovirix  : Perf: fps=40.02 frame_ms=25.027 tick_p95_ms=25.213 tick_max_ms=25.273 gen_ms=1.936 mesh_ms=1.936 upload_ms=0.028 resident=510 limit=567 gpu=509 drawn=78 generated=1549 unloaded=1039 center=137,-38 uploads_total=3315 presented_total=5030 lod_nodes=1415 lod_pending=27 lod_drawn=154 lod_ms=3.095 gpu_bytes=236970632 cpu_pending=57 lod_occluded=189 render_ms=13.026 gpu_ms=15.264 swap_ms=0.574 lod_masked=116 lod_near_level=0 draw_calls=236 volume_active=1 volume_gen_ms=78.526 volume_upload_ms=0.480 12-30 02:25:41.998 19785 19785 I Ovirix  : Player: pos=2206.072,357.000,-605.691 yaw=-0.515 pitch=0.050 ground=1 jumps=51 landings=64 walls=5574 steps=15132 move=-0.00,1.00 run=1
+coverage-final-cavern-walk-01 {'elapsed_s': 157.904, 'pss_kib': 477120, 'thermal_status': 3} 12-30 02:26:12.922 19785 19785 I Ovirix  : Perf: fps=40.00 frame_ms=25.040 tick_p95_ms=25.080 tick_max_ms=25.603 gen_ms=2.135 mesh_ms=2.328 upload_ms=0.065 resident=567 limit=567 gpu=567 drawn=30 generated=2280 unloaded=1713 center=137,-42 uploads_total=4209 presented_total=6285 lod_nodes=1485 lod_pending=0 lod_drawn=161 lod_ms=3.033 gpu_bytes=268508248 cpu_pending=0 lod_occluded=219 render_ms=13.955 gpu_ms=10.797 swap_ms=1.433 lod_masked=125 lod_near_level=0 draw_calls=195 volume_active=1 volume_gen_ms=72.991 volume_upload_ms=0.406 12-30 02:26:13.072 19785 19785 I Ovirix  : Player: pos=2207.700,296.167,-670.695 yaw=1.454 pitch=0.050 ground=0 jumps=75 landings=92 walls=9984 steps=18861 move=-0.00,1.00 run=1
+coverage-final-cavern-walk-01 {'elapsed_s': 188.914, 'pss_kib': 456652, 'thermal_status': 3} 12-30 02:26:43.372 19785 19785 I Ovirix  : Perf: fps=40.00 frame_ms=25.011 tick_p95_ms=25.048 tick_max_ms=25.064 gen_ms=1.672 mesh_ms=2.122 upload_ms=0.070 resident=567 limit=567 gpu=567 drawn=86 generated=2406 unloaded=1839 center=138,-41 uploads_total=4383 presented_total=7503 lod_nodes=1485 lod_pending=0 lod_drawn=157 lod_ms=6.012 gpu_bytes=262905744 cpu_pending=0 lod_occluded=236 render_ms=14.115 gpu_ms=7.831 swap_ms=1.216 lod_masked=130 lod_near_level=0 draw_calls=247 volume_active=1 volume_gen_ms=72.991 volume_upload_ms=0.406 12-30 02:26:44.197 19785 19785 I Ovirix  : Player: pos=2210.057,294.133,-647.079 yaw=-2.924 pitch=0.050 ground=0 jumps=100 landings=121 walls=14842 steps=22596 move=-0.00,1.00 run=1
+PASS: PNG captured: coverage-final-cavern-walk-01-end.png
+PASS: Ovirix foreground required before touch injection
+PASS: cycle 1: no suspended frames
+PASS: am start successful
+PASS: cycle 1: process retained
+PASS: Ovirix foreground required before touch injection
+PASS: cycle 2: no suspended frames
+PASS: am start successful
+PASS: cycle 2: process retained
+PASS: Ovirix foreground required before touch injection
+PASS: cycle 3: no suspended frames
+PASS: am start successful
+PASS: cycle 3: process retained
+PASS: PNG captured: coverage-final-cavern-walk-01-resumed.png
+coverage-final-cavern-walk-01 {'elapsed_s': 221.732, 'pss_kib': 233315, 'thermal_status': 3} 12-30 02:27:16.512 19785 19785 I Ovirix  : Perf: fps=40.00 frame_ms=25.014 tick_p95_ms=25.682 tick_max_ms=26.671 gen_ms=1.684 mesh_ms=0.769 upload_ms=0.019 resident=567 limit=567 gpu=170 drawn=32 generated=2748 unloaded=2181 center=137,-40 uploads_total=5161 presented_total=8611 lod_nodes=86 lod_pending=1416 lod_drawn=26 lod_ms=9.323 gpu_bytes=40681368 cpu_pending=0 lod_occluded=0 render_ms=14.958 gpu_ms=3.616 swap_ms=0.633 lod_masked=17 lod_near_level=0 draw_calls=62 volume_active=1 volume_gen_ms=73.981 volume_upload_ms=0.356 12-30 02:27:16.897 19785 19785 I Ovirix  : Player: pos=2196.300,265.000,-627.300 yaw=-2.032 pitch=0.050 ground=1 jumps=116 landings=143 walls=18890 steps=25813 move=0.00,0.00 run=0
+coverage-final-cavern-walk-01 {'elapsed_s': 252.014, 'pss_kib': 466391, 'thermal_status': 3} 12-30 02:27:46.888 19785 19785 I Ovirix  : Perf: fps=39.98 frame_ms=25.404 tick_p95_ms=25.291 tick_max_ms=25.510 gen_ms=1.684 mesh_ms=3.039 upload_ms=0.038 resident=567 limit=567 gpu=567 drawn=74 generated=2748 unloaded=2181 center=137,-40 uploads_total=6773 presented_total=9826 lod_nodes=1301 lod_pending=201 lod_drawn=141 lod_ms=7.322 gpu_bytes=252467616 cpu_pending=0 lod_occluded=190 render_ms=15.008 gpu_ms=5.686 swap_ms=0.695 lod_masked=133 lod_near_level=0 draw_calls=219 volume_active=1 volume_gen_ms=73.981 volume_upload_ms=0.356 12-30 02:27:47.312 19785 19785 I Ovirix  : Player: pos=2196.300,265.000,-627.300 yaw=-2.032 pitch=0.050 ground=1 jumps=116 landings=143 walls=18890 steps=29463 move=0.00,0.00 run=0
+{'pid': 93597, 'status': 'failed_or_interrupted', 'apk_sha256': 'b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e', 'completed_cases': [], 'started_epoch': 1798586035.814532, 'current_case': 'coverage-final-cavern-walk-01', 'error': 'KeyboardInterrupt: ', 'finished_epoch': 1798586867.0795302}
+Traceback (most recent call last):
+  File "/home/softadastra/gk/ovirix/build/run_phase06_campaign.py", line 35, in <module>
+    walk('coverage-final-cavern-walk-01','999',150,['--position','2240.5,356.01,-639.5','--look','1.484,0.05','--lifecycle'],post=90)
+  File "/home/softadastra/gk/ovirix/build/run_phase06_campaign.py", line 19, in walk
+    job(label,command,timeout)
+  File "/home/softadastra/gk/ovirix/build/run_phase06_campaign.py", line 15, in job
+    subprocess.run(['python3','scripts/phase06_job.py','--label',label,'--timeout',str(timeout),'--',*command],check=True)
+  File "/home/softadastra/.pyenv/versions/3.9.9/lib/python3.9/subprocess.py", line 507, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/home/softadastra/.pyenv/versions/3.9.9/lib/python3.9/subprocess.py", line 1126, in communicate
+    self.wait()
+  File "/home/softadastra/.pyenv/versions/3.9.9/lib/python3.9/subprocess.py", line 1189, in wait
+    return self._wait(timeout=timeout)
+  File "/home/softadastra/.pyenv/versions/3.9.9/lib/python3.9/subprocess.py", line 1917, in _wait
+    (pid, sts) = self._try_wait(0)
+  File "/home/softadastra/.pyenv/versions/3.9.9/lib/python3.9/subprocess.py", line 1875, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+KeyboardInterrupt
+coverage-final-cavern-walk-01 {'elapsed_s': 282.322, 'pss_kib': 480007, 'thermal_status': 3} 12-30 02:28:17.288 19785 19785 I Ovirix  : Perf: fps=40.00 frame_ms=25.027 tick_p95_ms=25.034 tick_max_ms=25.051 gen_ms=1.684 mesh_ms=3.039 upload_ms=0.038 resident=567 limit=567 gpu=567 drawn=74 generated=2748 unloaded=2181 center=137,-40 uploads_total=6973 presented_total=11042 lod_nodes=1501 lod_pending=0 lod_drawn=141 lod_ms=7.325 gpu_bytes=268243616 cpu_pending=0 lod_occluded=234 render_ms=11.091 gpu_ms=6.648 swap_ms=1.012 lod_masked=133 lod_near_level=0 draw_calls=219 volume_active=1 volume_gen_ms=73.981 volume_upload_ms=0.356 12-30 02:28:17.413 19785 19785 I Ovirix  : Player: pos=2196.300,265.000,-627.300 yaw=-2.032 pitch=0.050 ground=1 jumps=116 landings=143 walls=18890 steps=33075 move=0.00,0.00 run=0
+Traceback (most recent call last):
+  File "/home/softadastra/gk/ovirix/scripts/qualify_terrain_walk.py", line 91, in <module>
+    d.check('PASS: native queue ' in result and 'completed' in result,'Instrumentation reports completed exploration')
+  File "/home/softadastra/gk/ovirix/scripts/device_support.py", line 50, in check
+    if not condition:raise RuntimeError(description)
+RuntimeError: Instrumentation reports completed exploration

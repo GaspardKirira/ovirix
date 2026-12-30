@@ -1,0 +1,7 @@
+{
+  "status": "PASS: official Android NDK CMake through Vix, coverage copy and draw-call diagnostics",
+  "artifact": ".vix/build/a00f6320ebe0402d16d8fa23bc9a3ffe/backend/libovirix.so",
+  "sha256": "3c905ae06a9eeb607ec44ea76433e19221474169cbd12cd03b394eae4524a27a",
+  "architecture": "AArch64",
+  "coverage_copy_symbol": true
+}

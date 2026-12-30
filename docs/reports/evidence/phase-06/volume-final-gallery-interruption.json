@@ -1,0 +1,19 @@
+{
+  "host_observation": "Collection process exited143 (SIGTERM); source not identified",
+  "completed_manifest": "volume-final-views-01.json",
+  "completed_scenes": [
+    "plain",
+    "cliff",
+    "summit",
+    "snow",
+    "ice",
+    "beach",
+    "canyon"
+  ],
+  "incomplete_scene": "cave",
+  "unfinished_scene_not_qualified": true,
+  "continuation": "volume-final-views-02",
+  "apk_sha256": "d516dd57350df16316f63dcb8d3cea80e5fb7c011621cb4c463002fcdefc33cc",
+  "thermal_status_at_interruption": 2,
+  "native_crash_not_inferred_from_host_exit": true
+}

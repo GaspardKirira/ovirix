@@ -1,0 +1,38 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "d516dd57350df16316f63dcb8d3cea80e5fb7c011621cb4c463002fcdefc33cc",
+  "scenes": [
+    {
+      "name": "cave",
+      "seed": "999",
+      "requested_position": "2240.5,356.01,-639.5",
+      "requested_views": "0:0.12,1.57:0.05,-1.57:0.08,0:0.7",
+      "actual_views": [
+        "index=1; pos=2240.5,356.0,-639.5; yaw=0.0; pitch=0.112",
+        "index=2; pos=2240.5,356.0,-639.5; yaw=1.562; pitch=0.05",
+        "index=3; pos=2240.5,356.0,-639.5; yaw=-1.577; pitch=0.08",
+        "index=4; pos=2240.5,356.0,-639.5; yaw=-0.009; pitch=0.7"
+      ],
+      "pictures": [
+        "volume-final-views-02-cave-1.png",
+        "volume-final-views-02-cave-2.png",
+        "volume-final-views-02-cave-3.png",
+        "volume-final-views-02-cave-4.png"
+      ]
+    },
+    {
+      "name": "highland",
+      "seed": "20261229",
+      "requested_position": null,
+      "requested_views": "-0.43:0.5,1.0:0.15",
+      "actual_views": [
+        "index=1; pos=1089.5,184.0,831.5; yaw=-0.43; pitch=0.492",
+        "index=2; pos=1089.5,184.0,831.5; yaw=0.987; pitch=0.15"
+      ],
+      "pictures": [
+        "volume-final-views-02-highland-1.png",
+        "volume-final-views-02-highland-2.png"
+      ]
+    }
+  ]
+}

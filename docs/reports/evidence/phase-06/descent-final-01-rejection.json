@@ -1,0 +1,14 @@
+{
+  "status": "REJECTED; deliberately stopped after observed collision defect",
+  "apk_sha256": "92d888a5c9616e667f24a05d9613d3afb7f2ccc0b82504d8a9943d586322d76c",
+  "cause": "Vertical collision rollback marked ground=1 while 0.057m above support",
+  "sample_number": 51,
+  "position": [
+    1481.897,
+    526.057,
+    -91.475
+  ],
+  "stop": "Authorized host am force-stop own Ovirix only; instrumentation Process crashed result is this deliberate stop, not evidence of native crash",
+  "correction": "Resolve vertical collision to crossed voxel face; tests high fall/contact/ceiling and replay required",
+  "qualified_exploration_seconds": 0
+}

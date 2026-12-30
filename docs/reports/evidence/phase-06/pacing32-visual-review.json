@@ -1,0 +1,107 @@
+{
+  "apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "scope": "Actual full-resolution ADB images opened individually and technically inspected; owner artistic/touch validation NOT TESTED",
+  "images": [
+    {
+      "picture": "pacing32-views-01-plain-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Herbe/terre détaillées et arbres minimaux conservés ; chaînes derrière les arbres et perspective atmosphérique."
+    },
+    {
+      "picture": "pacing32-views-01-plain-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Massif dominant observé depuis une plaine ; relief intermédiaire et horizon continus dans ce cadrage."
+    },
+    {
+      "picture": "pacing32-views-01-cliff-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Falaises monumentales avec calcaire et strates sombres ; arbres proches comme référence métrique."
+    },
+    {
+      "picture": "pacing32-views-01-cliff-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Paroi stratifiée continue et pente herbe/terre au pied ; motifs sombres rocheux distincts du ciel, aucun trou de ciel identifié dans la paroi."
+    },
+    {
+      "picture": "pacing32-views-01-summit-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Panorama depuis le sommet : plusieurs chaînes et vallées séparées par la brume, texture rocheuse au premier plan."
+    },
+    {
+      "picture": "pacing32-views-01-summit-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Plateau et versants stratifiés, vallée profonde et relief éloigné ; couverture LOD continue dans le cadrage observé."
+    },
+    {
+      "picture": "pacing32-views-01-snow-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Crêtes enneigées et parois stratifiées ; contraste des versants, proximité détaillée et plans lointains distincts, sans trou identifié dans ce cadrage."
+    },
+    {
+      "picture": "pacing32-views-01-snow-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Neige sur les faces supérieures et roche exposée sur les flancs ; sommet proche en voxels métriques, vallées et chaînes à l’horizon."
+    },
+    {
+      "picture": "pacing32-views-01-ice-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Glace bleu clair translucide, roche sombre visible par contraste, détail pixelisé proche et marches métriques continues."
+    },
+    {
+      "picture": "pacing32-views-01-ice-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Frontière glace/ardoise et géométrie du versant visibles sous deux angles ; couverture de terrain continue dans ce cadrage. Glace statique, pas un système aquatique."
+    },
+    {
+      "picture": "pacing32-views-01-beach-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Bassin sableux sec entre falaises ; transitions sable/terre/herbe et parois rocheuses continues, montagnes au fond. Aucun système d’eau dans la phase6."
+    },
+    {
+      "picture": "pacing32-views-01-beach-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Texels du sable proches et marches bordant le bassin ; continuité des parois et du sol dans le cadrage observé."
+    },
+    {
+      "picture": "pacing32-views-01-canyon-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Gorge calcaire, marches métriques et arbres proches ; continuité de la paroi et détails des textures visibles."
+    },
+    {
+      "picture": "pacing32-views-01-canyon-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Régression de la falaise : aucune microfissure bleue identifiée dans la paroi opaque de ce cadrage ; strate et géométrie proches continues. Ce contrôle ne prétend pas couvrir tous les points de vue possibles."
+    },
+    {
+      "picture": "pacing32-views-01-cave-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Sol, parois et plafond basaltiques présents ; détail métrique proche, aucun ciel parasite identifié."
+    },
+    {
+      "picture": "pacing32-views-01-cave-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Grande galerie et passage lointain volumétrique, brume souterraine ; ancien rideau du heightfield extérieur absent dans ce cadrage."
+    },
+    {
+      "picture": "pacing32-views-01-cave-3.png",
+      "technical_visual_check": "passed",
+      "observations": "Galerie opposée, plafond, sol et parois ; volume lointain simplifié présent et raccord proche continu dans le cadrage observé."
+    },
+    {
+      "picture": "pacing32-views-01-cave-4.png",
+      "technical_visual_check": "passed",
+      "observations": "Vue vers le plafond basaltique : détail voxel proche continu, sans ciel ou ancien rideau extérieur identifié."
+    },
+    {
+      "picture": "pacing32-views-01-highland-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Falaise monumentale claire, strates sombres et sommet enneigé au-dessus du sous-bois ; textures et marches proches, couverture du versant continue."
+    },
+    {
+      "picture": "pacing32-views-01-highland-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Vallée ouverte entre des parois, plusieurs chaînes lointaines avec plans atmosphériques ; végétation minimale conservée et transitions de sol visibles."
+    }
+  ],
+  "complete_gallery_review": true
+}

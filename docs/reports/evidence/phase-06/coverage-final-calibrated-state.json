@@ -1,0 +1,10 @@
+{
+  "pid": 101205,
+  "status": "failed_or_interrupted",
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "completed_cases": [],
+  "started_epoch": 1798587653.2337995,
+  "thermal_policy": "Start <=2 AND current HAL skin<=43C on two samples 60s apart; stop route at >=3, preserve raw failures.",
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/coverage-final-recovery-02-cooldown.json'",
+  "finished_epoch": 1798587653.2340221
+}

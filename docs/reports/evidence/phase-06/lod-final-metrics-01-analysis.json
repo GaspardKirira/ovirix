@@ -1,0 +1,56 @@
+{
+  "source": "SurfaceFlinger actualPresentTime, second latency column",
+  "clock_for_intervals": "device monotonic nanoseconds",
+  "scope": "observed presentations in completed active exploration windows",
+  "boundary_margin_seconds": 2,
+  "phone_minus_host_wall_offset_seconds_estimate": 1.6509929895401,
+  "phone_minus_host_wall_offset_seconds_bounds": [
+    1.1375501155853271,
+    2.164435863494873
+  ],
+  "wall_anchor_uncertainty": "host receipt minus last ring presentation; transport/display latency not calibrated",
+  "coverage_claim": "Observed frames only. A timestamp ring is not an exhaustive GPU/CPU trace.",
+  "collector_receipt_gaps_over_2_5_seconds": [],
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "walks": {
+    "lod-final-descent-01": {
+      "observed_intervals": 27578,
+      "observed_interval_seconds": 689.6260813100012,
+      "mean_ms": 25.006384846979476,
+      "p50_ms": 24.960978,
+      "p95_ms": 33.297119,
+      "p99_ms": 33.429321,
+      "max_ms": 74.924235,
+      "intervals_over_33_333_ms": 609,
+      "first_approximate_wall_epoch": 1798577945.523124,
+      "last_approximate_wall_epoch": 1798578635.1573448,
+      "requested_window_seconds_after_margin": 758.954999923706
+    },
+    "lod-final-424242-01": {
+      "observed_intervals": 9674,
+      "observed_interval_seconds": 246.04425890900072,
+      "mean_ms": 25.433559945110606,
+      "p50_ms": 24.958456,
+      "p95_ms": 33.287476,
+      "p99_ms": 33.449015,
+      "max_ms": 416.012695,
+      "intervals_over_33_333_ms": 169,
+      "first_approximate_wall_epoch": 1798578796.9353778,
+      "last_approximate_wall_epoch": 1798579042.9862392,
+      "requested_window_seconds_after_margin": 246.06699991226196
+    },
+    "lod-final-20261229-01": {
+      "observed_intervals": 9796,
+      "observed_interval_seconds": 246.0024864490005,
+      "mean_ms": 25.11254455379747,
+      "p50_ms": 24.956767,
+      "p95_ms": 33.288289,
+      "p99_ms": 33.458862,
+      "max_ms": 382.701009,
+      "intervals_over_33_333_ms": 193,
+      "first_approximate_wall_epoch": 1798579129.928135,
+      "last_approximate_wall_epoch": 1798579375.951168,
+      "requested_window_seconds_after_margin": 246.03799962997437
+    }
+  }
+}

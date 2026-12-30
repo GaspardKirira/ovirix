@@ -1,0 +1,30 @@
+{
+  "status": "INTERRUPTED rejected benchmark",
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.013,
+      "pss_kib": 121891,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 32.87,
+      "pss_kib": 284810,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 63.855,
+      "pss_kib": 328090,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 94.798,
+      "pss_kib": 367874,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 125.752,
+      "pss_kib": 378619,
+      "thermal_status": 3
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "roi_xyxy": [
+    450,
+    200,
+    1600,
+    800
+  ],
+  "sky_blue_criterion": "B>R+25 and B>G+12 and G>R+10",
+  "observations": [
+    {
+      "picture": "lod-final-views-01-canyon-2.png",
+      "blue_pixels": 25
+    },
+    {
+      "picture": "volume-final-views-01-canyon-2.png",
+      "blue_pixels": 0
+    }
+  ],
+  "limitation": "Same scene and requested controls; actual yaw differs slightly. This is not a pixel-aligned image difference. CPU rays in the historical failing image hit solid limestone."
+}

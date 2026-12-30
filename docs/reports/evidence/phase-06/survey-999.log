@@ -1,0 +1,13 @@
+SEED 999 GENERATOR 3 SPAWN 0.5,116.01,0.5
+SURVEY spacing=128m side=16384m samples=16641 min=18 max=957
+SURFACE 1 samples=12127
+SURFACE 6 samples=458
+SURFACE 7 samples=463
+SURFACE 8 samples=1253
+SURFACE 9 samples=31
+SURFACE 10 samples=305
+SURFACE 11 samples=689
+SURFACE 12 samples=324
+SURFACE 13 samples=118
+SURFACE 14 samples=804
+SURFACE 15 samples=69

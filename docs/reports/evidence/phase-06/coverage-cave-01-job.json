@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "pid": 92018,
+  "cwd": "/home/softadastra/gk/ovirix",
+  "command": [
+    "python3",
+    "scripts/capture_terrain_scenes.py",
+    "--adb",
+    "/home/softadastra/Android/Sdk/platform-tools/adb",
+    "--serial",
+    "21251FDEE003KB",
+    "--label",
+    "coverage-cave-01",
+    "--scene",
+    "cave"
+  ],
+  "timeout_seconds": 240,
+  "started_epoch": 1798585522.943621,
+  "apk_sha256": "321291c9419e8e2989a4bc0a9e4a892727f815f3471b320d559b0254a0e2b509",
+  "owned_child_process_group": 92019,
+  "exit_code": 0,
+  "finished_epoch": 1798585632.5100749
+}

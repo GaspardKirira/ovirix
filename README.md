@@ -14,13 +14,20 @@ cours, les preuves et le prochain scénario à exécuter.
   1640,71 m, 56,09 FPS moyens, minimum 45,40 FPS par fenêtre ; résidence CPU/GPU
   au plus 150/150 chunks et PSS mesuré 121,04..126,77 Mio. Trois reprises,
   mode avion et lancement normal sans instrumentation réussis, aucun crash/ANR observé.
-- Phases 6–18 : TODO. Aucun achèvement de la 0.1.0 n'est déclaré.
+- Phase6 : PASS technique. Grands reliefs, textures originales32², ciel,
+  atmosphère, LOD et cavernes qualifiés. Campagne de mesure32Hz :1967,911s
+  actives sur cinq seeds, minimum31,04FPS ; vingt vues examinées. APK final
+  corrigé320744octets, régression90s/3reprises/offline/remise PASS ; comparaison
+  explicite du correctif de diagnostic avec le paquet mesuré. Voir le
+  [rapport6](docs/reports/phase-06.md) pour la provenance des deuxSHA.
+- Phases 7–18 : TODO. Aucun achèvement de la 0.1.0 n'est déclaré.
 - L'ergonomie et l'appréciation du jeu restent à valider par le propriétaire.
 
-L'APK qualifié est archivé sous `build/artifacts/ovirix-phase05-debug.apk`
-(324229 octets). La directive courante impose l'arrêt après la phase 5, afin
-de laisser le propriétaire explorer manuellement le monde. La phase 6 n'est pas
-commencée. Voir le [rapport de phase 5](docs/reports/phase-05.md) et le
+L'APK historique de phase 5 est archivé sous `build/artifacts/ovirix-phase05-debug.apk`
+(324229 octets), avec son code publié dans `25b9ea9`. La mission courante
+porte sur les phases 6 à 10, dans l'ordre, avec qualification, commit et push
+indépendants après chaque phase. L'arrêt est fixé après la phase 10 ; la phase 11
+reste exclue. Voir le [rapport de phase 5](docs/reports/phase-05.md) et le
 [suivi de restauration](docs/reports/evidence/phase-05/pending-device-restoration.json).
 
 Le code courant affiche un monde procédural et des commandes tactiles. Il ne
@@ -48,7 +55,9 @@ Depuis la racine, adapter les chemins locaux une première fois :
 cp local.properties.example local.properties
 # Modifier sdk.dir, cmake.dir et ovirix.ndk.dir selon l'hôte.
 export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
-./gradlew --offline --no-daemon --console=plain :app:assembleDebug
+python3 scripts/check_resources.py && \
+CMAKE_BUILD_PARALLEL_LEVEL=1 nice -n 10 ionice -c 2 -n 7 \
+  ./gradlew --offline --no-daemon --console=plain --max-workers=1 :app:assembleDebug
 ```
 
 `cmake.dir=/usr` réutilise CMake/Ninja système. `ovirix.ndk.dir` pointe vers
@@ -60,21 +69,32 @@ L'application reste hors ligne indépendamment de la préparation des outils.
 APK : `app/build/outputs/apk/debug/app-debug.apk`, signature de développement
 Gradle (`~/.android/debug.keystore`). Les clés, APK, caches et chemins locaux
 sont ignorés par Git. Les APK et snapshots source des phases 2, 3 et 4 sont
-conservés localement sous `build/artifacts/`. L'APK courant couvre la phase 5,
+conservés localement sous `build/artifacts/`. L'APK courant teste la phase 6,
 pas l'intégralité de la roadmap 0.1.0.
 
 ```sh
 cmake -S . -B build/host -G Ninja -DCMAKE_BUILD_TYPE=Debug
-cmake --build build/host
-ctest --test-dir build/host -V --output-on-failure
+python3 scripts/check_resources.py && \
+nice -n 10 ionice -c 2 -n 7 cmake --build build/host --parallel 1
+python3 scripts/check_resources.py && \
+nice -n 10 ionice -c 2 -n 7 ctest --test-dir build/host -j1 -V --output-on-failure
 python3 scripts/inspect_apk.py --sdk "$HOME/Android/Sdk" \
-  --ndk "$HOME/gk/gkvix/experiments/android-ndk/android-ndk-r27c" --phase 5
+  --ndk "$HOME/gk/gkvix/experiments/android-ndk/android-ndk-r27c" --phase 6
 ```
 
 Les tests CPU sont indépendants d'Android : mathématiques, données voxel,
 coutures de meshes, simulation, raycast, entrées tactiles, génération,
 spawn et résidence. Les assertions restent actives. ASan/UBSan/LSan ont été
 exécutés sur l'hôte ; LeakSanitizer nécessite ici une exécution sans ptrace.
+
+Vix.cpp a priorité sur cette machine partagée. Avant chaque tâche lourde,
+consulter le contrôle de ressources : il faut reporter le travail si
+`heavy_task_allowed` vaut `false`, utiliser un seul job si `workers` vaut 1,
+et ne pas lancer plusieurs compilations ou suites lourdes Ovirix simultanément.
+Le contrôle rapporte mémoire disponible, swap/pagination, charge, pressions
+mémoire/CPU/I/O, disque et processus visibles. La visibilité des processus peut
+être limitée par l'espace de noms ; les pressions et la charge restent à prendre
+en compte. Les pools CMake bornent également la compilation à deux jobs maximum.
 
 ## Installer et lancer
 
@@ -105,8 +125,47 @@ rôle jusqu'à sa levée ou annulation. Le terrain n'est pas modifiable à ce st
 
 ## Qualification physique
 
+La qualification de phase6 est documentée ; les outils ci-dessous permettent de la rejouer. Les gestes
+automatiques nécessitent un téléphone laissé sans manipulation simultanée.
+Les images stationnaires ne comptent pas dans la durée d’exploration.
+Avant un parcours, `scripts/wait_device_cooldown.py --adb "$ADB" --serial
+"$OVIRIX_SERIAL" --label refroidissement-unique` attend deux relevés thermiques
+au plus modérés et une température de peau HAL<=43°C. Les parcours s’arrêtent dès le niveau Android3 pour refroidissement.
+Ces pauses restent distinctes du temps actif mesuré.
+
 ```sh
-./gradlew --offline --no-daemon --console=plain :app:assembleDebug :input-tests:assembleDebug
+python3 scripts/check_resources.py && \
+CMAKE_BUILD_PARALLEL_LEVEL=1 nice -n 10 ionice -c 2 -n 7 \
+  ./gradlew --offline --no-daemon --console=plain --max-workers=1 \
+  :app:assembleDebug :input-tests:assembleDebug
+python3 scripts/qualify_terrain_walk.py --adb "$ADB" --serial "$OVIRIX_SERIAL" \
+  --label essai-unique --route docs/reports/evidence/phase-06/descent-beach-999.csv \
+  --position=1504.5,544.01,-95.5 --look=-1.8,-0.12 \
+  --seconds 1800 --warmup 60 --postwait 65 --lifecycle
+python3 scripts/analyze_terrain_walk.py essai-unique
+python3 scripts/capture_terrain_scenes.py --adb "$ADB" --serial "$OVIRIX_SERIAL" \
+  --label vues-uniques --scene plain --scene summit --scene cave
+```
+
+L’état, les autres scénarios requis et les résultats effectivement acquis sont
+dans le [rapport 6](docs/reports/phase-06.md). Chaque nom d’essai doit être unique.
+Le générateur courant est la version 3 ; les versions 1 et 2 restent explicites
+pour les empreintes et expériences historiques. Les hauteurs, cavernes et
+arbres de v2 sont conservés en v3 ; les sols exposés sont affinés.
+
+Le terrain conserve des voxels métriques et une projection à9km. Après mesure
+du goulot GPU, le rendu3D est borné à1920×1080maximum (1920×886 sur lePixel),
+avec commandes à la résolution native3120×1440. Présentation visant32Hz (qualification technique documentée), simulation
+120Hz ; cette configuration laisse une marge pour l'objectif30FPS soutenus.
+Les résultats réels et la distinction entre essais rejetés et qualifiés sont
+dans le rapport. Les poses `ovirix.position=x,y,z` et `ovirix.look=yaw,pitch`
+servent aux scènes de qualification initiales ; aucune position n'est réécrite
+pendant les parcours tactiles.
+
+Les scripts historiques `verify_phase1.py` à `verify_phase5.py` ciblent leurs
+sources/APK archivés. Exemple pour le snapshot de phase 5 uniquement :
+
+```sh
 python3 scripts/verify_phase5.py --adb "$ADB" --serial "$OVIRIX_SERIAL" \
   --seconds 300 --resume-qualification
 "$ADB" -s "$OVIRIX_SERIAL" uninstall com.gaspardkirira.ovirix.inputtests
@@ -151,8 +210,10 @@ cmake -S . -B build/ndk -G Ninja \
   -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake" \
   -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-21 \
   -DANDROID_STL=c++_static -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON
-cmake --build build/ndk
-vix build --verbose \
+python3 scripts/check_resources.py
+nice -n 10 ionice -c 2 -n 7 cmake --build build/ndk --parallel 2
+python3 scripts/check_resources.py
+nice -n 10 ionice -c 2 -n 7 vix build --verbose -j 2 \
   -m=-DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake" \
   -m=-DANDROID_ABI=arm64-v8a -m=-DANDROID_PLATFORM=android-21 \
   -m=-DANDROID_STL=c++_static -m=-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON
@@ -163,4 +224,4 @@ l'APK. Ne pas ajouter `--platform` au parcours Vix ni employer son moteur natif.
 
 Rapports : [phase 1](docs/reports/phase-01.md), [phase 2](docs/reports/phase-02.md),
 [phase 3](docs/reports/phase-03.md), [phase 4](docs/reports/phase-04.md),
-[phase 5](docs/reports/phase-05.md).
+[phase 5](docs/reports/phase-05.md), [phase 6](docs/reports/phase-06.md).

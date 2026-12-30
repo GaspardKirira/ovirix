@@ -1,0 +1,43 @@
+{
+  "scope": "Final publication inventory and secret-pattern scan after qualified-source and documentation checks; actual commit and push pending",
+  "epoch": 1798596632.3562052,
+  "branch": "main",
+  "head": "25b9ea95d52218447a870a2d8d49a34b02cb9a31",
+  "remote": "https://github.com/GaspardKirira/ovirix.git",
+  "files_count": 2119,
+  "total_bytes": 456721164,
+  "extension_counts": {
+    ".txt": 2,
+    ".md": 5,
+    ".gradle": 1,
+    ".cpp": 18,
+    ".hpp": 11,
+    ".png": 212,
+    ".log": 1528,
+    ".json": 237,
+    ".svg": 34,
+    ".csv": 41,
+    ".jsonl": 9,
+    ".properties": 1,
+    ".java": 1,
+    ".py": 19
+  },
+  "files_over_50_mib": [],
+  "unexpected_generated_or_local_files": [],
+  "potential_secret_locations": [],
+  "deleted_tracked_files": [],
+  "qualified_application_sources_changed": [],
+  "apk_sha256": "6dac2226bc7f73c38a2b32c054b8c0b425dc4b55ad254af440971fcdfe10d9d7",
+  "apk_bytes": 320744,
+  "diff_whitespace_check": true,
+  "ignored_examples": [
+    "app/build/outputs/apk/debug/app-debug.apk",
+    "local.properties",
+    "build/phase06-precommit-review-current.json"
+  ],
+  "staged_paths_reviewed": 2120,
+  "staged_deletions": [],
+  "code_and_document_whitespace_check": "PASS excluding preserved raw evidence",
+  "raw_evidence_whitespace": "Original Logcat/ADB/compiler outputs retained byte-for-byte; trailing spaces and terminal blank lines are not source-code defects",
+  "forbidden_generated_files_staged": []
+}

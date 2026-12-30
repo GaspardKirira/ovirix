@@ -1,0 +1,64 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 567723361 Realtime: 742711862
+
+** MEMINFO in pid 16211 [com.gaspardkirira.ovirix] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    20416    20392        8       17    22368    32544    26800     3049
+  Dalvik Heap      775      744        0       32     4464   262144     2173   259971
+ Dalvik Other     5841      896        0       60    11196                           
+        Stack      968      968        0        0      976                           
+       Ashmem        7        0        0        0      860                           
+    Other dev       17        0        8        0      596                           
+     .so mmap     4166      192     1108        5    49940                           
+    .jar mmap      936        0       24        0    45124                           
+    .apk mmap      170        0      120        0     1024                           
+    .dex mmap      692      688        0        0     1452                           
+    .oat mmap        9        0        0        0     1708                           
+    .art mmap     7933     7624      152       16    20196                           
+   Other mmap      215        4      208        0     1052                           
+   EGL mtrack    71312    71312        0        0    71312                           
+    GL mtrack    31212    31212        0        0    31212                           
+      Unknown      583      572        0        2     1584                           
+        TOTAL   145384   134604     1628      132   265064   294688    28973   263020
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:     8520                          24660
+         Native Heap:    20392                          22368
+                Code:     2248                         109220
+               Stack:      968                            976
+            Graphics:   102524                         102524
+       Private Other:     1580
+              System:     9152
+             Unknown:                                    5316
+ 
+           TOTAL PSS:   145384            TOTAL RSS:   265064       TOTAL SWAP PSS:      132
+ 
+ Objects
+               Views:        5         ViewRootImpl:        1
+         AppContexts:        6           Activities:        1
+              Assets:       32        AssetManagers:        0
+       Local Binders:       15        Proxy Binders:       56
+       Parcel memory:        6         Parcel count:       26
+    Death Recipients:        0             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):      364                             33
+ Other (nonmalloced):       76                             58
+ 
+ Shared Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+  (Enable debug.hwui.bitmap_ashmem_long_name sysprop to count unique bitmap allocations)
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 
+ 

@@ -1,0 +1,13 @@
+{
+  "status": "PASS: current volumetric cavern sources through Vix and official Android NDK CMake",
+  "artifact": ".vix/build/a00f6320ebe0402d16d8fa23bc9a3ffe/backend/libovirix.so",
+  "sha256": "20243134d2d97d458ee659a30691c18e3f0b01f8e9bc6c3a4f10e9e2774cc10c",
+  "architecture": "AArch64",
+  "toolchain_cache_lines": [
+    "ANDROID_ABI:UNINITIALIZED=arm64-v8a",
+    "ANDROID_PLATFORM:UNINITIALIZED=android-21",
+    "CMAKE_TOOLCHAIN_FILE:FILEPATH=/home/softadastra/gk/gkvix/experiments/android-ndk/android-ndk-r27c/build/cmake/android.toolchain.cmake",
+    "OVIRIX_BUILD_JOBS:STRING=2"
+  ],
+  "worker_and_framebuffer_symbols_present": true
+}

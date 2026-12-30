@@ -1,6 +1,8 @@
 #include <android/input.h>
 #include <android/log.h>
 #include <android/looper.h>
+#include <android/window.h>
+#include <cstdio>
 #include <android/native_activity.h>
 
 #include "egl_graphics.hpp"
@@ -18,6 +20,7 @@
 #include <charconv>
 #include <string>
 #include <exception>
+#include <optional>
 #include <algorithm>
 
 static_assert(__cplusplus >= 202002L, "Ovirix requires C++20");
@@ -29,6 +32,7 @@ struct Application final {
     ovirix::WorldStream stream;
     ovirix::World& world=stream.world;
     bool diagnostics=true;
+    int trace_hz=1;
     float measured_fps=0;
     unsigned diagnostic_frames=0;
     std::array<double,256> frame_intervals{};
@@ -40,24 +44,41 @@ struct Application final {
     bool focused=false;
     int timer=-1;
     using Clock=std::chrono::steady_clock;
-    Clock::time_point last_frame{},last_diagnostic{};
+    Clock::time_point last_frame{},last_diagnostic{},last_player_log{};
     ovirix::EglGraphics graphics;
     ANativeWindow* window = nullptr;
     bool resumed = false;
 
-    Application(std::uint64_t seed,int distance,bool diag):stream(seed,distance),diagnostics(diag){
-        stream.measurements=diag;player.position=stream.generator.safe_spawn();stream.bootstrap(player.position);
+    Application(std::uint64_t seed,int distance,bool diag,std::optional<ovirix::Vec3> requested,ovirix::Vec2 look,int trace):stream(seed,distance),diagnostics(diag){
+        trace_hz=std::clamp(trace,1,10);stream.measurements=diag;
+        bool accepted=false;
+        if(requested){auto p=*requested;
+            bool safe=std::isfinite(p.x)&&std::isfinite(p.y)&&std::isfinite(p.z)&&std::abs(p.x)<=10000000&&std::abs(p.z)<=10000000&&p.y>=1&&p.y<1533;
+            if(safe){
+                for(int y=int(std::floor(p.y+.0001));y<=int(std::floor(p.y+1.8-.0001));++y)
+                for(int z=int(std::floor(p.z-.2999));z<=int(std::floor(p.z+.2999));++z)
+                for(int x=int(std::floor(p.x-.2999));x<=int(std::floor(p.x+.2999));++x)
+                    if(ovirix::material(stream.generator.sample({x,y,z})).solid)safe=false;
+                if(!ovirix::material(stream.generator.sample({int(std::floor(p.x)),int(std::floor(p.y))-1,int(std::floor(p.z))})).solid)safe=false;
+            }
+            if(safe){player.position=p;accepted=true;}
+            else __android_log_write(ANDROID_LOG_WARN,"Ovirix","Unsafe qualification start rejected; using safe generated spawn");
+        }
+        if(!accepted)player.position=stream.generator.safe_spawn();
+        player.yaw=std::remainder(look.x,6.283185307F);player.pitch=std::clamp(look.y,-1.45F,1.45F);
+        stream.bootstrap(player.position);
         if(diag)__android_log_print(ANDROID_LOG_INFO,"Ovirix","World bootstrap: chunks=%zu fingerprint=%llu",world.chunks.size(),static_cast<unsigned long long>(ovirix::world_fingerprint(world)));
         __android_log_print(ANDROID_LOG_INFO,"Ovirix","World: generator=%u seed=%llu distance=%d resident_limit=%zu spawn=%.3f,%.3f,%.3f",ovirix::WorldGenerator::version,static_cast<unsigned long long>(seed),stream.radius,stream.limit,player.position.x,player.position.y,player.position.z);
     }
     ~Application() { release_window(); }
 
     void stop_timer() noexcept {
+        graphics.pause();
         if(timer>=0){ALooper_removeFd(ALooper_forThread(),timer);close(timer);timer=-1;}
         controls.cancel();player.reset_clock();
     }
     void start_timer(){
-        if(!resumed||!focused||!window||timer>=0)return;
+        if(!resumed||!focused||!window||!graphics.ready()||timer>=0)return;
         timer=timerfd_create(CLOCK_MONOTONIC,TFD_CLOEXEC|TFD_NONBLOCK);
         if(timer<0){__android_log_print(ANDROID_LOG_ERROR,"Ovirix","timerfd_create failed: %d",errno);return;}
         auto callback=[](int fd,int events,void* data)->int{
@@ -66,7 +87,9 @@ struct Application final {
             return 1;
         };
         if(ALooper_addFd(ALooper_forThread(),timer,0,ALOOPER_EVENT_INPUT,callback,this)!=1){close(timer);timer=-1;__android_log_write(ANDROID_LOG_ERROR,"Ovirix","timer looper registration failed");return;}
-        itimerspec spec{};spec.it_value.tv_nsec=16666666;spec.it_interval=spec.it_value;
+        // Leave thermal headroom for sustained exploration on the reference
+        // phone. Physics remains fixed at 120 Hz, independent of presentation.
+        itimerspec spec{};spec.it_value.tv_nsec=31250000;spec.it_interval=spec.it_value;
         if(timerfd_settime(timer,0,&spec,nullptr)!=0){__android_log_write(ANDROID_LOG_ERROR,"Ovirix","timer arm failed");stop_timer();return;}
         last_frame=Clock::now();last_diagnostic=last_frame;diagnostic_frames=graphics.frames();frame_interval_count=0;
     }
@@ -85,7 +108,10 @@ struct Application final {
             std::sort(frame_intervals.begin(),frame_intervals.begin()+frame_interval_count);
             double p95=frame_interval_count?frame_intervals[(frame_interval_count-1)*95/100]:0;
             double maximum=frame_interval_count?frame_intervals[frame_interval_count-1]:0;frame_interval_count=0;
-            if(diagnostics)__android_log_print(ANDROID_LOG_INFO,"Ovirix","Perf: fps=%.2f frame_ms=%.3f tick_p95_ms=%.3f tick_max_ms=%.3f gen_ms=%.3f mesh_ms=%.3f upload_ms=%.3f resident=%zu limit=%zu gpu=%zu drawn=%u generated=%u unloaded=%u center=%d,%d uploads_total=%u presented_total=%u",measured_fps,dt*1000,p95,maximum,stream.generation_ms,metrics.mesh_ms,metrics.upload_ms,world.chunks.size(),stream.limit,metrics.resident,metrics.drawn,stream.generated,stream.unloaded,center.x,center.z,metrics.uploads,graphics.frames());
+            if(diagnostics)__android_log_print(ANDROID_LOG_INFO,"Ovirix","Perf: fps=%.2f frame_ms=%.3f tick_p95_ms=%.3f tick_max_ms=%.3f gen_ms=%.3f mesh_ms=%.3f upload_ms=%.3f resident=%zu limit=%zu gpu=%zu drawn=%u generated=%u unloaded=%u center=%d,%d uploads_total=%u presented_total=%u lod_nodes=%zu lod_pending=%zu lod_drawn=%u lod_ms=%.3f gpu_bytes=%zu cpu_pending=%zu lod_occluded=%u render_ms=%.3f gpu_ms=%.3f swap_ms=%.3f lod_masked=%u lod_near_level=%d draw_calls=%u volume_active=%d volume_gen_ms=%.3f volume_upload_ms=%.3f",measured_fps,dt*1000,p95,maximum,stream.generation_ms,metrics.mesh_ms,metrics.upload_ms,world.chunks.size(),stream.limit,metrics.resident,metrics.drawn,stream.generated,stream.unloaded,center.x,center.z,metrics.uploads,graphics.frames(),metrics.lod_nodes,metrics.lod_pending,metrics.lod_drawn,metrics.lod_ms,metrics.gpu_bytes,stream.pending(),metrics.lod_occluded,metrics.render_ms,metrics.gpu_ms,graphics.swap_ms(),metrics.lod_masked,metrics.lod_near_level,metrics.draw_calls,int(metrics.volume_active),metrics.volume_generation_ms,metrics.volume_upload_ms);
+        }
+        if(diagnostics&&now-last_player_log>=std::chrono::milliseconds(1000/trace_hz)){
+            last_player_log=now;
             if(diagnostics)__android_log_print(ANDROID_LOG_INFO,"Ovirix","Player: pos=%.3f,%.3f,%.3f yaw=%.3f pitch=%.3f ground=%d jumps=%u landings=%u walls=%u steps=%u move=%.2f,%.2f run=%d",player.position.x,player.position.y,player.position.z,player.yaw,player.pitch,player.grounded,player.jumps,player.landings,player.wall_hits,player.steps,input.move.x,input.move.y,input.run);
             if(diagnostics&&target)__android_log_print(ANDROID_LOG_INFO,"Ovirix","Target: block=%d,%d,%d face=%d,%d,%d distance=%.2f",target->block.x,target->block.y,target->block.z,target->face.x,target->face.y,target->face.z,target->distance);
         }
@@ -105,10 +131,16 @@ struct Application final {
             return;
         }
         if (!graphics.ready() && !graphics.initialize(window, world)) {
+            stop_timer();
             return;
         }
         const auto result = graphics.draw(reason,world,player,controls,target.has_value());
-        if (result == ovirix::DrawResult::presented || result == ovirix::DrawResult::skipped) {
+        if (result == ovirix::DrawResult::presented) {
+            start_timer();
+            return;
+        }
+        if (result == ovirix::DrawResult::skipped) {
+            stop_timer();
             return;
         }
         graphics.reset();
@@ -122,8 +154,10 @@ struct Application final {
                 if (retry != ovirix::DrawResult::presented && retry != ovirix::DrawResult::skipped) {
                     graphics.reset();
                 }
+                if(retry==ovirix::DrawResult::presented){start_timer();return;}
             }
         }
+        stop_timer();
     }
 };
 
@@ -271,7 +305,15 @@ extern "C" JNIEXPORT void ANativeActivity_onCreate(
     auto known=intent_string(activity,"ovirix.seed");if(!known.empty()){auto [end,error]=std::from_chars(known.data(),known.data()+known.size(),seed);if(error!=std::errc{}||end!=known.data()+known.size())__android_log_write(ANDROID_LOG_WARN,"Ovirix","Invalid seed; use an unsigned integer");}
     int distance=2;auto distance_text=intent_string(activity,"ovirix.distance");if(!distance_text.empty())std::from_chars(distance_text.data(),distance_text.data()+distance_text.size(),distance);
     bool diagnostics=intent_string(activity,"ovirix.diagnostics")!="0";
-    try{activity->instance = new (std::nothrow) Application(seed,distance,diagnostics);}catch(const std::exception& error){__android_log_print(ANDROID_LOG_ERROR,"Ovirix","World initialization failed: %s",error.what());ANativeActivity_finish(activity);return;}
+    std::optional<ovirix::Vec3> requested;auto pos=intent_string(activity,"ovirix.position");char tail=0;
+    if(!pos.empty()){ovirix::Vec3 p;if(std::sscanf(pos.c_str(),"%lf,%lf,%lf%c",&p.x,&p.y,&p.z,&tail)==3)requested=p;}
+    ovirix::Vec2 look;auto facing=intent_string(activity,"ovirix.look");
+    if(!facing.empty()&&std::sscanf(facing.c_str(),"%f,%f%c",&look.x,&look.y,&tail)!=2)look={};
+    if(!std::isfinite(look.x)||!std::isfinite(look.y))look={};
+    int trace=1;auto traceText=intent_string(activity,"ovirix.trace_hz");if(!traceText.empty())std::from_chars(traceText.data(),traceText.data()+traceText.size(),trace);
+    // Scoped to this game window; no global timeout or phone setting is changed.
+    ANativeActivity_setWindowFlags(activity,AWINDOW_FLAG_KEEP_SCREEN_ON,0);
+    try{activity->instance = new (std::nothrow) Application(seed,distance,diagnostics,requested,look,trace);}catch(const std::exception& error){__android_log_print(ANDROID_LOG_ERROR,"Ovirix","World initialization failed: %s",error.what());ANativeActivity_finish(activity);return;}
     if (!activity->instance) {
         __android_log_write(ANDROID_LOG_ERROR, "Ovirix", "Application allocation failed");
         ANativeActivity_finish(activity);

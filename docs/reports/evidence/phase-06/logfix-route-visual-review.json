@@ -1,0 +1,16 @@
+{
+  "scope": "Actual new-package route images opened; technical inspection, not owner artistic review",
+  "apk_sha256": "6dac2226bc7f73c38a2b32c054b8c0b425dc4b55ad254af440971fcdfe10d9d7",
+  "images": [
+    {
+      "picture": "logfix-regression-01-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Vue rapprochée contre une paroi terre/herbe texturée ; HUD32FPS et contrôles présents, pas de notification personnelle. Ce cadrage ne prouve pas à lui seul la continuité d’un panorama."
+    },
+    {
+      "picture": "logfix-regression-01-resumed.png",
+      "technical_visual_check": "passed",
+      "observations": "Vue rapprochée contre une paroi terre/herbe texturée ; HUD32FPS et contrôles présents, pas de notification personnelle. Ce cadrage ne prouve pas à lui seul la continuité d’un panorama."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "seed_argument": "999",
+  "route": "docs/reports/evidence/phase-06/descent-beach-999.csv",
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "wall_seconds": 915.653000881,
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.016,
+      "pss_kib": 124903,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 32.837,
+      "pss_kib": 297054,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 63.868,
+      "pss_kib": 311051,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 94.903,
+      "pss_kib": 329645,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 125.959,
+      "pss_kib": 415269,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 156.961,
+      "pss_kib": 334425,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 187.977,
+      "pss_kib": 335275,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 218.998,
+      "pss_kib": 374543,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 249.982,
+      "pss_kib": 422363,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 280.995,
+      "pss_kib": 426491,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 312.013,
+      "pss_kib": 336895,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 343.192,
+      "pss_kib": 336895,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 374.51,
+      "pss_kib": 427567,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 405.523,
+      "pss_kib": 430807,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 436.571,
+      "pss_kib": 340535,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 467.777,
+      "pss_kib": 341963,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 498.795,
+      "pss_kib": 428768,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 530.007,
+      "pss_kib": 429076,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 561.002,
+      "pss_kib": 430876,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 592.101,
+      "pss_kib": 349448,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 623.281,
+      "pss_kib": 349448,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 654.335,
+      "pss_kib": 350980,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 685.393,
+      "pss_kib": 350996,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 716.693,
+      "pss_kib": 354432,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 747.915,
+      "pss_kib": 433575,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 778.988,
+      "pss_kib": 361475,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 810.156,
+      "pss_kib": 362779,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 842.163,
+      "pss_kib": 225525,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 872.626,
+      "pss_kib": 344505,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 903.131,
+      "pss_kib": 344797,
+      "thermal_status": 2
+    }
+  ],
+  "lifecycle_completed": true,
+  "captured": true,
+  "checkpoints": []
+}

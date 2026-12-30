@@ -38,9 +38,29 @@ int main() {
     auto hit=raycast(course,{.5F,6.62F,1.5F},{0,0,-1});assert(hit&&hit->block.z==-4&&hit->face.z==1);
     player.position={.5F,5.01F,1.5F};player.velocity={};player.reset_clock();
     for(int i=0;i<60;++i)player.advance(course,{},1.0/60);
-    InputState jumping;jumping.jump=true;player.advance(course,jumping,1.0/60);float start_y=player.position.y,max_y=start_y;
+    InputState jumping;jumping.jump=true;player.advance(course,jumping,1.0/60);double start_y=player.position.y,max_y=start_y;
     for(int i=0;i<120;++i){player.advance(course,{},1.0/60);max_y=std::max(max_y,player.position.y);}
     assert(max_y>6&&player.grounded&&player.jumps==1);
+    World drop;
+    for(int cy=-1;cy<=2;++cy)for(int cz=-1;cz<=0;++cz)for(int cx=-1;cx<=0;++cx)
+        drop.chunks.try_emplace(ChunkPos{cx,cy,cz});
+    for(int z=-8;z<8;++z)for(int x=-8;x<8;++x)drop.set({x,0,z},BlockId::stone);
+    for(double height:{2.057,12.193,31.273})for(double hz:{20.0,60.0,120.0}){
+        Player falling;falling.position={-.5,height,-.5};bool landed=false;
+        for(int tick=0;tick<int(hz*5);++tick){
+            falling.advance(drop,{},1/hz);
+            assert(!falling.overlaps(drop,falling.position));
+            if(falling.grounded){assert(std::abs(falling.position.y-1)<.0001);landed=true;}
+        }
+        assert(landed);
+    }
+    drop.set({-1,3,-1},BlockId::stone);
+    Player ceiling;ceiling.position={-.5,1,-.5};ceiling.grounded=true;
+    InputState ceiling_jump;ceiling_jump.jump=true;ceiling.advance(drop,ceiling_jump,1.0/120);
+    double highest=ceiling.position.y;
+    for(int tick=0;tick<240;++tick){ceiling.advance(drop,{},1.0/120);highest=std::max(highest,ceiling.position.y);assert(!ceiling.overlaps(drop,ceiling.position));}
+    assert(std::abs(highest-1.2)<.0001&&ceiling.grounded);
+    std::cout<<"PASS vertical contacts: varied high falls at 20/60/120 Hz, exact grounded support, ceiling contact and negative coordinates\n";
     Player a,b;InputState diagonal;diagonal.move={1,1};
     for(int i=0;i<20;++i)a.advance(course,diagonal,1.0/20);
     for(int i=0;i<120;++i)b.advance(course,diagonal,1.0/120);
@@ -53,7 +73,7 @@ int main() {
     touch.up(2);touch.up(7);touch.cancel();assert(touch.take().move.x==0&&!touch.take().run);
     InputState extreme;extreme.look.y=99;player.advance(course,extreme,0);assert(player.pitch<=1.45F);
     std::cout<<"PASS phase4: fixed timestep 20/120 Hz equivalence, wall/diagonal collisions, jump/gravity/landing, ray face, multitouch roles and cancel\n";
-    WorldGenerator generator(424242),other(999);
+    WorldGenerator generator(424242,1),other(999,1);
     std::map<ChunkPos,Chunk> ordered;
     for(int x=-1;x<=1;++x)for(int y=0;y<6;++y)ordered[{x,y,-1}]=generator.generate({x,y,-1});
     unsigned differing=0;
@@ -69,13 +89,13 @@ int main() {
     assert(high>=55&&low<=28);
     std::cout<<"Generator features: trunks="<<trunks<<" leaves="<<foliage<<" cave samples="<<caves<<" sampled height range="<<low<<".."<<high<<'\n';
     for(int z=-64;z<64;z+=7)for(int x=-64;x<64;++x)assert(std::abs(generator.height(x,z)-generator.height(x+1,z))<=3);
-    WorldStream streaming(424242,1);auto spawn=generator.safe_spawn();streaming.bootstrap(spawn);
+    WorldStream streaming(424242,1,1);auto spawn=generator.safe_spawn();streaming.bootstrap(spawn);
     std::cout<<"Reference bootstrap seed=424242 chunks="<<streaming.world.chunks.size()<<" fingerprint="<<world_fingerprint(streaming.world)<<'\n';
     Player born;born.position=spawn;assert(!born.overlaps(streaming.world,spawn));assert(material(generator.sample({static_cast<int>(std::floor(spawn.x)),static_cast<int>(std::floor(spawn.y))-1,static_cast<int>(std::floor(spawn.z))})).solid);
     for(int i=0;i<70;++i){auto previous=streaming.generated;streaming.update({-40,spawn.y,33});assert(streaming.generated-previous<=1);assert(streaming.world.chunks.size()<=streaming.limit);}
     assert(streaming.generated>54&&streaming.unloaded>0&&streaming.center().x==-3&&streaming.center().z==2);
     for(int distance=1;distance<=3;++distance){
-        WorldStream bounded(424242,distance);bounded.bootstrap(spawn);
+        WorldStream bounded(424242,distance,1);bounded.bootstrap(spawn);
         assert(bounded.limit==static_cast<std::size_t>((2*distance+1)*(2*distance+1)*6));
         for(Vec3 destination:{Vec3{-80,spawn.y,-97},Vec3{113,spawn.y,81},spawn}){
             for(std::size_t i=0;i<=bounded.limit;++i){
@@ -92,5 +112,5 @@ int main() {
     assert(aabb_visible(Mat4::identity(),{-.5F,-.5F,-.5F},{.5F,.5F,.5F}));
     assert(!aabb_visible(Mat4::identity(),{2,2,2},{3,3,3}));
     std::uint64_t fingerprint=1469598103934665603ULL;for(const auto& [key,chunk]:ordered){(void)key;for(auto id:chunk.blocks){fingerprint^=static_cast<std::uint8_t>(id);fingerprint*=1099511628211ULL;}}
-    std::cout<<"PASS phase5: generator="<<WorldGenerator::version<<" seed=424242 fingerprint="<<fingerprint<<" order independence, multiple seeds, sample/seam agreement, negative streaming, safe spawn, resident bound and frustum\n";
+    std::cout<<"PASS phase5: generator="<<generator.algorithm()<<" seed=424242 fingerprint="<<fingerprint<<" order independence, multiple seeds, sample/seam agreement, negative streaming, safe spawn, resident bound and frustum\n";
 }

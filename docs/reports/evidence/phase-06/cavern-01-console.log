@@ -1,0 +1,25 @@
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: APK installed
+PASS: am start successful
+PASS: native process active: 9865
+PASS: C++20 retained
+PASS: Panorama test APK installed
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: cavern-01-cave-1.png
+Captured cavern-01-cave 1
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: cavern-01-cave-2.png
+Captured cavern-01-cave 2
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: cavern-01-cave-3.png
+Captured cavern-01-cave 3
+PASS: Ovirix foreground required before touch injection
+PASS: PNG captured: cavern-01-cave-4.png
+Captured cavern-01-cave 4
+PASS: Panorama completed: cave
+PASS: All requested viewpoints captured: cave
+PASS: No application/graphics/pose error: cave
+PASS: No fatal crash: cave
+PASS: No crash/ANR in own application history
+Technical scene capture complete; inspect the actual images before checking visual criteria.

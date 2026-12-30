@@ -1,0 +1,19 @@
+{
+  "pid": 110193,
+  "status": "technical_cases_complete_visual_review_and_report_pending",
+  "apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "completed_cases": [
+    "pacing32-descent-01",
+    "pacing32-424242-01",
+    "pacing32-20261229-01",
+    "pacing32-random-01",
+    "pacing32-random-02",
+    "pacing32-cavern-walk-01",
+    "pacing32-views-01",
+    "pacing32-handoff-01"
+  ],
+  "started_epoch": 1798589249.9717226,
+  "thermal_policy": "Start <=2 AND current HAL skin<=43C on two samples 60s apart; stop route at >=3, preserve raw failures.",
+  "current_case": "pacing32-handoff-01",
+  "finished_epoch": 1798595532.941851
+}

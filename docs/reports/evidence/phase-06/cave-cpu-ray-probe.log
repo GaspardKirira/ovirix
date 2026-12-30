@@ -1,0 +1,7 @@
+Corrected temporary diagnostic; owning pixel array, no conditional initializer_list lifetime.
+1000,15 first_solid=48.3224 pos=2222,383,-677 material=13 heightfield_first=1
+500,20 first_solid=60.7118 pos=2204,386,-680 material=13 heightfield_first=2
+1500,150 first_solid=42.5601 pos=2238,379,-677 material=13 heightfield_first=1
+1500,600 first_solid=39.3667 pos=2238,365,-679 material=13 heightfield_first=1
+2900,500 first_solid=60.0187 pos=2284,369,-680 material=13 heightfield_first=1
+1550,700 first_solid=34.7709 pos=2240,361,-675 material=13 heightfield_first=1

@@ -1,0 +1,45 @@
+{
+  "status": "INTERRUPTED rejected benchmark",
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.008,
+      "pss_kib": 136533,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 32.767,
+      "pss_kib": 417648,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 63.718,
+      "pss_kib": 553210,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 94.817,
+      "pss_kib": 575098,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 125.836,
+      "pss_kib": 579409,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 156.848,
+      "pss_kib": 586396,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 187.833,
+      "pss_kib": 657978,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 218.86,
+      "pss_kib": 657922,
+      "thermal_status": 3
+    }
+  ]
+}

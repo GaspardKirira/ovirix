@@ -1,0 +1,109 @@
+Threads: 48 total,   1 running,  47 sleeping,   0 stopped,   0 zombie
+  Mem:    11550M total,    11331M used,      219M free,        1M buffers
+ Swap:     3071M total,     2997M used,       74M free,     3861M cached
+800%cpu  50%user   0%nice  29%sys 711%idle   0%iow  11%irq   0%sirq   0%host
+  TID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ THREAD          PROCESS
+17520 u0_a430      10 -10  17G 720M 619M R 42.8   6.2   3:15.95 rdkirira.ovirix com.gaspardkirira.ovirix
+17599 u0_a430      10 -10  17G 720M 619M S  7.1   6.2   0:13.08 mali-cmar-backe com.gaspardkirira.ovirix
+18360 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:01.40 OvirixOwnTeleme com.gaspardkirira.ovirix
+18359 u0_a430      12  -8  17G 720M 619M S  0.0   6.2   0:00.00 process reaper  com.gaspardkirira.ovirix
+17610 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 InteractionJank com.gaspardkirira.ovirix
+17609 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.04 InsetsAnimation com.gaspardkirira.ovirix
+17606 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 SurfaceSyncGrou com.gaspardkirira.ovirix
+17607 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:01.50 binder:17520_4  com.gaspardkirira.ovirix
+17605 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:01.39 binder:17520_4  com.gaspardkirira.ovirix
+17600 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 rdkirira.ovirix com.gaspardkirira.ovirix
+17588 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17573 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.18 mali-mem-purge  com.gaspardkirira.ovirix
+17575 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17586 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17587 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17590 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17596 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17598 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17574 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17569 u0_a430      30  10  17G 720M 619M S  0.0   6.2   0:00.00 android.bg      com.gaspardkirira.ovirix
+17564 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 ProtoLogBackgro com.gaspardkirira.ovirix
+17565 u0_a430      18  -2  17G 720M 619M S  0.0   6.2   0:00.00 hwuiTask0       com.gaspardkirira.ovirix
+17566 u0_a430      18  -2  17G 720M 619M S  0.0   6.2   0:00.00 hwuiTask1       com.gaspardkirira.ovirix
+17560 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17562 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17561 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17563 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-cmar-backe com.gaspardkirira.ovirix
+17548 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-mem-purge  com.gaspardkirira.ovirix
+17554 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17555 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17557 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17552 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17551 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17546 u0_a430      16  -4  17G 720M 619M S  0.0   6.2   0:00.00 RenderThread    com.gaspardkirira.ovirix
+17538 u0_a430      12  -8  17G 720M 619M S  0.0   6.2   0:04.79 Instrumentation com.gaspardkirira.ovirix
+17535 u0_a430      29   9  17G 720M 619M S  0.0   6.2   0:00.00 Profile Saver   com.gaspardkirira.ovirix
+17534 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 TracingMuxer    com.gaspardkirira.ovirix
+17533 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:03.32 binder:17520_3  com.gaspardkirira.ovirix
+17530 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 binder:17520_1  com.gaspardkirira.ovirix
+17532 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:01.12 binder:17520_2  com.gaspardkirira.ovirix
+17527 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.00 FinalizerDaemon com.gaspardkirira.ovirix
+17525 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.14 HeapTaskDaemon  com.gaspardkirira.ovirix
+17526 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.01 ReferenceQueueD com.gaspardkirira.ovirix
+17521 u0_a430       0 -20  17G 720M 619M S  0.0   6.2   0:00.00 Signal Catcher  com.gaspardkirira.ovirix
+17524 u0_a430      29   9  17G 720M 619M S  0.0   6.2   0:00.65 Jit thread pool com.gaspardkirira.ovirix
+17528 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.00 FinalizerWatchd com.gaspardkirira.ovirix
+17522 u0_a430       0 -20  17G 720M 619M S  0.0   6.2   0:00.00 perfetto_hprof_ com.gaspardkirira.ovirix
+17523 u0_a430       0 -20  17G 720M 619M S  0.0   6.2   0:00.00 ADB-JDWP Connec com.gaspardkirira.ovirix
+
+
+
+Threads: 48 total,   0 running,  48 sleeping,   0 stopped,   0 zombie
+  Mem:    11550M total,    11331M used,      218M free,        1M buffers
+ Swap:     3071M total,     2997M used,       74M free,     3861M cached
+800%cpu  52%user   1%nice  27%sys 709%idle   0%iow  10%irq   3%sirq   0%host
+  TID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ THREAD          PROCESS
+17520 u0_a430      10 -10  17G 720M 619M S 41.0   6.2   3:16.07 rdkirira.ovirix com.gaspardkirira.ovirix
+17599 u0_a430      10 -10  17G 720M 619M S  3.5   6.2   0:13.10 mali-cmar-backe com.gaspardkirira.ovirix
+17538 u0_a430      12  -8  17G 720M 619M S  2.0   6.2   0:04.79 Instrumentation com.gaspardkirira.ovirix
+17605 u0_a430      20   0  17G 720M 619M S  1.5   6.2   0:01.39 binder:17520_4  com.gaspardkirira.ovirix
+18360 u0_a430      20   0  17G 720M 619M S  0.5   6.2   0:01.40 OvirixOwnTeleme com.gaspardkirira.ovirix
+17607 u0_a430      20   0  17G 720M 619M S  0.5   6.2   0:01.50 binder:17520_4  com.gaspardkirira.ovirix
+18359 u0_a430      12  -8  17G 720M 619M S  0.0   6.2   0:00.00 process reaper  com.gaspardkirira.ovirix
+17610 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 InteractionJank com.gaspardkirira.ovirix
+17609 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.04 InsetsAnimation com.gaspardkirira.ovirix
+17606 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 SurfaceSyncGrou com.gaspardkirira.ovirix
+17600 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 rdkirira.ovirix com.gaspardkirira.ovirix
+17575 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17596 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17598 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17574 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17586 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17587 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17588 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17590 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17573 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.18 mali-mem-purge  com.gaspardkirira.ovirix
+17569 u0_a430      30  10  17G 720M 619M S  0.0   6.2   0:00.00 android.bg      com.gaspardkirira.ovirix
+17564 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 ProtoLogBackgro com.gaspardkirira.ovirix
+17565 u0_a430      18  -2  17G 720M 619M S  0.0   6.2   0:00.00 hwuiTask0       com.gaspardkirira.ovirix
+17566 u0_a430      18  -2  17G 720M 619M S  0.0   6.2   0:00.00 hwuiTask1       com.gaspardkirira.ovirix
+17563 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-cmar-backe com.gaspardkirira.ovirix
+17561 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17562 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17560 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17557 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17548 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-mem-purge  com.gaspardkirira.ovirix
+17552 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17554 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17555 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17551 u0_a430      10 -10  17G 720M 619M S  0.0   6.2   0:00.00 mali-utility-wo com.gaspardkirira.ovirix
+17546 u0_a430      16  -4  17G 720M 619M S  0.0   6.2   0:00.00 RenderThread    com.gaspardkirira.ovirix
+17535 u0_a430      29   9  17G 720M 619M S  0.0   6.2   0:00.00 Profile Saver   com.gaspardkirira.ovirix
+17534 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 TracingMuxer    com.gaspardkirira.ovirix
+17533 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:03.32 binder:17520_3  com.gaspardkirira.ovirix
+17530 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:00.00 binder:17520_1  com.gaspardkirira.ovirix
+17532 u0_a430      20   0  17G 720M 619M S  0.0   6.2   0:01.12 binder:17520_2  com.gaspardkirira.ovirix
+17522 u0_a430       0 -20  17G 720M 619M S  0.0   6.2   0:00.00 perfetto_hprof_ com.gaspardkirira.ovirix
+17525 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.14 HeapTaskDaemon  com.gaspardkirira.ovirix
+17528 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.00 FinalizerWatchd com.gaspardkirira.ovirix
+17527 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.00 FinalizerDaemon com.gaspardkirira.ovirix
+17521 u0_a430       0 -20  17G 720M 619M S  0.0   6.2   0:00.00 Signal Catcher  com.gaspardkirira.ovirix
+17523 u0_a430       0 -20  17G 720M 619M S  0.0   6.2   0:00.00 ADB-JDWP Connec com.gaspardkirira.ovirix
+17524 u0_a430      29   9  17G 720M 619M S  0.0   6.2   0:00.65 Jit thread pool com.gaspardkirira.ovirix
+17526 u0_a430      24   4  17G 720M 619M S  0.0   6.2   0:00.01 ReferenceQueueD com.gaspardkirira.ovirix

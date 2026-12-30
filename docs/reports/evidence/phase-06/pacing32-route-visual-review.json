@@ -1,0 +1,47 @@
+{
+  "scope": "Actual route screenshots opened; technical inspection. Owner artistic/touch review NOT TESTED.",
+  "apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "images": [
+    {
+      "picture": "pacing32-descent-01-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Arrivée effective dans le bassin sableux ; textures et marches proches, coteaux et massif lointain présents ; aucun trou observé dans ce cadrage."
+    },
+    {
+      "picture": "pacing32-descent-01-resumed.png",
+      "technical_visual_check": "passed",
+      "observations": "Après les reprises, couverture continue dans ce cadrage ; parents LOD encore grossiers au moment de la capture, avant raffinement progressif. Cette image ne prouve pas une absence de changements de silhouette pendant le chargement."
+    },
+    {
+      "picture": "pacing32-424242-01-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Sol et paroi terre/herbe texturés, falaise stratifiée au-dessus. Les petits motifs bleu sombre ont été contrôlés :RGB~39..58, neuf sondes rencontrent de l’ardoise12 et une du calcaire11, couleurs incompatibles avec le ciel clair du shader ; pas de trou de ciel identifié sur ces motifs.",
+      "supporting_probe": "pacing32-cliff-dark-pixel-probe.log"
+    },
+    {
+      "picture": "pacing32-20261229-01-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Granite texturé, herbe et terre proches sur la pente ; perspective vers plusieurs massifs et vallées éloignés ; marches et couverture du relief continus dans ce cadrage."
+    },
+    {
+      "picture": "pacing32-random-01-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Plaine ouverte herbeuse, collines intermédiaires et plusieurs chaînes à l’horizon, sommets froids ; géométrie générée, profondeur atmosphérique et couverture continue dans ce cadrage. Seed réellement aléatoire10703795107636200819."
+    },
+    {
+      "picture": "pacing32-random-02-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Bassin sableux sec, coteaux herbeux et reliefs lointains ; textures proches et marches continues dans le cadrage. Géographie différente de la première seed aléatoire."
+    },
+    {
+      "picture": "pacing32-cavern-walk-01-end.png",
+      "technical_visual_check": "passed",
+      "observations": "Fin du parcours face à une paroi basaltique proche : détails des faces visibles, pas de ciel parasite dans ce cadrage ; cette vue rapprochée ne qualifie pas à elle seule le panorama de la caverne."
+    },
+    {
+      "picture": "pacing32-cavern-walk-01-resumed.png",
+      "technical_visual_check": "passed",
+      "observations": "Après trois reprises, même paroi proche et contrôles HUD présents, aucun trou observé dans ce cadrage. Les quatre vues panoramiques souterraines restent à examiner séparément."
+    }
+  ]
+}

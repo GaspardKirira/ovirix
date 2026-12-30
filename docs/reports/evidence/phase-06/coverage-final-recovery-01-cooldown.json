@@ -1,0 +1,57 @@
+{
+  "status": "superseded_idle_baseline_calibration",
+  "samples": [
+    {
+      "epoch": 1798586955.0553231,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587015.169391,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587075.2819793,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587135.416149,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587195.5204537,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587255.5922277,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587315.7193305,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587375.848696,
+      "thermal_status": 3
+    },
+    {
+      "epoch": 1798587435.9778354,
+      "thermal_status": 2
+    },
+    {
+      "epoch": 1798587496.098375,
+      "thermal_status": 2
+    },
+    {
+      "epoch": 1798587556.2119286,
+      "thermal_status": 2
+    },
+    {
+      "epoch": 1798587616.335732,
+      "thermal_status": 2
+    }
+  ],
+  "started_epoch": 1798586955.005671,
+  "scope": "Ovirix stopped; passive HAL readings, no settings changed",
+  "finished_epoch": 1798587653.1790707,
+  "reason": "With Ovirix stopped, current skin converges near43C and status2; require <=2 AND skin<=43C on two samples instead of an unattainable idle status1. No settings changed."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "phase": 7,
+    "reference": "/home/softadastra/Downloads/OVIRIX-PHASE-07-WATER-SYSTEM-ART-DIRECTION.pdf",
+    "sha256": "fe7cfd53b3d52266c5b222107e81f5e39bc1baed0e90695ec3e9ddf31de5b54b",
+    "text_path": "build/references/phases07-10/phase07.txt",
+    "visual_review": "complete",
+    "text_review": "complete",
+    "all_pages_examined": 16
+  },
+  {
+    "phase": 8,
+    "reference": "/home/softadastra/Downloads/OVIRIX-PHASE-08-VEGETATION-SYSTEM-ART-DIRECTION.pdf",
+    "sha256": "2c97bcc0e0b385cc431e6105c1ac2195aa6e21330f80dac00c500def7f4cb325",
+    "text_path": "build/references/phases07-10/phase08.txt",
+    "visual_review": "complete",
+    "text_review": "complete",
+    "all_pages_examined": 21
+  },
+  {
+    "phase": 9,
+    "reference": "/home/softadastra/Downloads/OVIRIX-PHASE-09-GEOLOGICAL-MATERIAL-SYSTEM-ART-DIRECTION.pdf",
+    "sha256": "8e4830500c0a30ef68c1e60dee27f24884ae4e747e55473f1498f9111fad381f",
+    "text_path": "build/references/phases07-10/phase09.txt",
+    "visual_review": "complete",
+    "text_review": "complete",
+    "all_pages_examined": 25
+  },
+  {
+    "phase": 10,
+    "reference": "/home/softadastra/Downloads/OVIRIX-PHASE-10-CONSTRUCTION-SYSTEM-ART-DIRECTION.pdf",
+    "sha256": "d92d0cdc88c37a474f66c48760dc85a0656fffc9cbccd2ce45e670b4f5ee033e",
+    "text_path": "build/references/phases07-10/phase10.txt",
+    "visual_review": "complete",
+    "text_review": "complete",
+    "all_pages_examined": 25
+  }
+]

@@ -1,0 +1,17 @@
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: APK installed
+PASS: am start successful
+PASS: native process active: 16513
+PASS: C++20 retained
+PASS: Input-only test APK installed
+focus-recovery-01 {'elapsed_s': 2.005, 'pss_kib': 115308, 'thermal_status': 3} 12-29 21:58:52.083 16686 16686 I Ovirix  : Perf: fps=58.99 frame_ms=16.192 tick_p95_ms=16.761 tick_max_ms=17.122 gen_ms=3.165 mesh_ms=1.440 upload_ms=0.083 resident=87 limit=225 gpu=86 drawn=15 generated=87 unloaded=0 center=0,0 uploads_total=151 presented_total=65 lod_nodes=65 lod_pending=2669 lod_drawn=11 lod_ms=1.334 gpu_bytes=8623312 cpu_pending=38 lod_occluded=0 render_ms=4.455 gpu_ms=4.227 swap_ms=1.555 lod_masked=4 12-29 21:58:52.149 16686 16686 I Ovirix  : Player: pos=0.500,116.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=128 move=0.00,0.00 run=0
+focus-recovery-01 {'elapsed_s': 32.682, 'pss_kib': 332083, 'thermal_status': 3} 12-29 21:59:22.364 16686 16686 I Ovirix  : Perf: fps=60.00 frame_ms=16.685 tick_p95_ms=16.696 tick_max_ms=17.862 gen_ms=1.000 mesh_ms=0.003 upload_ms=0.026 resident=125 limit=225 gpu=125 drawn=19 generated=125 unloaded=0 center=0,0 uploads_total=2007 presented_total=1882 lod_nodes=1882 lod_pending=852 lod_drawn=11 lod_ms=7.762 gpu_bytes=183172000 cpu_pending=0 lod_occluded=0 render_ms=9.587 gpu_ms=4.360 swap_ms=1.256 lod_masked=4 12-29 21:59:22.780 16686 16686 I Ovirix  : Player: pos=0.500,116.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=3804 move=0.00,0.00 run=0
+focus-recovery-01 {'elapsed_s': 63.563, 'pss_kib': 541856, 'thermal_status': 3} 12-29 21:59:53.751 16686 16686 I Ovirix  : Perf: fps=44.56 frame_ms=21.215 tick_p95_ms=24.725 tick_max_ms=25.379 gen_ms=0.746 mesh_ms=0.005 upload_ms=0.034 resident=125 limit=225 gpu=125 drawn=20 generated=175 unloaded=50 center=0,0 uploads_total=2990 presented_total=3424 lod_nodes=2717 lod_pending=0 lod_drawn=547 lod_ms=4.567 gpu_bytes=248792408 cpu_pending=0 lod_occluded=90 render_ms=9.263 gpu_ms=19.961 swap_ms=11.867 lod_masked=9 12-29 21:59:53.751 16686 16686 I Ovirix  : Player: pos=15.574,117.000,0.445 yaw=1.630 pitch=0.002 ground=1 jumps=6 landings=11 walls=67 steps=7520 move=-0.00,0.18 run=1
+PASS: PNG captured: focus-recovery-01-end.png
+focus-recovery-01 {'elapsed_s': 95.182, 'pss_kib': 511759, 'thermal_status': 3} 12-29 22:00:25.219 16686 16686 I Ovirix  : Perf: fps=38.30 frame_ms=26.201 tick_p95_ms=26.860 tick_max_ms=28.514 gen_ms=0.866 mesh_ms=0.004 upload_ms=0.020 resident=125 limit=225 gpu=125 drawn=15 generated=250 unloaded=125 center=3,0 uploads_total=3189 presented_total=4659 lod_nodes=2701 lod_pending=0 lod_drawn=538 lod_ms=5.091 gpu_bytes=245827560 cpu_pending=0 lod_occluded=117 render_ms=10.611 gpu_ms=25.102 swap_ms=15.494 lod_masked=14 12-29 22:00:25.246 16686 16686 I Ovirix  : Player: pos=60.040,119.000,0.500 yaw=1.570 pitch=-0.152 ground=1 jumps=20 landings=31 walls=148 steps=11062 move=0.00,0.00 run=0
+PASS: Instrumentation reports completed exploration
+PASS: Completed real-input exploration marker retained
+PASS: No application/graphics errors during route
+PASS: No crash/ANR in exit history
+PASS: route evidence collected; analyze actual motion and FPS intervals separately

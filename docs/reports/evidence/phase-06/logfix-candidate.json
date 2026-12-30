@@ -1,0 +1,9 @@
+{
+  "bytes": 320744,
+  "sha256": "6dac2226bc7f73c38a2b32c054b8c0b425dc4b55ad254af440971fcdfe10d9d7",
+  "apk_path": "app/build/outputs/apk/debug/app-debug.apk",
+  "archive_path": "build/artifacts/ovirix-phase06-logfix-candidate.apk",
+  "device_validation": "PASS technical: package regression/offline/destruction/normal launch; long baseline reused only after verified diagnostic-only equivalence",
+  "presentation_target_hz": 32,
+  "physics_hz": 120
+}

@@ -13,18 +13,29 @@ bool Player::overlaps(const World& w,Vec3 p) const {
     return false;
 }
 void Player::step(const World& w,const InputState& input) {
-    constexpr float dt=1.0F/120;
+    constexpr double dt=1.0/120;
     Vec3 wish{std::sin(yaw)*input.move.y+std::cos(yaw)*input.move.x,0,-std::cos(yaw)*input.move.y+std::sin(yaw)*input.move.x};
     if(dot(wish,wish)>1)wish=normalized(wish);
     float speed=input.run?6.0F:3.2F;velocity.x=wish.x*speed;velocity.z=wish.z*speed;
     if(pending_jump_&&grounded){velocity.y=7;grounded=false;++jumps;}pending_jump_=false;
-    velocity.y=std::max(velocity.y-20*dt,-35.0F);
+    velocity.y=std::max(velocity.y-20*dt,-35.0);
     Vec3 before=position;position.x+=velocity.x*dt;
     if(overlaps(w,position)){position.x=before.x;if(velocity.x!=0)++wall_hits;velocity.x=0;}
     before=position;position.z+=velocity.z*dt;
     if(overlaps(w,position)){position.z=before.z;if(velocity.z!=0)++wall_hits;velocity.z=0;}
     bool was_grounded=grounded;grounded=false;before=position;position.y+=velocity.y*dt;
-    if(overlaps(w,position)){position.y=before.y;grounded=velocity.y<0;velocity.y=0;if(grounded&&!was_grounded)++landings;}
+    if(overlaps(w,position)){
+        // A 120 Hz step travels less than one voxel, even at terminal speed.
+        // Resolve to the crossed voxel face instead of rolling back the whole
+        // step: rollback left a gap and falsely reported a grounded player.
+        const bool falling=velocity.y<0;
+        const double contact=falling?std::ceil(position.y):std::floor(position.y+1.8)-1.8;
+        const double low=std::min(before.y,position.y),high=std::max(before.y,position.y);
+        position.y=std::clamp(contact,low,high);
+        if(overlaps(w,position))position.y=before.y;
+        grounded=falling&&std::abs(position.y-contact)<.0001;
+        velocity.y=0;if(grounded&&!was_grounded)++landings;
+    }
     ++steps;
 }
 void Player::advance(const World& w,InputState input,double seconds){
@@ -36,13 +47,13 @@ void Player::advance(const World& w,InputState input,double seconds){
 std::optional<RayHit> raycast(const World& w,Vec3 start,Vec3 direction,float reach){
     Vec3 d=normalized(direction);if(dot(d,d)<.5F)return {};
     BlockPos p{static_cast<int>(std::floor(start.x)),static_cast<int>(std::floor(start.y)),static_cast<int>(std::floor(start.z))},face{};
-    const float inf=std::numeric_limits<float>::infinity();
-    auto delta=[&](float v){return v==0?inf:std::abs(1/v);};
-    auto first=[&](float s,float v,int b){return v==0?inf:((v>0?b+1.0F:static_cast<float>(b))-s)/v;};
-    float tx=first(start.x,d.x,p.x),ty=first(start.y,d.y,p.y),tz=first(start.z,d.z,p.z),distance=0;
+    const double inf=std::numeric_limits<double>::infinity();
+    auto delta=[&](double v){return v==0?inf:std::abs(1/v);};
+    auto first=[&](double s,double v,int b){return v==0?inf:((v>0?b+1.0:static_cast<double>(b))-s)/v;};
+    double tx=first(start.x,d.x,p.x),ty=first(start.y,d.y,p.y),tz=first(start.z,d.z,p.z),distance=0;
     int sx=d.x>0?1:-1,sy=d.y>0?1:-1,sz=d.z>0?1:-1;
     for(int n=0;n<256&&distance<=reach;++n){
-        if(material(w.block(p)).solid)return RayHit{p,face,distance};
+        if(material(w.block(p)).solid)return RayHit{p,face,static_cast<float>(distance)};
         if(tx<=ty&&tx<=tz){distance=tx;tx+=delta(d.x);p.x+=sx;face={-sx,0,0};}
         else if(ty<=tz){distance=ty;ty+=delta(d.y);p.y+=sy;face={0,-sy,0};}
         else{distance=tz;tz+=delta(d.z);p.z+=sz;face={0,0,-sz};}

@@ -1,0 +1,40 @@
+{
+  "reviewer": "assistant; actual ADB screenshots visually inspected, owner review pending",
+  "images": [
+    {
+      "picture": "views-final-02-plain-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Herbe/terre/bois proches lisibles, arbres minimaux conservés, plusieurs plans montagneux et ciel ; pas de trou manifeste."
+    },
+    {
+      "picture": "views-final-02-plain-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Plaine ouverte, massif de plusieurs centaines de mètres, sommets irréguliers, brume et textures originales ; pas de raccord ouvert manifeste."
+    },
+    {
+      "picture": "views-final-02-cliff-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Falaises monumentales depuis le sol, marches et textures proches, strates de calcaire clair/ardoise bleutée ; couleurs sombres des faces rocheuses distinctes du ciel, pas de raccord ouvert manifeste. Arbres minimaux conservés."
+    },
+    {
+      "picture": "views-final-02-cliff-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Falaises monumentales depuis le sol, marches et textures proches, strates de calcaire clair/ardoise bleutée ; couleurs sombres des faces rocheuses distinctes du ciel, pas de raccord ouvert manifeste. Arbres minimaux conservés."
+    },
+    {
+      "picture": "views-final-02-summit-1.png",
+      "technical_visual_check": "passed",
+      "notes": "Panorama kilométrique depuis le sommet, vallées/crêtes/strates et plans atmosphériques visibles ; approbation artistique du propriétaire en attente."
+    },
+    {
+      "picture": "views-final-02-summit-2.png",
+      "technical_visual_check": "passed",
+      "notes": "Panorama kilométrique depuis le sommet, vallées/crêtes/strates et plans atmosphériques visibles ; approbation artistique du propriétaire en attente."
+    },
+    {
+      "picture": "views-final-02-snow-1.png",
+      "technical_visual_check": "failed",
+      "notes": "Raccord trop brutal entre marches métriques neige/roche très contrastées et relief lointain lissé. Correction et nouvelle capture obligatoires ; phase6nonqualifiée."
+    }
+  ]
+}

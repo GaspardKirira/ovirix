@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-30T00:13:01+0300",
+  "mem_available_gib": 12.57861328125,
+  "swap_used_kib": 0,
+  "load": [
+    1.87109375,
+    2.12451171875,
+    2.17041015625
+  ],
+  "pressure": {
+    "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=12\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=12",
+    "cpu": "some avg10=0.00 avg60=0.01 avg300=0.00 total=29759691\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+    "io": "some avg10=0.98 avg60=0.91 avg300=0.83 total=45295772\nfull avg10=0.85 avg60=0.82 avg300=0.75 total=40912396"
+  },
+  "paging_heavy": false,
+  "disk_available_gib": 126.99145889282227,
+  "workers": 2,
+  "heavy_task_allowed": true,
+  "vmstat": "procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu\n 1  2      0 9359032 396724 4112984    0    0  2038   589 4932    8 15  3 81  1  0  0\n 2  0      0 9358564 396724 4113060    0    0     0     0 3701 4878 10  2 87  1  0  0\n 1  0      0 9358324 396724 4112752    0    0     0   108 4089 4879 12  2 85  1  0  0\n",
+  "processes_visible_in_execution_namespace": "    PID    PPID COMMAND         %CPU %MEM   RSS\n      1       0 codex            0.4  0.1 19580\n      2       1 python3          3.2  0.0 12088\n     56       2 ps               0.0  0.0  4300\n"
+}

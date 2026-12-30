@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "pid": 142283,
+  "cwd": "/home/softadastra/gk/ovirix",
+  "command": [
+    "python3",
+    "scripts/qualify_terrain_walk.py",
+    "--adb",
+    "/home/softadastra/Android/Sdk/platform-tools/adb",
+    "--serial",
+    "21251FDEE003KB",
+    "--label",
+    "logfix-regression-01",
+    "--seed",
+    "424242",
+    "--seconds",
+    "90",
+    "--warmup",
+    "60",
+    "--postwait",
+    "30",
+    "--lifecycle"
+  ],
+  "timeout_seconds": 500,
+  "started_epoch": 1798595947.7167048,
+  "apk_sha256": "6dac2226bc7f73c38a2b32c054b8c0b425dc4b55ad254af440971fcdfe10d9d7",
+  "owned_child_process_group": 142291,
+  "exit_code": 0,
+  "finished_epoch": 1798596135.9858706
+}

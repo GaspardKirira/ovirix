@@ -1,0 +1,6 @@
+PASS phase3: math, negative coordinates, winding, internal/seam face culling; chunks=9 blocks=14891 faces=6170 naive=89346
+PASS phase4: fixed timestep 20/120 Hz equivalence, wall/diagonal collisions, jump/gravity/landing, ray face, multitouch roles and cancel
+Generator features: trunks=9 leaves=194 cave samples=372 sampled height range=22..80
+Reference bootstrap seed=424242 chunks=54 fingerprint=1042162865458043970
+PASS streaming distances 1/2/3: complete bounded caches, one generation per update, positive/negative travel and identical regeneration after eviction
+PASS phase5: generator=1 seed=424242 fingerprint=1843128652888474448 order independence, multiple seeds, sample/seam agreement, negative streaming, safe spawn, resident bound and frustum

@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "pid": 93063,
+  "cwd": "/home/softadastra/gk/ovirix",
+  "command": [
+    "python3",
+    "scripts/capture_terrain_scenes.py",
+    "--adb",
+    "/home/softadastra/Android/Sdk/platform-tools/adb",
+    "--serial",
+    "21251FDEE003KB",
+    "--label",
+    "coverage-final-views-01"
+  ],
+  "timeout_seconds": 1200,
+  "started_epoch": 1798585815.1964924,
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "owned_child_process_group": 93064,
+  "exit_code": 0,
+  "finished_epoch": 1798586581.9082541
+}

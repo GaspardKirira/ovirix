@@ -1,0 +1,21 @@
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB push build/ndk-tests/core_tests /data/local/tmp/ovirix-phase06-core_tests
+build/ndk-tests/core_tests: 1 file pushed, 0 skipped. 190.6 MB/s (2594944 bytes in 0.013s)
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'chmod 755 /data/local/tmp/ovirix-phase06-core_tests'
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'nice -n 10 /data/local/tmp/ovirix-phase06-core_tests'
+exit=0
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB push build/ndk-tests/terrain_tests /data/local/tmp/ovirix-phase06-terrain_tests
+build/ndk-tests/terrain_tests: 1 file pushed, 0 skipped. 242.6 MB/s (3085624 bytes in 0.012s)
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'chmod 755 /data/local/tmp/ovirix-phase06-terrain_tests'
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'nice -n 10 /data/local/tmp/ovirix-phase06-terrain_tests'
+exit=0
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB push build/ndk-tests/terrain_tests /data/local/tmp/ovirix-phase06-terrain_tests
+build/ndk-tests/terrain_tests: 1 file pushed, 0 skipped. 233.2 MB/s (3086296 bytes in 0.013s)
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'chmod 755 /data/local/tmp/ovirix-phase06-terrain_tests'
+
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB shell 'nice -n 10 /data/local/tmp/ovirix-phase06-terrain_tests'
+exit=0

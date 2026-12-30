@@ -1,0 +1,76 @@
+{
+  "apk_sha256": "d516dd57350df16316f63dcb8d3cea80e5fb7c011621cb4c463002fcdefc33cc",
+  "scope": "Examen technique effectif des captures ADB ; avis artistique et confort de Gaspard NOT TESTED.",
+  "images": [
+    {
+      "picture": "volume-final-views-01-plain-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Sol herbe/terre, bois/feuilles minimaux conservés ; chaîne lointaine et plans atmosphériques derrière les arbres."
+    },
+    {
+      "picture": "volume-final-views-01-plain-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Depuis la plaine, massif dominant, collines intermédiaires, horizon continu ; détails texels proches et simplification lointaine."
+    },
+    {
+      "picture": "volume-final-views-01-cliff-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Falaises monumentales encadrant le ciel ; calcaire et strates sombres, marches métriques, arbre proche utilisé comme échelle."
+    },
+    {
+      "picture": "volume-final-views-01-cliff-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Paroi stratifiée continue ; pente herbe/terre au pied, géométrie proche détaillée, aucun trou vers le ciel dans la paroi observée."
+    },
+    {
+      "picture": "volume-final-views-01-summit-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Panorama depuis544m : plusieurs chaînes et vallées éloignées, séparation atmosphérique, texture rocheuse du sommet proche."
+    },
+    {
+      "picture": "volume-final-views-01-summit-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Relief latéral : plateau élevé stratifié, vallée profonde et sommet éloigné ; couverture LOD continue dans le cadrage observé."
+    },
+    {
+      "picture": "volume-final-views-01-snow-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Massif enneigé, parois stratifiées et crêtes irrégulières ; passage des marches proches à la couleur lointaine filtrée, sans trou observé."
+    },
+    {
+      "picture": "volume-final-views-01-snow-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Crête enneigée proche : dessus blanc pixelisé et flanc rocheux distinct ; vallées et chaînes atmosphériques au-delà."
+    },
+    {
+      "picture": "volume-final-views-01-ice-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Glace statique bleue à texture originale striée et roche froide voisine ; transparence partielle perceptible, géométrie proche continue."
+    },
+    {
+      "picture": "volume-final-views-01-ice-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Autre orientation : glace sur pente froide et inclusions rocheuses, détails des faces proches ; sans système aquatique à ce stade."
+    },
+    {
+      "picture": "volume-final-views-01-beach-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Bassin sableux sec au pied des falaises, transition vers terre/herbe et massif lointain ; pas de trou observé."
+    },
+    {
+      "picture": "volume-final-views-01-beach-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Sable texturé près du joueur, largeur du bassin et coteaux voisins, géométrie continue sur ce cadrage."
+    },
+    {
+      "picture": "volume-final-views-01-canyon-1.png",
+      "technical_visual_check": "passed",
+      "observations": "Gorge calcaire : détail des strates et grande hauteur, parois et coteau boisé continus."
+    },
+    {
+      "picture": "volume-final-views-01-canyon-2.png",
+      "technical_visual_check": "passed",
+      "observations": "Régression microfissures : paroi opaque sans point de ciel bleu dans la zone contrôlée ; marches métriques conformes."
+    }
+  ]
+}

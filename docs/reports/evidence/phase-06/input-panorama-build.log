@@ -1,0 +1,68 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :input-tests:preBuild UP-TO-DATE
+> Task :input-tests:preDebugBuild UP-TO-DATE
+> Task :input-tests:checkTestedAppObfuscationDebug UP-TO-DATE
+> Task :input-tests:generateDebugResources UP-TO-DATE
+> Task :input-tests:packageDebugResources UP-TO-DATE
+> Task :app:generateDebugFeatureTransitiveDeps UP-TO-DATE
+> Task :input-tests:processDebugNavigationResources UP-TO-DATE
+> Task :input-tests:parseDebugLocalResources UP-TO-DATE
+> Task :input-tests:generateDebugRFile UP-TO-DATE
+> Task :input-tests:javaPreCompileDebug UP-TO-DATE
+> Task :input-tests:compileDebugJavaWithJavac
+> Task :input-tests:generateDebugAssets UP-TO-DATE
+> Task :input-tests:mergeDebugAssets UP-TO-DATE
+> Task :input-tests:compressDebugAssets UP-TO-DATE
+> Task :input-tests:generateDebugGlobalSynthetics UP-TO-DATE
+> Task :input-tests:processDebugJavaRes NO-SOURCE
+> Task :input-tests:mergeDebugJavaResource UP-TO-DATE
+> Task :input-tests:checkDebugDuplicateClasses UP-TO-DATE
+> Task :input-tests:desugarDebugFileDependencies UP-TO-DATE
+> Task :input-tests:mergeExtDexDebug UP-TO-DATE
+> Task :input-tests:mergeLibDexDebug UP-TO-DATE
+> Task :input-tests:checkDebugAarMetadata UP-TO-DATE
+> Task :input-tests:mapDebugSourceSetPaths UP-TO-DATE
+> Task :input-tests:compileDebugNavigationResources UP-TO-DATE
+> Task :input-tests:mergeDebugResources UP-TO-DATE
+> Task :input-tests:mergeDebugManifest UP-TO-DATE
+> Task :input-tests:processDebugManifest UP-TO-DATE
+> Task :input-tests:processDebugResources UP-TO-DATE
+> Task :input-tests:dexBuilderDebug
+> Task :input-tests:mergeProjectDexDebug
+> Task :app:configureCMakeDebug[arm64-v8a]
+> Task :app:buildCMakeDebug[arm64-v8a][ovirix]
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :input-tests:mergeDebugJniLibFolders UP-TO-DATE
+> Task :input-tests:mergeDebugNativeLibs NO-SOURCE
+> Task :input-tests:stripDebugDebugSymbols NO-SOURCE
+> Task :input-tests:validateSigningDebug UP-TO-DATE
+> Task :input-tests:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :input-tests:packageDebug
+> Task :input-tests:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :input-tests:assembleDebug
+
+BUILD SUCCESSFUL in 31s
+52 actionable tasks: 6 executed, 46 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html

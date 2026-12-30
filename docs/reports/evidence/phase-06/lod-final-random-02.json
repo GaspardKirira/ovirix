@@ -1,0 +1,66 @@
+{
+  "seed_argument": "random",
+  "route": "curved-rebased",
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "wall_seconds": 326.9031398920006,
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.02,
+      "pss_kib": 145384,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 33.011,
+      "pss_kib": 320918,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 64.114,
+      "pss_kib": 340717,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 95.262,
+      "pss_kib": 349021,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 126.364,
+      "pss_kib": 389035,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 157.523,
+      "pss_kib": 363451,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 188.63,
+      "pss_kib": 363559,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 219.652,
+      "pss_kib": 363903,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 250.666,
+      "pss_kib": 409867,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 281.805,
+      "pss_kib": 369991,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 312.984,
+      "pss_kib": 370087,
+      "thermal_status": 2
+    }
+  ],
+  "lifecycle_completed": false,
+  "captured": true,
+  "checkpoints": []
+}

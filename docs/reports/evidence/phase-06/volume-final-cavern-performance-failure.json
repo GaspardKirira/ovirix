@@ -1,0 +1,9 @@
+{
+  "status": "FAIL performance; candidate not qualified",
+  "apk_sha256": "d516dd57350df16316f63dcb8d3cea80e5fb7c011621cb4c463002fcdefc33cc",
+  "evidence": "volume-final-views-02-cave-live.log",
+  "observations": "Settled views approximately19..24FPS, GPU40..53ms, Android thermal status2",
+  "cause_hypothesis": "Volumetric DDA still executes behind exact geometry; explicit fragment depth can defer stencil rejection",
+  "correction_pending": "Detached foreground coverage copy and early shader discard before DDA",
+  "long_campaign_started": false
+}

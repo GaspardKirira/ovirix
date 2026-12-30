@@ -1,0 +1,5 @@
+Phase 6 device qualification
+PASS: Ovirix foreground required before touch injection
+$ /home/softadastra/Android/Sdk/platform-tools/adb -s 21251FDEE003KB exec-out screencap -p > /home/softadastra/gk/ovirix/docs/reports/evidence/phase-06/pacing32-handoff-01-ready-clean.png [attempt=1; exit=0; dimensions=3120x1440]
+
+PASS: PNG captured: pacing32-handoff-01-ready-clean.png

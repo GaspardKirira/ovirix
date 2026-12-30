@@ -24,8 +24,10 @@ public:
         return context_ != EGL_NO_CONTEXT && surface_ != EGL_NO_SURFACE;
     }
     void set_diagnostics(bool enabled,float fps){renderer_.set_diagnostics(enabled,fps);}
+    void pause(){renderer_.pause();}
     const VoxelRenderer::Metrics& metrics() const {return renderer_.metrics();}
     [[nodiscard]] unsigned frames() const noexcept { return frames_; }
+    [[nodiscard]] double swap_ms() const noexcept { return swap_ms_; }
 
 private:
     EGLint report_egl(const char* operation);
@@ -41,6 +43,7 @@ private:
     int height_ = 0;
     unsigned generation_ = 0;
     unsigned frames_ = 0;
+    double swap_ms_ = 0;
     VoxelRenderer renderer_;
 };
 

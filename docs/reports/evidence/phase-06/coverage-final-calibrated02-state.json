@@ -1,0 +1,13 @@
+{
+  "pid": 101495,
+  "status": "failed_or_interrupted",
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e",
+  "completed_cases": [
+    "coverage-final-cavern-walk-02"
+  ],
+  "started_epoch": 1798587682.1245153,
+  "thermal_policy": "Start <=2 AND current HAL skin<=43C on two samples 60s apart; stop route at >=3, preserve raw failures.",
+  "current_case": "coverage-final-descent-01",
+  "error": "CalledProcessError: Command '['python3', 'scripts/phase06_job.py', '--label', 'coverage-final-descent-01', '--timeout', '2200', '--', 'python3', 'scripts/qualify_terrain_walk.py', '--adb', '/home/softadastra/Android/Sdk/platform-tools/adb', '--serial', '21251FDEE003KB', '--label', 'coverage-final-descent-01', '--seed', '999', '--seconds', '1800', '--postwait', '90', '--route', 'docs/reports/evidence/phase-06/descent-beach-999.csv', '--position', '1504.5,544.01,-95.5', '--look=-1.8,-0.12', '--lifecycle']' returned non-zero exit status 1.",
+  "finished_epoch": 1798588980.5974846
+}

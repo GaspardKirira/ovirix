@@ -1,0 +1,58 @@
+{
+  "scenario": "stationary diagnostic, not prolonged exploration",
+  "seed": "999",
+  "position": "1504.5,544.01,-95.5",
+  "duration": 120,
+  "pid": "823",
+  "apk_sha256": "deedb1d8ef2670ab6fc3fa6ed0a60310ae8b59d30a0fd93abde4ce183686586b",
+  "memory": [
+    {
+      "elapsed": 15.44,
+      "pss_kib": 265147
+    },
+    {
+      "elapsed": 30.73,
+      "pss_kib": 411494
+    },
+    {
+      "elapsed": 46.05,
+      "pss_kib": 558822
+    },
+    {
+      "elapsed": 61.36,
+      "pss_kib": 558850
+    },
+    {
+      "elapsed": 76.67,
+      "pss_kib": 558884
+    },
+    {
+      "elapsed": 91.98,
+      "pss_kib": 501540
+    },
+    {
+      "elapsed": 107.35,
+      "pss_kib": 558882
+    },
+    {
+      "elapsed": 120.33,
+      "pss_kib": 558882
+    }
+  ],
+  "fps_windows": 120,
+  "fps_mean": 59.893,
+  "fps_min": 56.07,
+  "fps_min_last_30_windows": 58.97,
+  "look_requested": "1.530,-0.179",
+  "actual_final_position": [
+    1504.5,
+    544.0,
+    -95.5
+  ],
+  "actual_final_look": [
+    -1.371,
+    -0.181
+  ],
+  "camera_changed_during_measurement": true,
+  "interpretation": "Fixed player position, real camera gestures occurred. Do not claim a same-viewpoint GPU comparison or count this as prolonged exploration."
+}

@@ -1,0 +1,7 @@
+{
+  "source": "SurfaceFlinger --latency; second column actualPresentTime",
+  "clock": "device monotonic nanoseconds",
+  "receipt_epoch": "host approximate, not used for frame durations",
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "settings_changed": false
+}

@@ -1,0 +1,6 @@
+{
+  "apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "scope": "battery and USB observations; not isolated game power or an unplugged battery-life benchmark",
+  "settings_changed": false,
+  "sysfs_units": "raw kernel power_supply values; no inferred current sign or energy attribution"
+}

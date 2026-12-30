@@ -1,0 +1,6 @@
+[1/6] Building CXX object CMakeFiles/ovirix_core.dir/app/src/main/cpp/terrain_lod.cpp.o
+[2/6] Linking CXX static library libovirix_core.a
+[3/6] Linking CXX executable core_tests
+[4/6] Linking CXX executable terrain_tests
+[5/6] Building CXX object CMakeFiles/ovirix.dir/app/src/main/cpp/native_activity.cpp.o
+[6/6] Linking CXX shared library libovirix.so

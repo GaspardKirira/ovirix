@@ -1,0 +1,55 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "321291c9419e8e2989a4bc0a9e4a892727f815f3471b320d559b0254a0e2b509",
+  "scenes": [
+    {
+      "name": "cave",
+      "seed": "999",
+      "requested_position": "2240.5,356.01,-639.5",
+      "requested_views": "0:0.12,1.57:0.05,-1.57:0.08,0:0.7",
+      "actual_views": [
+        "index=1; pos=2240.5,356.0,-639.5; yaw=0.0; pitch=0.109",
+        "index=2; pos=2240.5,356.0,-639.5; yaw=1.484; pitch=0.05",
+        "index=3; pos=2240.5,356.0,-639.5; yaw=-1.467; pitch=0.08",
+        "index=4; pos=2240.5,356.0,-639.5; yaw=-0.007; pitch=0.7"
+      ],
+      "pictures": [
+        "coverage-cave-01-cave-1.png",
+        "coverage-cave-01-cave-2.png",
+        "coverage-cave-01-cave-3.png",
+        "coverage-cave-01-cave-4.png"
+      ],
+      "settled_view_performance": [
+        {
+          "view": 1,
+          "fps_min": 40.0,
+          "fps_mean": 40.00142857142857,
+          "gpu_ms_max": 17.039,
+          "sample_windows": 7
+        },
+        {
+          "view": 2,
+          "fps_min": 39.99,
+          "fps_mean": 40.00285714285714,
+          "gpu_ms_max": 15.73,
+          "sample_windows": 7
+        },
+        {
+          "view": 3,
+          "fps_min": 39.99,
+          "fps_mean": 40.00142857142857,
+          "gpu_ms_max": 15.829,
+          "sample_windows": 7
+        },
+        {
+          "view": 4,
+          "fps_min": 40.0,
+          "fps_mean": 40.0,
+          "gpu_ms_max": 18.702,
+          "sample_windows": 7
+        }
+      ]
+    }
+  ],
+  "all_settled_views_at_least_30_fps": true
+}

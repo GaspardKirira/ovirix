@@ -1,0 +1,15 @@
+PASS: ADB authorized
+PASS: Pixel 6 Pro selected
+PASS: APK installed
+PASS: am start successful
+PASS: native process active: 15860
+PASS: C++20 retained
+PASS: Input-only test APK installed
+guided-short-01 {'elapsed_s': 2.009, 'pss_kib': 141984, 'thermal_status': 1} 12-29 19:25:02.778 16020 16020 I Ovirix  : Perf: fps=59.00 frame_ms=16.525 tick_p95_ms=16.937 tick_max_ms=17.245 gen_ms=1.910 mesh_ms=1.720 upload_ms=0.017 resident=87 limit=225 gpu=55 drawn=14 generated=87 unloaded=0 center=0,0 uploads_total=195 presented_total=65 lod_nodes=65 lod_pending=2669 lod_drawn=11 lod_ms=1.135 gpu_bytes=7642912 cpu_pending=38 lod_occluded=0 12-29 19:25:03.044 16020 16020 I Ovirix  : Player: pos=0.500,116.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=152 move=0.00,0.00 run=0
+guided-short-01 {'elapsed_s': 32.772, 'pss_kib': 359646, 'thermal_status': 1} 12-29 19:25:33.059 16020 16020 I Ovirix  : Perf: fps=60.00 frame_ms=16.719 tick_p95_ms=16.839 tick_max_ms=16.903 gen_ms=0.798 mesh_ms=0.003 upload_ms=0.015 resident=125 limit=225 gpu=125 drawn=19 generated=125 unloaded=0 center=0,0 uploads_total=2126 presented_total=1882 lod_nodes=1882 lod_pending=852 lod_drawn=11 lod_ms=8.784 gpu_bytes=183172000 cpu_pending=0 lod_occluded=0 12-29 19:25:33.809 16020 16020 I Ovirix  : Player: pos=0.500,116.000,0.500 yaw=0.000 pitch=0.000 ground=1 jumps=0 landings=2 walls=0 steps=3844 move=0.00,0.00 run=0
+guided-short-01 {'elapsed_s': 63.673, 'pss_kib': 513685, 'thermal_status': 1} 12-29 19:26:04.326 16020 16020 I Ovirix  : Perf: fps=60.03 frame_ms=16.684 tick_p95_ms=17.198 tick_max_ms=26.460 gen_ms=0.620 mesh_ms=0.009 upload_ms=0.023 resident=125 limit=225 gpu=125 drawn=29 generated=150 unloaded=25 center=1,0 uploads_total=3082 presented_total=3732 lod_nodes=2701 lod_pending=0 lod_drawn=554 lod_ms=3.968 gpu_bytes=246022056 cpu_pending=0 lod_occluded=81 12-29 19:26:04.726 16020 16020 I Ovirix  : Player: pos=19.831,117.000,0.490 yaw=1.572 pitch=0.018 ground=1 jumps=7 landings=12 walls=0 steps=7554 move=-0.00,0.28 run=1
+PASS: PNG captured: guided-short-01-end.png
+Traceback (most recent call last):
+  File "/home/softadastra/gk/ovirix/scripts/qualify_terrain_walk.py", line 49, in <module>
+    logs=live.read_text()
+RuntimeError: Ovirix lost foreground during qualification

@@ -1,0 +1,21 @@
+{
+  "scope": "Observed whole-device battery data with external power, active Ovirix cases and cooling. Not isolated game power or an unplugged autonomy test.",
+  "apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "samples": 20,
+  "elapsed_seconds": 1144.5009407997131,
+  "soc_first_last_percent": [
+    32,
+    31
+  ],
+  "battery_temperature_decicelsius_min_max": [
+    406,
+    413
+  ],
+  "battery_service_status_codes_observed": [
+    2,
+    4
+  ],
+  "ac_powered_at_every_sample": true,
+  "settings_changed": false,
+  "raw_current_voltage_charge_counter": "pacing32-power-01-battery.jsonl; no current sign or power attribution inferred"
+}

@@ -1,0 +1,45 @@
+{
+  "stage": "technical checks passed; owner visual review pending",
+  "apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c",
+  "thermal_checkpoints": [
+    {
+      "name": "initial",
+      "status": 2
+    },
+    {
+      "name": "after-offline",
+      "status": 2
+    },
+    {
+      "name": "after-destruction",
+      "status": 1
+    },
+    {
+      "name": "ready",
+      "status": 1
+    }
+  ],
+  "owner_preferences_initial": {
+    "stay_on_while_plugged_in": "15",
+    "screen_brightness_mode": "0",
+    "screen_brightness": "20"
+  },
+  "airplane_initial": "0",
+  "airplane_restore_required": false,
+  "offline_completed": true,
+  "airplane_restored": true,
+  "normal_destruction_completed": true,
+  "normal_random_seed": "260325315116967185",
+  "final_pid": "3964",
+  "launcher": "com.gaspardkirira.ovirix/android.app.NativeActivity",
+  "final_airplane_state": "0",
+  "diagnostics_enabled": false,
+  "ready_screenshot": "pacing32-handoff-01-ready-clean.png",
+  "owner_preferences_final": {
+    "stay_on_while_plugged_in": "15",
+    "screen_brightness_mode": "0",
+    "screen_brightness": "20"
+  },
+  "owner_preferences_preserved": true,
+  "screenshot_note": "First capture overlaid by a personal notification; original kept only in ignored private local storage, excluded from publication. New unedited ADB capture made after natural disappearance; no interaction with notification or system settings."
+}

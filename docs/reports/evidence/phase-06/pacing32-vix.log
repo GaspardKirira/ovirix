@@ -1,0 +1,4 @@
+Compiling ovirix (dev)
+  * launcher: ccache | linker: mold | jobs: 1
+  * configured in 0.5s
+  ✔ Finished dev [unoptimized + debuginfo] in 23.8s

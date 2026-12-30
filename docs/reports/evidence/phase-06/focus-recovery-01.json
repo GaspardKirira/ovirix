@@ -1,0 +1,31 @@
+{
+  "seed_argument": "999",
+  "route": "docs/reports/evidence/phase-06/route-short.csv",
+  "apk_sha256": "5590141c24d5173bf0ca8f2a8da6a80307f1675c64eaaa1f86b6fe6f641d1d17",
+  "wall_seconds": 97.49370960499982,
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.005,
+      "pss_kib": 115308,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 32.682,
+      "pss_kib": 332083,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 63.563,
+      "pss_kib": 541856,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 95.182,
+      "pss_kib": 511759,
+      "thermal_status": 3
+    }
+  ],
+  "lifecycle_completed": false,
+  "captured": true,
+  "checkpoints": []
+}

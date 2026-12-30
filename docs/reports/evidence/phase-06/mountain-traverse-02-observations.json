@@ -1,0 +1,179 @@
+{
+  "status": "INTERRUPTED: summit reached; full traverse NOT validated",
+  "seed": 999,
+  "generator": 2,
+  "apk_sha256": "3cd12cfbb4ee75fddfa8537b8fc4f424defc478c478a85d840df3199e34ccd1a",
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.006,
+      "pss_kib": 122937,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 32.873,
+      "pss_kib": 359735,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 63.736,
+      "pss_kib": 485112,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 94.659,
+      "pss_kib": 484955,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 125.644,
+      "pss_kib": 500867,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 156.57,
+      "pss_kib": 519923,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 187.504,
+      "pss_kib": 566447,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 218.564,
+      "pss_kib": 542484,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 249.462,
+      "pss_kib": 549086,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 280.436,
+      "pss_kib": 555618,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 311.433,
+      "pss_kib": 559478,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 342.404,
+      "pss_kib": 565786,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 373.538,
+      "pss_kib": 532990,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 404.613,
+      "pss_kib": 576262,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 435.5,
+      "pss_kib": 540214,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 466.407,
+      "pss_kib": 579447,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 497.461,
+      "pss_kib": 542955,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 528.443,
+      "pss_kib": 561718,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 559.371,
+      "pss_kib": 561202,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 590.378,
+      "pss_kib": 584166,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 621.264,
+      "pss_kib": 596252,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 652.226,
+      "pss_kib": 687428,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 683.247,
+      "pss_kib": 694688,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 714.383,
+      "pss_kib": 699767,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 745.439,
+      "pss_kib": 701743,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 776.534,
+      "pss_kib": 705531,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 807.537,
+      "pss_kib": 691698,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 838.699,
+      "pss_kib": 695562,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 869.823,
+      "pss_kib": 652294,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 900.996,
+      "pss_kib": 644566,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 931.972,
+      "pss_kib": 712030,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 962.993,
+      "pss_kib": 657434,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 993.681,
+      "pss_kib": 735770,
+      "thermal_status": 3
+    },
+    {
+      "elapsed_s": 1024.745,
+      "pss_kib": 735558,
+      "thermal_status": 3
+    }
+  ],
+  "provenance": "Post-hoc parse of preserved console dictionaries and raw memory/thermal files. Not a synthesized successful driver result."
+}

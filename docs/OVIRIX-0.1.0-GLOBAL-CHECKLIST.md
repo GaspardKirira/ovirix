@@ -3,7 +3,7 @@
 **Date de référence :** 29 décembre 2026
 **Version cible :** 0.1.0
 **Dépôt :** `~/gk/ovirix` — `GaspardKirira/ovirix`
-**Statut :** phases 0 à 5 VALIDATED techniquement ; arrêt après la phase 5 pour exploration manuelle du propriétaire. Phases 6 à 18 TODO, non commencées. La version 0.1.0 complète reste en développement.
+**Statut :** phases 0 à 6 VALIDATED techniquement (PASS dans les scénarios documentés). Mission étendue aux phases6à10, chacune à qualifier puis committer/pousser séparément. Phases7à18 encoreTODO ; arrêt après10, jamais11. Phase5 publiée dans `25b9ea9`.
 
 ## 1. Vision et objectif
 
@@ -43,7 +43,12 @@ Le monde doit surprendre même son créateur : la connaissance des algorithmes n
 - [ ] Versionner les algorithmes de génération et les futurs formats de sauvegarde.
 - [x] Préserver le déterminisme par seed et l'indépendance de l'ordre de génération.
 - [x] Assurer une propriété et une durée de vie explicites des ressources (RAII lorsque pertinent).
-- [x] Borner le nombre de chunks résidents, les allocations, les files de travail et les transferts GPU. — Périmètre implémenté en phase 5 : 54/150/294 chunks, file bornée, au plus 1 génération/tick et 2 meshes/image ; tests CPU et mesures Pixel référencés dans le rapport phase 5.
+- [x] Borner le nombre de chunks résidents, les allocations, les files de travail et les transferts GPU.
+
+Preuve conservée de phase5 :54/150/294chunks, file bornée, au plus1génération/tick
+et2meshes/image ; testsCPU et mesuresPixel référencés dans le rapportphase5.
+La phase6 ajoute des couches verticales sparse :81/225/441chunks,
+LOD<=4096nœuds et un transfertLOD/image ; qualification physique dans le rapport6.
 - [x] Maintenir les opérations graphiques sur le thread détenant le contexte valide.
 - [x] Concevoir les composants uniquement pour répondre aux besoins réels ; aucun module vide destiné aux versions futures.
 - [x] Favoriser les tests reproductibles, les diagnostics explicites et les mesures sur le téléphone.
@@ -60,7 +65,7 @@ Le monde doit surprendre même son créateur : la connaissance des algorithmes n
 |     3 | Voxel Rendering               | VALIDATED   |
 |     4 | Player Controller             | VALIDATED   |
 |     5 | Procedural World Foundation   | VALIDATED   |
-|     6 | Terrain & Natural Environment | TODO        |
+|     6 | Terrain & Natural Environment | VALIDATED   |
 |     7 | Water System                  | TODO        |
 |     8 | Vegetation System             | TODO        |
 |     9 | Material System               | TODO        |
@@ -74,7 +79,7 @@ Le monde doit surprendre même son créateur : la connaissance des algorithmes n
 |    17 | Audio Foundation              | TODO        |
 |    18 | Optimization & Release        | TODO        |
 
-**Progression actualisée : 6/19 phases techniquement validées (31,6 %).** Ce pourcentage mesure le nombre de phases, et non la quantité de travail réalisée. Les phases 3, 4 et 5 ont été qualifiées séparément ; la validation personnelle du propriétaire reste NOT TESTED. La directive courante impose de s'arrêter ici, sans commencer la phase 6.
+**Progression actualisée : 7/19 phases techniquement validées (36,8 %).** Ce pourcentage mesure le nombre de phases, et non la quantité de travail réalisée. Les phases 3, 4 et 5 ont été qualifiées séparément ; la validation personnelle du propriétaire reste NOT TESTED. La directive courante autorise les phases6à10 avec cinq jalons Git indépendants après qualification ; la phase11 reste exclue.
 
 ---
 
@@ -211,21 +216,43 @@ Le monde doit surprendre même son créateur : la connaissance des algorithmes n
 
 ### Phase 6 — Terrain & Natural Environment
 
-**Statut : TODO**
+**Statut : VALIDATED — PASS technique ; avis artistique/tactile du propriétaire NOT TESTED.**
 
-- [ ] Définir une échelle cohérente pour les blocs, le joueur et les paysages.
-- [ ] Générer des montagnes de grande hauteur, potentiellement de plusieurs centaines de mètres selon les mesures et le rendu retenus.
-- [ ] Sommets, crêtes, falaises, vallées profondes et plateaux.
-- [ ] Canyons, plages et cavernes profondes.
-- [ ] Régions froides et sommets enneigés ; neige et glace statiques, sans météo dynamique.
-- [ ] Formations rocheuses variées et distribution géologique cohérente.
-- [ ] Ciel, lumière ambiante et atmosphère visuelle naturelle à éclairage fixe.
-- [ ] Brouillard de distance et séparation des détails proches et lointains.
-- [ ] Level of Detail (LOD) pour les paysages éloignés.
-- [ ] Continuité visuelle entre les niveaux de détail, sans trous ou ruptures gênants.
-- [ ] Limiter la génération et le rendu selon les budgets du téléphone.
-- [ ] Tester une variété de seeds et capturer des panoramas depuis plusieurs positions.
-- [ ] Rapport `docs/reports/phase-06.md`.
+Preuves : [ascension réelle de 428 m](reports/evidence/phase-06/mountain-traverse-02-live.log),
+[capture au sommet](reports/evidence/phase-06/mountain-traverse-02-summit.png),
+[panorama et atmosphère](reports/evidence/phase-06/summit-early-depth-03.png),
+[tests CPU](reports/evidence/phase-06/host-tests.log).
+La montée historique est qualifiée indépendamment de l'interruption suivante.
+Le panorama critique a été rejoué sur le rendu v3 corrigé :
+[capture](reports/evidence/phase-06/summit-filtered-04.png),120s à cadrage
+identique,55,95FPS moyens/min42,86. La reprise après perte de focus est
+[validée physiquement](reports/evidence/phase-06/focus-recovery-01-analysis.json).
+Le candidat32 Hz a terminé six parcours sur cinq seeds :1922,831s actives,
+6203,630m échantillonnés et8790 contrôles de corps, toutes les fenêtres>=30FPS,
+minimum31,04. [Preuves des parcours](reports/phase-06.md#six-parcours-réels-sur-le-même-apk-de-mesure).
+Galerie finale PASS technique :9scènes/20images réellement ouvertes,
+minimum stabilisé31,98FPS, aucun trou identifié dans les cadrages contrôlés.
+[Revue](reports/evidence/phase-06/pacing32-visual-review.json). Les coutures CPU
+et les six parcours étayent la continuité ; les résolutions changent au
+raffinement, sans geomorph continu. Remise offline/destruction/lancement normal PASS sur le paquet de mesure
+et sur le successeur corrigé. [Manifest final](reports/evidence/phase-06/publication-manifest.json).
+Les mesures longues restent associées au SHA du paquet de mesure ; la
+comparaison de code justifie uniquement la réutilisation du rendu inchangé.
+Appréciation artistique et tactile personnelle NOT TESTED.
+
+- [x] Définir une échelle cohérente pour les blocs, le joueur et les paysages.
+- [x] Générer des montagnes de grande hauteur, potentiellement de plusieurs centaines de mètres selon les mesures et le rendu retenus.
+- [x] Sommets, crêtes, falaises, vallées profondes et plateaux.
+- [x] Canyons, plages et cavernes profondes.
+- [x] Régions froides et sommets enneigés ; neige et glace statiques, sans météo dynamique.
+- [x] Formations rocheuses variées et distribution géologique cohérente.
+- [x] Ciel, lumière ambiante et atmosphère visuelle naturelle à éclairage fixe.
+- [x] Brouillard de distance et séparation des détails proches et lointains.
+- [x] Level of Detail (LOD) pour les paysages éloignés.
+- [x] Continuité visuelle entre les niveaux de détail, sans trous ou ruptures gênants.
+- [x] Limiter la génération et le rendu selon les budgets du téléphone.
+- [x] Tester une variété de seeds et capturer des panoramas depuis plusieurs positions.
+- [x] Rapport `docs/reports/phase-06.md`.
 
 **Critère de validation :** grands paysages cohérents, panoramas impressionnants et profondeur géographique réelle, sans compromettre les limites de ressources définies pour l'appareil.
 
@@ -577,10 +604,45 @@ Les phases peuvent être exécutées en lots, comme les phases 3 à 5, mais leur
 - Phase 4 qualifiée techniquement : vrais gestes multitouch à quatre pointeurs, collisions, saut/gravité, annulation et trois reprises.
 - Phase 5 PARTIAL : fondation implémentée et tests CPU/sanitizers réussis ; téléphone absent d'ADB et d'USB pendant le test en mode avion. Intervention physique requise, progression qualifiée vers la phase 6 suspendue. Aucun achèvement artificiel ni validation subjective déclaré.
 
-**Progression des cases : 82/271 éléments cochés (30.3 %).** Comptage non pondéré ; ne remplace pas le statut des phases ni les validations manuelles en attente.
+**Progression des cases : 95/271 éléments cochés (35.1 %).** Comptage non pondéré ; ne remplace pas le statut des phases ni les validations manuelles en attente.
 
 - Reconnexion du Pixel confirmée ; mode avion rétabli à 0. Une reprise a identifié un défaut du pilote tactile (cible de fenêtre insuffisamment contrôlée). L'overload UID-ciblée a été vérifiée sans envoyer de geste. Les tests tactiles attendent une fenêtre de disponibilité du téléphone ; aucune progression de validation artificielle.
 
 - 29 décembre 2026, clôture phase 5 : reprise exclusive autorisée, APK de test local à InputQueue pour ne pas envoyer de gestes à d'autres applications. Deux essais intermédiaires conservés ; contrôle Logcat circulaire, trajet et capture stabilisée corrigés. Passage final de cinq minutes intégralement réussi, qualification normale après retrait du test confirmée. Mode avion initial restauré. Phases 0–4 préservées ; aucun commit/push. Directive la plus récente : arrêt après phase 5, phase 6 non commencée, propriétaire invité à explorer manuellement. Les entrées historiques PARTIAL ci-dessus décrivent les tentatives antérieures.
 
 - Remise finale à 17:55 : [nouvelle session normale](reports/evidence/phase-05/handoff.json), même APK qualifié ; l'ancienne tâche avait été explicitement retirée, sans crash/ANR. Les mesures de seed 424242 restent celles du benchmark documenté. Aucune case supplémentaire cochée.
+
+- Nouvelle directive : phase 5 committée/poussée (`25b9ea9`), puis implémentation et qualification complètes de phase 6 seulement. Trois documents lus et 21 pages PDF/sept images examinées ; [manifest des références](reports/evidence/phase-06/reference-manifest.json). Aucune nouvelle fonctionnalité cochée à ce stade.
+
+- Phase 6 : échelle et hauteur vérifiées sur Pixel ; ciel, atmosphère et LOD observés dans l'APK précédent, régression encore à effectuer ; deux cases indépendantes du nouveau renderer documentées. Ascension de 428 m réelle, trajet interrompu par ScreenshotUI, quelques fenêtres <30 FPS au sommet. Correction GPU et raffinement des sols en requalification ; aucune validation complète ou subjective prétendue. Coordination du téléphone sans manipulation demandée avant les prochains parcours automatiques.
+
+- Reprise phase6 : panorama v3 corrigé et focus validés ; descente et exploration multiseed actives. Priorité LOD proche testée, aucune phase ultérieure commencée.
+
+- Phase6, descente-final-04 :777,649s actifs,1663,953m,−476m,109centres ; moyenne39,980/min33,18FPS. Contacts et budgetsPASS, trois reprisesPASS. Parcours424242 :250,060s/707,988m,min38,05FPS ; autresseeds et galerie encore en cours.
+
+- Directive nocturne : poursuivre phases6→10 avec commit/push indépendant après chaque qualification. Hôte redémarré : random02interrompu, preuves conservées, remplacement random03encours. Vixprioritaire ; précontrôle ressources, max2jobs/workers, tâches lourdes séquentielles et priorités réduites. Aucun nouveau résultat coché sans preuve.
+
+- 30 décembre 2026, requalification du candidat dd2979 : descente complète762,955s,1662,079m,108centres ;39,990FPS moyens/min38,00,3reprisesPASS. [Analyse réelle](reports/evidence/phase-06/lod-final-descent-01-analysis.json). Résidence178/225chunks,LOD1509/4096,files et transferts bornés ; testsLinuxDebug/Release/sanitizersPASS. Case des budgets validée ; campagne multiseed/galerie/offline encore en cours. Aucun achèvement global ou avis artistique prétendu.
+
+- 30 décembre, correction visuelle complémentaire : microfissures du canyon ramenées de31pixels détectés à0 après origine entière commune et arêtes métriques conformes. Détection de plafonds de caverne hors volume chargé ; extension bornée en cours de qualification. Case budgets remise enPARTIAL sur le nouveau code, sans supprimer les preuves du cache extérieur précédent. Aucun jalon publié avant validation.
+
+- 30 décembre02:14 : correction des cavernes et du coûtGPU. Stencilseul
+  insuffisant(d516dd57,19–24FPS) ; copie de couverture détachée testée à
+ 39,99–40FPS sur4orientations, étatthermique2. CPU/Tsan/ARM PASS. NouvelAPK
+ B6 figé320739octets en qualification complète, galerie et exploration
+ prolongée suivies indépendamment ; phase6toujoursINPROGRESS, aucune nouvelle
+ case cochée avant les preuves finales. Aucun commit6 ni phase7commencée.
+
+- 30 décembre, galerie B6 terminée :20captures réellement examinées,20cadrages stabilisés>=39,93FPS ([revue](reports/evidence/phase-06/coverage-final-visual-review.json)). Pause thermique volontaire au niveau3 ; premier parcours cavern-walk-01 interrompu et non validé. Reprise avec refroidissement préalable<=1 et arrêt dès3 ; aucune nouvelle case cochée sur la seule présence du code.
+
+- Validation partielle B6 : quatre exigences géographiques cochées sur les relevés CPU déterministes et la galerie réelle complète : sommets/crêtes/falaises/vallées/plateaux ; canyons/plages/cavernes ; régions froides/neige/glace ; formations et strates. Phase6 reste IN PROGRESS : continuité en exploration, campagne multiseed prolongée et rapport final encore à achever. La revue de captures ne remplace pas ces parcours.
+
+- 30 décembre03:07 : B6descente interrompue automatiquement au niveau thermique3 après621,822s depuis lancement, FPS encore40 ; aucunachèvement. Correctif limité à32Hz de présentation, physique120Hz et rendu inchangés, nouveauSHA b3de614a en qualification. SuitesCPUréutilisées sur empreintes inchangées ; aucune nouvelle case cochée pour une compilation seule.
+
+- 30 décembre 04:14 : variété de seeds qualifiée sur le même APK32Hz :999,424242,20261229,10703795107636200819,15540725818634039094. Cinq parcours PASS et captures réelles examinées,1772,799s actives ; les30minutes, la caverne, la galerie finale et la remise restent à compléter. Références dans le rapport6. Une seule case indépendante supplémentaire cochée.
+
+- 30 décembre 04:25 : six parcours32Hz terminés sur le même SHA,1922,831s actives,CPU/GPU bornés et contrôles de corps/appuis PASS. Cache profond567chunks,LOD<=4096,files et transferts vérifiés ; une case de budgets supplémentaires cochée. Galerie et remise horsligne/normale encore en cours ; phase6non clôturée.
+
+- 30 décembre04:49 : galerie32Hz complète et examinée,20vues/9scènes, minimum stabilisé31,98FPS ; état thermique observé<=2. Coutures CPU et régression canyon PASS, continuité technique cochée dans les scénarios documentés. Mode avion/destruction normale en cours ; avis artistique et confort tactile du propriétaire NOT TESTED.
+
+- 30 décembre05:08 : clôture technique6 PASS. Campagne de mesure1967,911s actives/5seeds/20vues et>=30FPS, CPU/ARM/sanitizers/TSan PASS, ressources bornées, six reprises et offline/destruction normaux. Dernier paquet320744octets : unique correction de texte32Hz vérifiée avant liaison ; régression90s/3reprises et remise offline/normale propres à son SHA réussies. Aucun mélange de mesures entre SHA. Rapport et manifest final complets ; publication Git séparée à vérifier, propriétaire artistique/tactile NOT TESTED.

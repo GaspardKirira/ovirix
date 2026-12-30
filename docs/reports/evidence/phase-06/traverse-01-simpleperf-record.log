@@ -1,0 +1,2 @@
+failed to set system property security.perf_harden to 0.
+Try using `adb shell setprop security.perf_harden 0` to allow profiling.

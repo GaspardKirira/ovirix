@@ -1,0 +1,19 @@
+{
+  "status": "ready",
+  "samples": [
+    {
+      "epoch": 1798596150.4730287,
+      "thermal_status": 1,
+      "current_hal_skin_c": 42.402405
+    },
+    {
+      "epoch": 1798596210.5764456,
+      "thermal_status": 1,
+      "current_hal_skin_c": 41.96915
+    }
+  ],
+  "started_epoch": 1798596150.424727,
+  "maximum_status": 2,
+  "maximum_skin_c": 43.0,
+  "scope": "Ovirix stopped; passive HAL readings, no settings changed"
+}

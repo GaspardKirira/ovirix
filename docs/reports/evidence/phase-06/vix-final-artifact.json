@@ -1,0 +1,12 @@
+{
+  "status": "PASS official Android NDK CMake through Vix; final LOD lighting and FBO sources rebuilt",
+  "artifact": ".vix/build/d61d4bc7fef3c92d809b8f6ee3803000/backend/libovirix.so",
+  "sha256": "740efbf187c500e2437ce587650bd380e062936e8c020e366e11a87335f640a8",
+  "architecture": "AArch64",
+  "toolchain_cache_lines": [
+    "ANDROID_ABI:UNINITIALIZED=arm64-v8a",
+    "ANDROID_PLATFORM:UNINITIALIZED=android-21",
+    "CMAKE_TOOLCHAIN_FILE:FILEPATH=/home/softadastra/gk/gkvix/experiments/android-ndk/android-ndk-r27c/build/cmake/android.toolchain.cmake",
+    "OVIRIX_BUILD_JOBS:STRING=2"
+  ]
+}

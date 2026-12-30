@@ -1,0 +1,112 @@
+{
+  "complete": false,
+  "stop_reason": "Android thermal status at least severe (3); cooling required",
+  "memory_thermal_samples": [
+    {
+      "elapsed_s": 2.012,
+      "pss_kib": 138110,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 32.761,
+      "pss_kib": 363769,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 63.614,
+      "pss_kib": 334123,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 94.599,
+      "pss_kib": 411011,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 125.524,
+      "pss_kib": 403325,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 156.596,
+      "pss_kib": 455513,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 187.584,
+      "pss_kib": 362745,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 218.609,
+      "pss_kib": 457729,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 249.573,
+      "pss_kib": 410949,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 280.479,
+      "pss_kib": 362817,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 311.311,
+      "pss_kib": 411957,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 342.453,
+      "pss_kib": 458685,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 373.526,
+      "pss_kib": 458613,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 404.527,
+      "pss_kib": 365033,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 435.529,
+      "pss_kib": 459193,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 466.631,
+      "pss_kib": 364982,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 497.709,
+      "pss_kib": 412110,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 528.768,
+      "pss_kib": 367278,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 559.742,
+      "pss_kib": 461310,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 590.801,
+      "pss_kib": 367422,
+      "thermal_status": 2
+    },
+    {
+      "elapsed_s": 621.822,
+      "pss_kib": 460686,
+      "thermal_status": 3
+    }
+  ],
+  "apk_sha256": "b6d14b7137419de25dda582557cc21a73580029500392c4486c890d0d5f4114e"
+}

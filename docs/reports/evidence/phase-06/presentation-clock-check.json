@@ -1,0 +1,7 @@
+{
+  "host_epoch_before": 1798578677.8355641,
+  "host_epoch_after": 1798578677.86245,
+  "host_utc_offset": "+0300",
+  "device_epoch_and_utc_offset": "1798578679,+0300",
+  "note": "Read-only wall-clock/zone cross-check; presentation intervals use device monotonic clock"
+}

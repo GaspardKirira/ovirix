@@ -1,0 +1,66 @@
+--------- beginning of main
+12-30 05:06:33.450  9852  9852 I Ovirix  : World: generator=3 seed=107238363176937397 distance=2 resident_limit=225 spawn=1.500,140.010,-0.500
+12-30 05:06:33.450  9852  9852 I Ovirix  : Native application started
+12-30 05:06:33.450  9852  9852 I Ovirix  : C++20 proof: __cplusplus=202002; sdk=37; span_sum=43; expected=43; consteval_base=6; PASS
+12-30 05:06:33.458  9852  9852 I Ovirix  : Native application resumed
+12-30 05:06:33.477  9852  9852 I Ovirix  : Native window created: 3120x1440
+12-30 05:06:33.479  9852  9852 I Ovirix  : EGL version: 1.5 (1.5 Android META-EGL)
+12-30 05:06:33.484  9852  9852 I Ovirix  : GL_VENDOR: ARM
+12-30 05:06:33.484  9852  9852 I Ovirix  : GL_RENDERER: Mali-G78
+12-30 05:06:33.484  9852  9852 I Ovirix  : GL_VERSION: OpenGL ES 3.2 v1.r54p3-01eac0.8acd90adf601ed5e7c6df1066c9b17c1
+12-30 05:06:33.484  9852  9852 I Ovirix  : GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 3.20
+12-30 05:06:33.484  9852  9852 I Ovirix  : GL_MAX_TEXTURE_SIZE: 16383
+12-30 05:06:33.484  9852  9852 I Ovirix  : GL_MAX_VERTEX_ATTRIBS: 32
+12-30 05:06:33.484  9852  9852 I Ovirix  : OpenGL ES context active: 3.2 (requested ES 3.0)
+12-30 05:06:33.485  9852  9852 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-30 05:06:33.485  9852  9852 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 05:06:33.485  9852  9852 I Ovirix  : Vertex shader compiled (GLSL ES 3.00)
+12-30 05:06:33.485  9852  9852 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 05:06:33.485  9852  9852 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 05:06:33.486  9852  9852 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 05:06:33.486  9852  9852 I Ovirix  : Fragment shader compiled (GLSL ES 3.00)
+12-30 05:06:33.493  9852  9852 I Ovirix  : GPU elapsed query supported: 1 (asynchronous, disjoint samples discarded)
+12-30 05:06:33.493  9852  9852 I Ovirix  : Terrain renderer ready: CPU=27; original 32x32 textures=54; mipmaps; sunlight; AO; atmosphere; LOD cap=4096
+12-30 05:06:33.494  9852  9852 I Ovirix  : EGL context/surface created: generation=1; client_version=3
+12-30 05:06:33.494  9852  9852 I Ovirix  : Render surface dimensions: 3120x1440
+12-30 05:06:33.498  9852  9852 I Ovirix  : Terrain resolution: 1920x886; native controls: 3120x1440; presentation target=32Hz
+12-30 05:06:33.508  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1; 3120x1440; reason=window created
+12-30 05:06:33.508  9852  9852 I Ovirix  : Native window resized: 3120x1440
+12-30 05:06:33.515  9852  9852 I Ovirix  : Frame presented: generation=1; frame=2; 3120x1440; reason=window resized
+12-30 05:06:33.524  9852  9852 I Ovirix  : Frame presented: generation=1; frame=3; 3120x1440; reason=content rectangle changed
+12-30 05:06:33.530  9852  9852 I Ovirix  : Frame presented: generation=1; frame=4; 3120x1440; reason=window redraw
+12-30 05:06:33.543  9852  9852 I Ovirix  : Frame presented: generation=1; frame=5; 3120x1440; reason=window redraw
+12-30 05:06:33.576  9852  9852 I Ovirix  : Frame presented: generation=1; frame=6; 3120x1440; reason=focus gained
+12-30 05:06:33.659  9852  9852 I Ovirix  : Frame presented: generation=1; frame=8; 3120x1440; reason=window redraw
+12-30 05:06:35.255  9852  9852 I Ovirix  : Frame presented: generation=1; frame=60; 3120x1440; reason=tick
+12-30 05:06:37.117  9852  9852 I Ovirix  : Frame presented: generation=1; frame=120; 3120x1440; reason=tick
+12-30 05:06:38.997  9852  9852 I Ovirix  : Frame presented: generation=1; frame=180; 3120x1440; reason=tick
+12-30 05:06:40.878  9852  9852 I Ovirix  : Frame presented: generation=1; frame=240; 3120x1440; reason=tick
+12-30 05:06:42.751  9852  9852 I Ovirix  : Frame presented: generation=1; frame=300; 3120x1440; reason=tick
+12-30 05:06:44.623  9852  9852 I Ovirix  : Frame presented: generation=1; frame=360; 3120x1440; reason=tick
+12-30 05:06:46.501  9852  9852 I Ovirix  : Frame presented: generation=1; frame=420; 3120x1440; reason=tick
+12-30 05:06:48.376  9852  9852 I Ovirix  : Frame presented: generation=1; frame=480; 3120x1440; reason=tick
+12-30 05:06:50.252  9852  9852 I Ovirix  : Frame presented: generation=1; frame=540; 3120x1440; reason=tick
+12-30 05:06:52.127  9852  9852 I Ovirix  : Frame presented: generation=1; frame=600; 3120x1440; reason=tick
+12-30 05:06:53.996  9852  9852 I Ovirix  : Frame presented: generation=1; frame=660; 3120x1440; reason=tick
+12-30 05:06:55.871  9852  9852 I Ovirix  : Frame presented: generation=1; frame=720; 3120x1440; reason=tick
+12-30 05:06:57.753  9852  9852 I Ovirix  : Frame presented: generation=1; frame=780; 3120x1440; reason=tick
+12-30 05:06:59.629  9852  9852 I Ovirix  : Frame presented: generation=1; frame=840; 3120x1440; reason=tick
+12-30 05:07:01.500  9852  9852 I Ovirix  : Frame presented: generation=1; frame=900; 3120x1440; reason=tick
+12-30 05:07:03.378  9852  9852 I Ovirix  : Frame presented: generation=1; frame=960; 3120x1440; reason=tick
+12-30 05:07:05.252  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1020; 3120x1440; reason=tick
+12-30 05:07:07.130  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1080; 3120x1440; reason=tick
+12-30 05:07:09.003  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1140; 3120x1440; reason=tick
+12-30 05:07:10.881  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1200; 3120x1440; reason=tick
+12-30 05:07:12.754  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1260; 3120x1440; reason=tick
+12-30 05:07:14.629  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1320; 3120x1440; reason=tick
+12-30 05:07:16.504  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1380; 3120x1440; reason=tick
+12-30 05:07:18.376  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1440; 3120x1440; reason=tick
+12-30 05:07:20.253  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1500; 3120x1440; reason=tick
+12-30 05:07:22.120  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1560; 3120x1440; reason=tick
+12-30 05:07:23.997  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1620; 3120x1440; reason=tick
+12-30 05:07:25.874  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1680; 3120x1440; reason=tick
+12-30 05:07:27.748  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1740; 3120x1440; reason=tick
+12-30 05:07:29.625  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1800; 3120x1440; reason=tick
+12-30 05:07:31.500  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1860; 3120x1440; reason=tick
+12-30 05:07:33.374  9852  9852 I Ovirix  : Frame presented: generation=1; frame=1920; 3120x1440; reason=tick

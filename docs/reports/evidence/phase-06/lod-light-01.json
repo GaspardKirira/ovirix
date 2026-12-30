@@ -1,0 +1,20 @@
+{
+  "scenario": "stationary in-engine visual qualification; not prolonged exploration",
+  "apk_sha256": "dd297992c5c708649dddb7e86da527a3922035f84d2fe5a519b24e6a0387f005",
+  "scenes": [
+    {
+      "name": "snow",
+      "seed": "999",
+      "requested_position": "2240.5,754.01,-639.5",
+      "requested_views": "0.66:0.02,-1.8:-0.15",
+      "actual_views": [
+        "index=1; pos=2240.5,754.0,-639.5; yaw=0.681; pitch=0.02",
+        "index=2; pos=2240.5,754.0,-639.5; yaw=-1.791; pitch=-0.15"
+      ],
+      "pictures": [
+        "lod-light-01-snow-1.png",
+        "lod-light-01-snow-2.png"
+      ]
+    }
+  ]
+}

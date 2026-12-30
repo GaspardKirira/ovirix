@@ -1,0 +1,15 @@
+{
+  "comparison": "pacing32 versus B6; CPU/shaders/textures/render dimensions unchanged; presentation timer40->32Hz only",
+  "changed_application_sources": [
+    "app/src/main/cpp/native_activity.cpp"
+  ],
+  "cpu_core_source_unchanged": true,
+  "cpu_evidence_prefix": "volume-final",
+  "android_core_evidence": [
+    "android-final-core_tests.log",
+    "android-final-terrain_tests.log"
+  ],
+  "cross_platform_fingerprints": "cross-platform-final.json",
+  "prior_cpu_reuse_proof": "coverage-core-regression-reuse.json",
+  "new_apk_sha256": "b3de614a211eb77ec9874b87b2368b97a15e039e1625dec517db8c308875547c"
+}
